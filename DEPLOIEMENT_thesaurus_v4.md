@@ -97,10 +97,31 @@ le cache serveur compact s'invalide sur le `mtime` du JSON.
 Pour un musée déjà en production sur des listes locales/th* : convertir chaque élément et migrer
 ses valeurs (transactionnel, backups, appariement par `idno` ou par libellé) :
 ```bash
+# 1) CONTRÔLE (mode par défaut) : simule tout, n'écrit rien, sort en 2 si un résidu est prévu
 php app/plugins/museesDeFrance/command-line/migrate_element_to_is.php \
     --element domaine --thesaurus th294 --match idno \
-    --base-dir /var/www/.../providence --database <db> --apply
+    --base-dir /var/www/.../providence --database <db>
+
+# 2) BASCULE : rejoue le contrôle, refuse de démarrer s'il échoue, écrit dans UNE transaction
+php app/plugins/museesDeFrance/command-line/migrate_element_to_is.php \
+    --element domaine --thesaurus th294 --match idno \
+    --base-dir /var/www/.../providence --database <db> \
+    --backup /chemin/restore_domaine.sql --apply
 # puis idem pour les autres champs (--match label pour les lexiques dmf_lex*), puis reindex.
+```
+Options utiles : `--backup <fichier>` (script SQL de restauration des lignes touchées, écrit AVANT
+la première écriture ; par défaut dans le scratchpad) et `--exclude-deleted` (laisse les valeurs
+portées par des fiches supprimées en douceur — par défaut elles sont migrées, une valeur orpheline
+sur une fiche supprimée reste une valeur).
+
+Les sous-éléments de conteneur (`techniques`, `materiaux`, `joconde_denomination`…) sont pris en
+charge : toutes les requêtes filtrent sur `ca_attribute_values.element_id`, jamais sur
+`ca_attributes.element_id` qui porte l'identifiant du conteneur PARENT. Leurs valeurs sont
+réécrites en SQL cadré pour ne pas vider les sous-éléments frères du même attribut.
+
+Tests unitaires des fonctions pures (sans base) :
+```bash
+php app/plugins/museesDeFrance/command-line/migrate_element_to_is.test.php
 ```
 Après migration, les listes devenues orphelines (aucun élément ne les référence, cf. `SELECT ... JOIN ca_lists`)
 peuvent être supprimées pour alléger la base — **après dump de sécurité** et en vérifiant qu'aucune

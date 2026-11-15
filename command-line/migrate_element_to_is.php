@@ -17,17 +17,61 @@
  *                    prefLabel + URI. On miss, the stored label is the local
  *                    decoded+trimmed label (free text, empty URI).
  *
- * SAFETY (identical hardening to migrate_domaine_to_is.php):
- *   - Refuses to run unless the DB configured under --base-dir matches --database (explicit target guard).
- *   - Defaults to --dry-run: writes NOTHING except backups. Only --apply mutates.
- *   - The write phase runs inside a single DB transaction (rolled back on error).
- *   - Multi-table discovery of (table_num, row_id).
- *   - B1 item_id reset scoped to the value_ids actually migrated.
- *   - Soft-deleted records rewritten via scoped direct SQL.
- *   - Idempotent; purges element-instance cache; post-apply integrity assertion
- *     (0 hybrid / 0 orphaned rows across ALL tables).
+ * MODES
+ *   --check     (DEFAULT when neither --dry-run nor --apply is given, and
+ *                ALWAYS run before --apply) — simulates the WHOLE migration
+ *                (mapping, fallbacks, per-row target state, soft-deleted and
+ *                dangling records, counters) and writes NOTHING. Refuses to let
+ *                --apply proceed if a single residual row would be produced.
+ *                Exit code 0 = safe to apply, 2 = anomalies detected.
+ *   --dry-run   legacy alias of --check (writes nothing either).
+ *   --apply     performs the migration, inside ONE InnoDB transaction, with a
+ *               SQL restore file written before the first write and a ROLLBACK
+ *               on any anomaly found by the in-transaction verification.
+ *
+ * SAFETY
+ *   - Refuses to run unless the DB configured under --base-dir matches --database.
+ *   - Every statement filters on ca_attribute_values.element_id (av.element_id),
+ *     NEVER ca_attributes.element_id — see DEFECT 1 below.
+ *   - The write phase AND its verification run inside a single transaction; the
+ *     commit happens only once 0 hybrid / 0 orphaned rows have been asserted.
+ *   - Each value row is read back after the CollectiveAccess model write and
+ *     repaired by scoped SQL when the model silently did not write it — see
+ *     DEFECT 2 below. item_id is reset to NULL only on rows verified as
+ *     rewritten.
+ *   - Soft-deleted and dangling records are handled explicitly and counted.
  *   - Backups named by element_id; NEVER overwrites an existing backup.
- *   - Never touches production (`mayenne`).
+ *
+ * THE THREE DEFECTS THIS VERSION FIXES
+ *   DEFECT 1 — the workload discovery filtered on `a.element_id` (ca_attributes).
+ *     For a container, ca_attributes.element_id is the PARENT container and
+ *     ca_attribute_values.element_id is the SUB-ELEMENT, so the discovery found
+ *     0 record for techniques (269, parent 268), materiaux (267/266) and
+ *     joconde_denomination (645/644) while the value counter (on av.element_id)
+ *     saw 5 795 rows: in --apply the element would have been converted to
+ *     InformationService without a single value migrated. Every statement now
+ *     filters on av.element_id (see migrate_element_to_is_lib.php).
+ *
+ *   DEFECT 2 — the free-text fallback stored the NUMERIC item_id instead of the
+ *     label. The numeric payload is not invented by this script: CollectiveAccess'
+ *     ListAttributeValue::parseValue() stores `'value_longtext1' => (int)$item_id`,
+ *     so EVERY un-migrated list value already carries its item_id as text. The
+ *     residue therefore appears whenever the InformationService write does not
+ *     land while step [4c] resets item_id anyway: the row keeps the numeric text
+ *     and loses its item_id, becoming an orphan. The model path can silently not
+ *     write a value (ca_attributes::editAttribute skips a value whose
+ *     ca_attribute_values::load() fails; InformationServiceAttributeValue::parseValue()
+ *     returns `_dont_save` and editValue() reports success without writing;
+ *     BaseModelWithAttributes::editAttribute() queues nothing when it believes
+ *     nothing changed), and a record that cannot be loaded at all (dangling
+ *     row_id) never gets written either. Fixes: the fallback is now the item's
+ *     preferred label from ca_list_item_labels (locale-ordered) and never the
+ *     item_id; every touched row is read back inside the transaction and
+ *     repaired by scoped SQL; item_id is nulled only on verified rows.
+ *
+ *   DEFECT 3 — the final verification ran AFTER the commit, so its ABORT undid
+ *     nothing. It now runs inside the transaction, and --check predicts the same
+ *     anomalies with no write at all.
  *
  * The value written through the CA model API is "label|idno(empty)|uri" i.e.
  * "label||uri" for a matched concept, or "label||" for free text. Opentheso ids
@@ -35,9 +79,9 @@
  * DECIMAL column value_decimal1).
  *
  * Usage:
- *   php migrate_element_to_is.php --element epoque --thesaurus th289            # dry-run
- *   php migrate_element_to_is.php --element fonctions --thesaurus th304 --match label
- *   php migrate_element_to_is.php --element domaine --thesaurus th294 --match idno --apply
+ *   php migrate_element_to_is.php --element epoque --thesaurus th289 \
+ *       --base-dir /var/www/<inst>/providence --database <db>                   # --check
+ *   php migrate_element_to_is.php --element techniques --thesaurus th285 ... --apply
  *
  * @package museesDeFrance
  */
@@ -57,43 +101,32 @@ const IS_SERVICE        = 'SMFThesaurus';
 define('STORE_DIR', dirname(__DIR__) . '/assets/thesauri');
 // CA_BASE_DIR, EXPECTED_DB and SCRATCHPAD are defined from CLI args below (--base-dir / --database / --backup-dir).
 
+require_once(__DIR__ . '/migrate_element_to_is_lib.php');
+
 function out(string $s): void { fwrite(STDOUT, $s . "\n"); }
 function err(string $s): void { fwrite(STDERR, $s . "\n"); }
 function abort(string $s): void { err("ABORT: " . $s); exit(1); }
 
-/**
- * Normalize a label for label-mode matching:
- * decode HTML entities, trim, lowercase, strip accents, collapse whitespace.
- */
-function mig_normalize(string $s): string {
-	$s = html_entity_decode($s, ENT_QUOTES | ENT_HTML5, 'UTF-8');
-	$s = trim($s);
-	$s = mb_strtolower($s, 'UTF-8');
-	$from = ['à', 'â', 'ä', 'é', 'è', 'ê', 'ë', 'î', 'ï', 'ô', 'ö', 'ù', 'û', 'ü', 'ç', 'œ', 'æ', '’'];
-	$to   = ['a', 'a', 'a', 'e', 'e', 'e', 'e', 'i', 'i', 'o', 'o', 'u', 'u', 'u', 'c', 'oe', 'ae', "'"];
-	$s = str_replace($from, $to, $s);
-	$s = preg_replace('/\s+/u', ' ', $s);
-	return trim((string)$s);
-}
-
-/**
- * Decode + trim only (human-readable free-text label, no &amp;).
- */
-function mig_decode(string $s): string {
-	return trim(html_entity_decode($s, ENT_QUOTES | ENT_HTML5, 'UTF-8'));
-}
-
 # ----------------------------------------------------------------------
 # CLI options
 # ----------------------------------------------------------------------
-$opts = getopt('', ['element:', 'thesaurus:', 'match:', 'base-dir:', 'database:', 'backup-dir:', 'dry-run', 'apply']);
+$opts = getopt('', [
+	'element:', 'thesaurus:', 'match:', 'base-dir:', 'database:', 'backup-dir:', 'backup:',
+	'dry-run', 'check', 'apply', 'exclude-deleted',
+]);
 
-$element_code = isset($opts['element'])   ? trim((string)$opts['element'])   : '';
-$thesaurus    = isset($opts['thesaurus']) ? trim((string)$opts['thesaurus']) : '';
-$match_mode   = isset($opts['match'])     ? strtolower(trim((string)$opts['match'])) : 'label';
-$apply        = isset($opts['apply']);
-$mode         = $apply ? 'APPLY' : 'DRY-RUN';
+$element_code    = isset($opts['element'])   ? trim((string)$opts['element'])   : '';
+$thesaurus       = isset($opts['thesaurus']) ? trim((string)$opts['thesaurus']) : '';
+$match_mode      = isset($opts['match'])     ? strtolower(trim((string)$opts['match'])) : 'label';
+$apply           = isset($opts['apply']);
+$dry_run         = isset($opts['dry-run']);
+$exclude_deleted = isset($opts['exclude-deleted']);
+// --check is the default whenever neither --dry-run nor --apply is given, it is
+// ALWAYS run before --apply, and --dry-run is kept as a legacy alias for it:
+// every non-apply mode writes nothing but the backups.
+$mode            = $apply ? 'APPLY' : 'CHECK';
 
+if ($apply && $dry_run) { abort("--apply and --dry-run are mutually exclusive."); }
 if ($element_code === '') { abort("--element <code> is required (e.g. --element epoque)."); }
 if ($thesaurus === '')    { abort("--thesaurus <thNNN> is required (e.g. --thesaurus th289)."); }
 if (!in_array($match_mode, ['idno', 'label'], true)) {
@@ -113,10 +146,11 @@ if (!is_readable($ca_base_dir . '/setup.php')) { abort("setup.php not readable u
 define('CA_BASE_DIR', $ca_base_dir);
 define('EXPECTED_DB', $expected_db);
 define('SCRATCHPAD', isset($opts['backup-dir']) ? rtrim(trim((string)$opts['backup-dir']), '/') : (sys_get_temp_dir() . '/museesdefrance_migration'));
+$backup_file = isset($opts['backup']) ? trim((string)$opts['backup']) : '';
 
 out("=====================================================================");
 out(sprintf(" migrate_element_to_is.php   [mode=%s match=%s]", $mode, $match_mode));
-out(sprintf("   element=%s thesaurus=%s", $element_code, $thesaurus));
+out(sprintf("   element=%s thesaurus=%s soft-deleted=%s", $element_code, $thesaurus, $exclude_deleted ? 'EXCLUDED' : 'migrated'));
 out("=====================================================================");
 
 # ----------------------------------------------------------------------
@@ -140,24 +174,36 @@ require_once(__CA_MODELS_DIR__ . '/ca_metadata_elements.php');
 $db = new Db();
 
 # ----------------------------------------------------------------------
-# Resolve element_id + list_id from element_code
+# Resolve element_id + list_id + container position from element_code
 # ----------------------------------------------------------------------
-$qr = $db->query("SELECT element_id, element_code, datatype, list_id, settings FROM ca_metadata_elements WHERE element_code = ?", [$element_code]);
+$qr = $db->query("SELECT element_id, element_code, datatype, list_id, parent_id, settings FROM ca_metadata_elements WHERE element_code = ?", [$element_code]);
 if (!$qr->nextRow()) { abort("element_code '$element_code' not found in ca_metadata_elements."); }
 $element_id       = (int)$qr->get('element_id');
 $cur_code         = (string)$qr->get('element_code');
 $cur_datatype     = (int)$qr->get('datatype');
 $cur_list_id      = $qr->get('list_id');
+$cur_parent_id    = $qr->get('parent_id');
 $cur_settings     = $qr->get('settings');              // raw base64(serialize(...)) blob
 $cur_settings_b64 = base64_encode((string)$cur_settings);
+$is_sub_element   = ($cur_parent_id !== null && (int)$cur_parent_id > 0);
 
-out(sprintf("[element] id=%d code=%s datatype=%d list_id=%s", $element_id, $cur_code, $cur_datatype, ($cur_list_id === null ? 'NULL' : $cur_list_id)));
+out(sprintf("[element] id=%d code=%s datatype=%d list_id=%s parent_id=%s%s",
+	$element_id, $cur_code, $cur_datatype,
+	($cur_list_id === null ? 'NULL' : $cur_list_id),
+	($cur_parent_id === null ? 'NULL' : $cur_parent_id),
+	$is_sub_element ? '  [CONTAINER SUB-ELEMENT]' : ''));
+if ($is_sub_element) {
+	out("[element] NOTE: container sub-element — ca_attributes.element_id holds the PARENT id,");
+	out("[element]       so every statement filters on ca_attribute_values.element_id (DEFECT 1).");
+	out("[element]       Its values are rewritten by scoped SQL, never through the model path,");
+	out("[element]       which would blank the sibling sub-elements of the same attribute.");
+}
 if ($cur_datatype === IS_DATATYPE) {
 	out("[element] NOTE: datatype is already " . IS_DATATYPE . " (InformationService) — element conversion step will be a no-op.");
 }
 
 # ----------------------------------------------------------------------
-# 1. BACKUP (always, even in dry-run) — named by element_id, never overwrite
+# 1. BACKUP (always, even in check/dry-run) — named by element_id, never overwrite
 # ----------------------------------------------------------------------
 if (!is_dir(SCRATCHPAD)) {
 	if (!@mkdir(SCRATCHPAD, 0775, true) && !is_dir(SCRATCHPAD)) {
@@ -174,7 +220,7 @@ $cred = '-u' . escapeshellarg(defined('__CA_DB_USER__') ? __CA_DB_USER__ : 'root
 if ($db_pass !== '') { $cred .= ' -p' . escapeshellarg($db_pass); }
 $cred .= ' -h' . escapeshellarg($db_host);
 
-$dump_table = function (string $table, string $suffix) use ($cred, $db_name, $element_id): void {
+$dump_table = function (string $table, string $suffix, string $where) use ($cred, $db_name, $element_id): void {
 	$f = SCRATCHPAD . '/backup_' . $suffix . '_' . $element_id . '.sql';
 	if (is_file($f)) {
 		out(sprintf("[backup] %-22s -> %s (backup existant conservé)", $suffix, $f));
@@ -184,7 +230,7 @@ $dump_table = function (string $table, string $suffix) use ($cred, $db_name, $el
 	$cmd = sprintf(
 		'mysqldump %s %s %s --where=%s --no-create-info --complete-insert --skip-extended-insert 2>%s > %s',
 		$cred, $db_name, escapeshellarg($table),
-		escapeshellarg('element_id=' . $element_id),
+		escapeshellarg($where),
 		escapeshellarg($errf), escapeshellarg($f)
 	);
 	$o = []; $rc = 0;
@@ -199,10 +245,12 @@ $dump_table = function (string $table, string $suffix) use ($cred, $db_name, $el
 	out(sprintf("[backup] %-22s -> %s", $suffix, $f));
 };
 
-// (a) the element row  (b) ca_attributes  (c) ca_attribute_values — all by element_id
-$dump_table('ca_metadata_elements', 'ca_metadata_elements');
-$dump_table('ca_attributes',        'ca_attributes');
-$dump_table('ca_attribute_values',  'ca_attribute_values');
+// (a) the element row  (b) ca_attributes  (c) ca_attribute_values.
+// (b) is selected through the value rows: for a container sub-element,
+// ca_attributes.element_id is the PARENT and would dump nothing useful.
+$dump_table('ca_metadata_elements', 'ca_metadata_elements', 'element_id = ' . $element_id);
+$dump_table('ca_attributes',        'ca_attributes',        mig_dump_where_attributes($element_id));
+$dump_table('ca_attribute_values',  'ca_attribute_values',  mig_dump_where_attribute_values($element_id));
 
 // (d) rollback SQL: restore original datatype, list_id and settings blob (verbatim).
 $settings_hex = bin2hex((string)$cur_settings);
@@ -220,7 +268,7 @@ if (is_file($f_rollback)) {
 		"    settings = " . ($settings_hex === '' ? "''" : "UNHEX('" . $settings_hex . "')") . "\n" .
 		"WHERE element_id = " . $element_id . ";\n" .
 		"-- NOTE: the value payloads (ca_attribute_values) are NOT restored by this file.\n" .
-		"-- To restore the ORIGINAL list values, re-import:\n" .
+		"-- Use the --backup <file> restore script (one UPDATE per touched row), or re-import\n" .
 		"--   backup_ca_attribute_values_" . $element_id . ".sql  (after deleting the migrated rows for element_id=" . $element_id . ")\n";
 	file_put_contents($f_rollback, $rollback_sql);
 	out("[backup] rollback SQL           -> " . $f_rollback);
@@ -260,39 +308,44 @@ foreach ($store['concepts'] as $uri => $c) {
 }
 out(sprintf("[map] concepts in store: %d (indexed by id: %d, by normalized label: %d)", count($store['concepts']), count($byId), count($byLabel)));
 
-// distinct item_ids actually used by this element's values (non-null only), ALL TABLES.
-$qr = $db->query(
-	"SELECT av.item_id, li.idno
-	 FROM (
-	     SELECT DISTINCT av.item_id
-	     FROM ca_attribute_values av
-	     WHERE av.element_id = ? AND av.item_id IS NOT NULL
-	 ) av
-	 JOIN ca_list_items li ON li.item_id = av.item_id
-	 ORDER BY li.idno",
-	[$element_id]
-);
+// preferred locale for list-item labels (fallback labels must be human-readable).
+$preferred_locale_id = 0;
+if (defined('__CA_DEFAULT_LOCALE__')) {
+	try {
+		$lqr = $db->query("SELECT locale_id FROM ca_locales WHERE CONCAT(language, '_', country) = ? LIMIT 1", [(string)__CA_DEFAULT_LOCALE__]);
+		if ($lqr && $lqr->nextRow()) { $preferred_locale_id = (int)$lqr->get('locale_id'); }
+	} catch (Exception $e) {
+		// no preferred locale: mig_sql_item_label() then simply takes the lowest locale_id
+	}
+}
+out(sprintf("[map] preferred locale_id for fallback labels = %d (%s)", $preferred_locale_id, defined('__CA_DEFAULT_LOCALE__') ? __CA_DEFAULT_LOCALE__ : '?'));
 
-$mapping     = [];   // item_id => ['label'=>, 'uri'=>, 'kind'=>'opentheso'|'local', 'idno'=>, 'local_label'=>]
-$opentheso_n = 0;
-$local       = [];   // free-text (non-matched) items
+// distinct item_ids actually used by this element's values (non-null only), ALL TABLES.
+// LEFT JOIN: a value pointing at a vanished ca_list_items row must still appear.
+$qr = $db->query(mig_sql_distinct_items(), [$element_id]);
+
+$mapping      = [];   // item_id => ['label'=>, 'uri'=>, 'kind'=>'opentheso'|'local', 'idno'=>, 'local_label'=>]
+$opentheso_n  = 0;
+$local        = [];   // free-text (non-matched) items
+$unlabelled   = [];   // items for which NO usable label could be derived — blocks --apply
 
 while ($qr->nextRow()) {
 	$item_id = (int)$qr->get('item_id');
 	$idno    = (string)$qr->get('idno');
 
-	// fetch the preferred list label (needed for label mode AND for local fallback).
-	$lqr = $db->query(
-		"SELECT name_singular FROM ca_list_item_labels WHERE item_id = ? AND is_preferred = 1 LIMIT 1",
-		[$item_id]
-	);
+	// fetch the preferred list label (needed for label mode AND for the free-text fallback),
+	// best locale first.
+	$lqr = $db->query(mig_sql_item_label(), [$item_id, $preferred_locale_id]);
 	$raw_label = '';
-	if ($lqr->nextRow()) { $raw_label = (string)$lqr->get('name_singular'); }
+	if ($lqr->nextRow()) {
+		$raw_label = (string)$lqr->get('name_singular');
+		if (trim($raw_label) === '') { $raw_label = (string)$lqr->get('name_plural'); }
+	}
 	$decoded_label = mig_decode($raw_label);   // human-readable, no &amp;
 
 	$hit = null;   // ['label'=>canonical, 'uri'=>...]
 	if ($match_mode === 'idno') {
-		if (isset($byId[$idno])) {
+		if ($idno !== '' && isset($byId[$idno])) {
 			$c = $byId[$idno];
 			$hit = ['label' => (string)($c['prefLabel'] ?? ''), 'uri' => (string)($c['uri'] ?? '')];
 		}
@@ -303,25 +356,31 @@ while ($qr->nextRow()) {
 		}
 	}
 
-	if ($hit !== null) {
+	if ($hit !== null && (string)$hit['label'] !== '') {
 		$mapping[$item_id] = [
-			'label'       => $hit['label'],   // canonical Opentheso prefLabel
-			'uri'         => $hit['uri'],
+			'label'       => (string)$hit['label'],   // canonical Opentheso prefLabel
+			'uri'         => (string)$hit['uri'],
 			'kind'        => 'opentheso',
 			'idno'        => $idno,
 			'local_label' => $decoded_label,
 		];
 		$opentheso_n++;
-	} else {
-		$entry = [
-			'label'       => $decoded_label,  // free text: decoded + trimmed local label
-			'uri'         => '',
-			'kind'        => 'local',
-			'idno'        => $idno,
-			'local_label' => $decoded_label,
-		];
-		$mapping[$item_id] = $entry;
-		$local[] = ['item_id' => $item_id] + $entry;
+		continue;
+	}
+
+	// FREE TEXT FALLBACK — the label, NEVER the numeric item_id (DEFECT 2).
+	$fallback = mig_fallback_label($raw_label, $idno);
+	$entry = [
+		'label'       => $fallback,
+		'uri'         => '',
+		'kind'        => 'local',
+		'idno'        => $idno,
+		'local_label' => $decoded_label,
+	];
+	$mapping[$item_id] = $entry;
+	$local[] = ['item_id' => $item_id] + $entry;
+	if ($fallback === '') {
+		$unlabelled[] = $item_id;
 	}
 }
 
@@ -333,114 +392,277 @@ out(sprintf("[map]   -> free-text (local) = %d", count($local)));
 if (count($local) > 0) {
 	out("[map] free-text (non-matched) items (stored as 'label||', no URI):");
 	foreach ($local as $l) {
-		out(sprintf("        item_id=%-6d idno=%-40s label=%s", $l['item_id'], $l['idno'], $l['label']));
+		out(sprintf("        item_id=%-6d idno=%-40s label=%s", $l['item_id'], $l['idno'], $l['label'] === '' ? '(AUCUN LIBELLÉ)' : $l['label']));
 	}
 }
-
-// helper: build the CA IS value string "label||uri" for an item_id.
-$buildValue = function (int $item_id) use ($mapping): ?string {
-	if (!isset($mapping[$item_id])) { return null; }
-	$m = $mapping[$item_id];
-	// pipe in a local label would break the label|idno|uri encoding -> replace by '/'.
-	$label = str_replace('|', '/', (string)$m['label']);
-	$uri   = str_replace('|', '', (string)$m['uri']);
-	return $label . '||' . $uri;   // idno segment ALWAYS empty (Opentheso ids non-numeric)
-};
+if (count($unlabelled) > 0) {
+	out(sprintf("[map] ANOMALY: %d item(s) with no usable label at all (no preferred ca_list_item_labels row, no textual idno):", count($unlabelled)));
+	out("        " . implode(', ', array_map('strval', $unlabelled)));
+	out("        These would be written as an EMPTY free-text value; the numeric item_id is never an acceptable label.");
+}
 
 # ----------------------------------------------------------------------
-# Discover the FULL multi-table workload
+# 3. SCAN — every value row of the element, with its owning record
+#     (records AND value rows are both counted on av.element_id, so the two
+#      figures can no longer contradict each other)
 # ----------------------------------------------------------------------
-$qr = $db->query(
-	"SELECT DISTINCT a.table_num, a.row_id
-	 FROM ca_attributes a
-	 JOIN ca_attribute_values av ON av.attribute_id = a.attribute_id
-	 WHERE a.element_id = ? AND av.item_id IS NOT NULL
-	 ORDER BY a.table_num, a.row_id",
-	[$element_id]
-);
-$workload = [];
+$qr = $db->query(mig_sql_scan_values(), [$element_id]);
+
+$rows_by_record    = [];   // "tn/rid" => list of value rows
+$all_rows          = [];   // value_id => row (for the restore file)
 $workload_by_table = [];
 while ($qr->nextRow()) {
 	$tn  = (int)$qr->get('table_num');
 	$rid = (int)$qr->get('row_id');
-	$workload[] = [$tn, $rid];
+	$row = [
+		'table_num'       => $tn,
+		'row_id'          => $rid,
+		'attribute_id'    => (int)$qr->get('attribute_id'),
+		'value_id'        => (int)$qr->get('value_id'),
+		'item_id'         => (int)$qr->get('item_id'),
+		'value_longtext1' => $qr->get('value_longtext1'),
+		'value_longtext2' => $qr->get('value_longtext2'),
+		'value_decimal1'  => $qr->get('value_decimal1'),
+	];
+	$rows_by_record[$tn . '/' . $rid][] = $row;
+	$all_rows[$row['value_id']] = $row;
+}
+foreach ($rows_by_record as $k => $rows) {
+	$tn = (int)substr($k, 0, (int)strpos($k, '/'));
 	$workload_by_table[$tn] = ($workload_by_table[$tn] ?? 0) + 1;
 }
 
-$qr = $db->query(
-	"SELECT COUNT(*) AS n_vals FROM ca_attribute_values av
-	 WHERE av.element_id = ? AND av.item_id IS NOT NULL",
-	[$element_id]
-);
+$n_records = count($rows_by_record);
+$n_values  = count($all_rows);
+
+$qr = $db->query(mig_sql_count_values(true), [$element_id]);
 $qr->nextRow();
-$n_values = (int)$qr->get('n_vals');
+$n_values_null = (int)$qr->get('n');
+
+// Cross-check: the SQL counters and the PHP-side scan must agree, and both are
+// computed on av.element_id. A disagreement here is the DEFECT 1 signature.
+$qr = $db->query(mig_sql_count_values(false), [$element_id]);
+$qr->nextRow();
+$n_values_sql = (int)$qr->get('n');
+$qr = $db->query(mig_sql_workload_records(), [$element_id]);
+$n_records_sql = 0;
+while ($qr->nextRow()) { $n_records_sql++; }
+if ($n_values_sql !== $n_values || $n_records_sql !== $n_records) {
+	abort(sprintf("counter mismatch (scan %d values / %d records vs SQL %d values / %d records) — refusing to continue.",
+		$n_values, $n_records, $n_values_sql, $n_records_sql));
+}
 
 out("");
-out(sprintf("[workload] records to migrate = %d ; value rows (non-null item_id) = %d", count($workload), $n_values));
+out("=====================================================================");
+out(" WORKLOAD (all counters computed on ca_attribute_values.element_id)");
+out("=====================================================================");
+out(sprintf("[workload] value rows with item_id NOT NULL = %d", $n_values));
+out(sprintf("[workload] records carrying them            = %d", $n_records));
+out(sprintf("[workload] value rows with item_id NULL (already migrated or empty) = %d", $n_values_null));
 foreach ($workload_by_table as $tn => $cnt) {
 	$tname = Datamodel::getTableName($tn);
 	out(sprintf("[workload]   table_num=%d (%s): %d record(s)", $tn, ($tname !== null ? $tname : '?'), $cnt));
 }
-if (count($workload) === 0) {
+if ($n_records === 0) {
 	out("[workload] nothing to migrate — item_id is NULL on every value (already migrated or element has 0 values).");
 }
 $n_objects = $workload_by_table[OBJECTS_TABLE_NUM] ?? 0;
 
-$qr = $db->query(
-	"SELECT COUNT(*) AS n FROM ca_attribute_values av
-	 WHERE av.element_id = ? AND av.item_id IS NULL",
-	[$element_id]
-);
-$qr->nextRow();
-out(sprintf("[workload] value rows with item_id NULL (already migrated or empty) = %d", (int)$qr->get('n')));
+# ----------------------------------------------------------------------
+# 3b. Classify the records: live / soft-deleted / dangling
+#     (bulk queries per table — no per-record model load)
+# ----------------------------------------------------------------------
+$record_state = [];   // "tn/rid" => 'live' | 'deleted' | 'dangling'
+foreach ($workload_by_table as $tn => $cnt) {
+	$t_row = Datamodel::getInstanceByTableNum($tn);
+	if (!$t_row) {
+		abort("no model class for table_num=$tn — refusing to continue.");
+	}
+	$tname = $t_row->tableName();
+	$pk    = $t_row->primaryKey();
+	$has_deleted = (bool)$t_row->hasField('deleted');
+
+	$ids = [];
+	foreach ($rows_by_record as $k => $rows) {
+		if ($rows[0]['table_num'] === $tn) { $ids[] = $rows[0]['row_id']; }
+	}
+	$existing = [];
+	$deleted  = [];
+	foreach (array_chunk($ids, 500) as $chunk) {
+		$ph = implode(',', array_fill(0, count($chunk), '?'));
+		$sel = $has_deleted ? "$pk, deleted" : "$pk, 0 AS deleted";
+		$rqr = $db->query("SELECT $sel FROM $tname WHERE $pk IN ($ph)", $chunk);
+		while ($rqr->nextRow()) {
+			$rid = (int)$rqr->get($pk);
+			$existing[$rid] = true;
+			if ((int)$rqr->get('deleted') === 1) { $deleted[$rid] = true; }
+		}
+	}
+	foreach ($ids as $rid) {
+		$k = $tn . '/' . $rid;
+		if (!isset($existing[$rid]))      { $record_state[$k] = 'dangling'; }
+		elseif (isset($deleted[$rid]))    { $record_state[$k] = 'deleted'; }
+		else                              { $record_state[$k] = 'live'; }
+	}
+}
+
+$n_live = $n_deleted = $n_dangling = 0;
+$v_live = $v_deleted = $v_dangling = 0;
+foreach ($rows_by_record as $k => $rows) {
+	switch ($record_state[$k] ?? 'live') {
+		case 'deleted':  $n_deleted++;  $v_deleted  += count($rows); break;
+		case 'dangling': $n_dangling++; $v_dangling += count($rows); break;
+		default:         $n_live++;     $v_live     += count($rows); break;
+	}
+}
+out(sprintf("[workload] live records      = %-7d (%d value rows)", $n_live, $v_live));
+out(sprintf("[workload] soft-deleted      = %-7d (%d value rows) -> %s",
+	$n_deleted, $v_deleted, $exclude_deleted ? 'EXCLUDED by --exclude-deleted' : 'MIGRATED (scoped SQL)'));
+out(sprintf("[workload] dangling row_id   = %-7d (%d value rows) -> MIGRATED (scoped SQL; the record no longer exists)",
+	$n_dangling, $v_dangling));
 
 # ----------------------------------------------------------------------
-# 3. DRY-RUN sample: up to 15 transformations
+# 4. CHECK — full simulation, zero write
 # ----------------------------------------------------------------------
+$plan            = [];   // value_id => ['label'=>, 'uri'=>, 'path'=>'model'|'sql', 'record'=>k]
+$predicted_hybrid  = 0;  // rows that would keep item_id
+$predicted_orphan  = 0;  // rows that would keep a numeric value_longtext1
+$no_mapping        = [];
+$dup_attr_rows     = 0;  // >1 value row of this element under one attribute -> SQL path
+
+foreach ($rows_by_record as $k => $rows) {
+	$state = $record_state[$k] ?? 'live';
+	$by_attr = [];
+	foreach ($rows as $r) { $by_attr[$r['attribute_id']][] = $r; }
+
+	foreach ($rows as $r) {
+		$iid = $r['item_id'];
+		if (!isset($mapping[$iid])) {
+			$no_mapping[$iid] = ($no_mapping[$iid] ?? 0) + 1;
+			$predicted_hybrid++;                       // would be left untouched, item_id kept
+			continue;
+		}
+		if (!mig_should_migrate_deleted($state === 'deleted', $exclude_deleted)) {
+			continue;                                   // deliberately skipped and announced
+		}
+		$m     = $mapping[$iid];
+		$label = (string)$m['label'];
+		if ($label === '') {
+			$predicted_orphan++;                        // empty label is not acceptable either
+		}
+		// The model path is reserved for a top-level element on a live record carrying a
+		// single value of this element under the attribute. Every other case is rewritten
+		// by scoped SQL, which cannot silently fail and cannot blank a container sibling.
+		$use_model = (!$is_sub_element)
+			&& ($state === 'live')
+			&& (count($by_attr[$r['attribute_id']]) === 1);
+		if (!$use_model && !$is_sub_element && $state === 'live') { $dup_attr_rows++; }
+		$plan[$r['value_id']] = [
+			'label'  => $label,
+			'uri'    => (string)$m['uri'],
+			'path'   => $use_model ? 'model' : 'sql',
+			'record' => $k,
+			'state'  => $state,
+		];
+	}
+}
+
+$n_planned = count($plan);
+$n_model   = 0; $n_sql = 0;
+foreach ($plan as $p) { if ($p['path'] === 'model') { $n_model++; } else { $n_sql++; } }
+
+out("");
+out("=====================================================================");
+out(" CHECK (simulation, nothing written)");
+out("=====================================================================");
+out(sprintf("[check] value rows to rewrite        = %d  (model path %d / scoped SQL %d)", $n_planned, $n_model, $n_sql));
+out(sprintf("[check] value rows deliberately left = %d", $n_values - $n_planned));
+if ($exclude_deleted && $v_deleted > 0) {
+	out(sprintf("[check]   of which soft-deleted (--exclude-deleted) = %d value row(s) on %d record(s)", $v_deleted, $n_deleted));
+}
+if ($dup_attr_rows > 0) {
+	out(sprintf("[check] %d value row(s) share an attribute with another value of the same element -> scoped SQL (the model path would give them all the same value).", $dup_attr_rows));
+}
+if (count($no_mapping) > 0) {
+	out(sprintf("[check] ANOMALY: %d item_id(s) with no mapping at all (value row would keep its item_id => hybrid):", count($no_mapping)));
+	foreach ($no_mapping as $iid => $cnt) { out(sprintf("        item_id=%-8d %d value row(s)", $iid, $cnt)); }
+}
+if ($predicted_orphan > 0) {
+	out(sprintf("[check] ANOMALY: %d value row(s) would be written with an EMPTY label.", $predicted_orphan));
+}
+out(sprintf("[check] predicted residuals after migration: hybrid=%d orphan=%d (both MUST be 0)", $predicted_hybrid, $predicted_orphan));
+
 out("");
 out("[sample] up to 15 example transformations (table/row, old item_id/label -> new IS value):");
-$qr = $db->query(
-	"SELECT a.table_num, a.row_id, av.value_id, av.item_id
-	 FROM ca_attributes a
-	 JOIN ca_attribute_values av ON av.attribute_id = a.attribute_id
-	 WHERE av.element_id = ? AND av.item_id IS NOT NULL
-	 ORDER BY a.table_num, a.row_id
-	 LIMIT 15",
-	[$element_id]
-);
-while ($qr->nextRow()) {
-	$tn  = (int)$qr->get('table_num');
-	$rid = (int)$qr->get('row_id');
-	$iid = (int)$qr->get('item_id');
-	$old_label = isset($mapping[$iid]) ? $mapping[$iid]['local_label'] : '(?)';
-	$new_val   = $buildValue($iid) ?? '(no mapping)';
-	$kind      = isset($mapping[$iid]) ? $mapping[$iid]['kind'] : '?';
-	out(sprintf("        %s/%-7d item_id=%-6d [%-9s] '%s'  ->  '%s'", (Datamodel::getTableName($tn) ?: $tn), $rid, $iid, $kind, $old_label, $new_val));
+$shown = 0;
+foreach ($plan as $value_id => $p) {
+	if ($shown >= 15) { break; }
+	$r = $all_rows[$value_id];
+	$iid = $r['item_id'];
+	out(sprintf("        %s/%-7d [%-8s %-5s] item_id=%-6d '%s'  ->  '%s'",
+		(Datamodel::getTableName($r['table_num']) ?: $r['table_num']), $r['row_id'],
+		$p['state'], $p['path'], $iid,
+		$mapping[$iid]['local_label'] ?? '(?)',
+		mig_build_is_value($p['label'], $p['uri'])));
+	$shown++;
 }
+
+$check_failed = ($predicted_hybrid > 0 || $predicted_orphan > 0 || count($unlabelled) > 0);
 
 if (!$apply) {
 	out("");
 	out("=====================================================================");
-	out(" DRY-RUN complete. No datatype change, no value writes were performed.");
+	out(sprintf(" %s complete. No datatype change, no value writes were performed.", $mode));
 	out(" Backups + rollback SQL are in: " . SCRATCHPAD);
-	out(" Re-run with --apply to perform the migration.");
+	out($check_failed
+		? " RESULT: NOT SAFE to --apply — fix the anomalies above first."
+		: " RESULT: safe to --apply (0 residual predicted).");
 	out("=====================================================================");
-	exit(0);
+	exit($check_failed ? 2 : 0);
+}
+
+if ($check_failed) {
+	out("");
+	abort("--check predicts " . $predicted_hybrid . " hybrid and " . $predicted_orphan . " orphaned row(s) (and "
+		. count($unlabelled) . " unlabelled item(s)). Refusing to --apply. Nothing was written.");
 }
 
 # ----------------------------------------------------------------------
-# 4. APPLY
+# 5. RESTORE FILE — written BEFORE the first write
+# ----------------------------------------------------------------------
+if ($backup_file === '') {
+	$backup_file = SCRATCHPAD . '/restore_values_' . $element_id . '.sql';
+}
+if (is_file($backup_file)) {
+	abort("--backup target already exists, refusing to overwrite: " . $backup_file);
+}
+$fh = @fopen($backup_file, 'w');
+if (!$fh) { abort("cannot open --backup file for writing: " . $backup_file); }
+fwrite($fh, "-- Restore script for element_id=" . $element_id . " (" . $cur_code . ") on database " . EXPECTED_DB . "\n");
+fwrite($fh, "-- Generated " . date('c') . " by migrate_element_to_is.php before --apply.\n");
+fwrite($fh, "-- One UPDATE per touched ca_attribute_values row, restoring its pre-migration payload.\n");
+fwrite($fh, "START TRANSACTION;\n");
+foreach (array_keys($plan) as $value_id) {
+	fwrite($fh, mig_backup_statement($all_rows[$value_id]) . "\n");
+}
+fwrite($fh, "COMMIT;\n");
+fclose($fh);
+out("");
+out(sprintf("[backup] restore script         -> %s (%d row(s))", $backup_file, $n_planned));
+
+# ----------------------------------------------------------------------
+# 6. APPLY
 # ----------------------------------------------------------------------
 out("");
 out("=====================================================================");
-out(" APPLYING migration (transactional)");
+out(" APPLYING migration (single transaction)");
 out("=====================================================================");
 
 require_once(__CA_LIB_DIR__ . '/Db/Transaction.php');
 $trans = new Transaction($db);
 
 try {
-	# --- 4a. Convert the element definition to InformationService ---
+	# --- 6a. Convert the element definition to InformationService ---
 	$t_element = new ca_metadata_elements();
 	$t_element->setTransaction($trans);
 	if (!$t_element->load($element_id)) { throw new Exception("cannot load ca_metadata_elements " . $element_id); }
@@ -455,13 +677,13 @@ try {
 		if ($t_element->numErrors() > 0) {
 			throw new Exception("element conversion failed: " . join(' | ', $t_element->getErrors()));
 		}
-		out("[4a] element " . $element_id . " converted to datatype=" . IS_DATATYPE . " (service=" . IS_SERVICE . ", thesaurus=" . $thesaurus . ")");
+		out("[6a] element " . $element_id . " converted to datatype=" . IS_DATATYPE . " (service=" . IS_SERVICE . ", thesaurus=" . $thesaurus . ")");
 	} else {
 		$t_element->setMode(ACCESS_WRITE);
 		$t_element->setSetting('service', IS_SERVICE);
 		$t_element->setSetting('thesaurus', $thesaurus);
 		$t_element->update();
-		out("[4a] element already datatype=" . IS_DATATYPE . "; ensured service/thesaurus settings.");
+		out("[6a] element already datatype=" . IS_DATATYPE . "; ensured service/thesaurus settings.");
 	}
 
 	// flush element caches so the new datatype is picked up when reloading rows.
@@ -470,134 +692,130 @@ try {
 	if (class_exists('CompositeCache')) { @CompositeCache::flush('ElementSets'); @CompositeCache::flush('ElementList'); }
 	if (class_exists('ca_attributes') && property_exists('ca_attributes', 's_ca_attributes_element_instance_cache')) {
 		ca_attributes::$s_ca_attributes_element_instance_cache = [];
-		out("[4a] purged ca_attributes::\$s_ca_attributes_element_instance_cache (stale element-instance cache).");
+		out("[6a] purged ca_attributes::\$s_ca_attributes_element_instance_cache (stale element-instance cache).");
 	}
 
-	# --- 4b. Migrate values, MULTI-TABLE, record by record ---
-	$total = count($workload);
-	out("[4b] records to process (all tables): $total");
-
-	$migrated_value_ids = [];
-	$ok = 0; $skip = 0; $fail = 0; $attrs_edited = 0;
-	$deleted_sql_migrated = 0;
+	# --- 6b. Rewrite the values, record by record, following the plan ---
 	$trans_db = $trans->getDb();
+	$ok = 0; $fail = 0;
+	$written_model = 0; $written_sql = 0; $repaired = 0;
+	$i = 0;
 
-	$table_has_deleted = [];
+	$rewrite_sql = function (int $value_id, string $label, string $uri) use ($trans_db): void {
+		$trans_db->query(mig_sql_rewrite_value(), [
+			str_replace('|', '/', $label),
+			str_replace('|', '', $uri),
+			$value_id,
+		]);
+	};
 
-	foreach ($workload as $i => $tr) {
-		list($table_num, $row_id) = $tr;
-
-		$vqr = $db->query(
-			"SELECT a.attribute_id, av.value_id, av.item_id
-			 FROM ca_attributes a
-			 JOIN ca_attribute_values av ON av.attribute_id = a.attribute_id
-			 WHERE a.table_num = ? AND a.row_id = ? AND av.element_id = ? AND av.item_id IS NOT NULL",
-			[$table_num, $row_id, $element_id]
-		);
-		$attr_rows = [];
-		while ($vqr->nextRow()) {
-			$attr_rows[(int)$vqr->get('attribute_id')] = [
-				'value_id' => (int)$vqr->get('value_id'),
-				'item_id'  => (int)$vqr->get('item_id'),
-			];
+	foreach ($rows_by_record as $k => $rows) {
+		$i++;
+		$planned_here = [];
+		foreach ($rows as $r) {
+			if (isset($plan[$r['value_id']])) { $planned_here[$r['value_id']] = $r; }
 		}
-		if (!$attr_rows) { $skip++; continue; }
+		if (!$planned_here) { continue; }
 
-		$t_row = Datamodel::getInstanceByTableNum($table_num);
-		if (!$t_row) {
-			throw new Exception("no model class for table_num=$table_num (row_id=$row_id) — rolling back.");
-		}
-		$table_name = $t_row->tableName();
-		$t_row->setTransaction($trans);
-
-		$is_deleted = false;
-		$loaded = $t_row->load($row_id);
-		if ($loaded && !array_key_exists($table_num, $table_has_deleted)) {
-			$table_has_deleted[$table_num] = (bool)$t_row->hasField('deleted');
-		}
-		if ($loaded && ($table_has_deleted[$table_num] ?? false)) {
-			$is_deleted = ((int)$t_row->get('deleted') === 1);
+		$model_rows = [];
+		foreach ($planned_here as $vid => $r) {
+			if ($plan[$vid]['path'] === 'model') { $model_rows[$r['attribute_id']] = $r; }
 		}
 
-		if ($is_deleted) {
-			foreach ($attr_rows as $attribute_id => $r) {
-				$new_val = $buildValue($r['item_id']);
-				if ($new_val === null) {
-					out(sprintf("      %s/%-7d value %-8d SKIP no mapping for item_id=%d", $table_name, $row_id, $r['value_id'], $r['item_id']));
-					continue;
-				}
-				$m = $mapping[$r['item_id']];
-				$label = str_replace('|', '/', (string)$m['label']);
-				$uri   = str_replace('|', '', (string)$m['uri']);
-				$trans_db->query(
-					"UPDATE ca_attribute_values SET value_longtext1 = ?, value_longtext2 = ?, item_id = NULL WHERE value_id = ?",
-					[$label, $uri, $r['value_id']]
-				);
-				$migrated_value_ids[] = $r['value_id'];
-				$attrs_edited++;
-				$deleted_sql_migrated++;
+		if ($model_rows) {
+			$table_num = $rows[0]['table_num'];
+			$row_id    = $rows[0]['row_id'];
+			$t_row = Datamodel::getInstanceByTableNum($table_num);
+			if (!$t_row) { throw new Exception("no model class for table_num=$table_num (row_id=$row_id) — rolling back."); }
+			$t_row->setTransaction($trans);
+			if (!$t_row->load($row_id)) {
+				throw new Exception($t_row->tableName() . " row $row_id could not be loaded although the scan said it exists — rolling back.");
 			}
-			$ok++;
-			continue;
-		}
-
-		$edited = 0;
-		$edited_value_ids = [];
-		foreach ($attr_rows as $attribute_id => $r) {
-			$new_val = $buildValue($r['item_id']);
-			if ($new_val === null) {
-				out(sprintf("      %s/%-7d attr %-8d SKIP no mapping for item_id=%d", $table_name, $row_id, $attribute_id, $r['item_id']));
-				continue;
+			foreach ($model_rows as $attribute_id => $r) {
+				$p = $plan[$r['value_id']];
+				$t_row->editAttribute($attribute_id, $element_code, [$element_code => mig_build_is_value($p['label'], $p['uri'])]);
 			}
-			$t_row->editAttribute($attribute_id, $element_code, [$element_code => $new_val]);
-			$edited++;
-			$edited_value_ids[] = $r['value_id'];
+			$t_row->update();
+			if ($t_row->numErrors() > 0) {
+				out(sprintf("      %s/%-7d FAIL %s", $t_row->tableName(), $row_id, join(' | ', $t_row->getErrors())));
+				$fail++;
+				throw new Exception($t_row->tableName() . " row $row_id update failed — rolling back entire migration.");
+			}
+			$written_model += count($model_rows);
 		}
 
-		if ($edited === 0) { $skip++; continue; }
-
-		$t_row->update();
-		if ($t_row->numErrors() > 0) {
-			out(sprintf("      %s/%-7d FAIL %s", $table_name, $row_id, join(' | ', $t_row->getErrors())));
-			$fail++;
-			throw new Exception("$table_name row $row_id update failed — rolling back entire migration.");
+		// scoped SQL for container sub-elements, soft-deleted records, dangling records
+		// and duplicate value rows.
+		foreach ($planned_here as $vid => $r) {
+			if ($plan[$vid]['path'] === 'sql') {
+				$rewrite_sql($vid, $plan[$vid]['label'], $plan[$vid]['uri']);
+				$written_sql++;
+			}
 		}
 		$ok++;
-		$attrs_edited += $edited;
-		foreach ($edited_value_ids as $vid) { $migrated_value_ids[] = $vid; }
 
-		if ((($i + 1) % 200) === 0) {
-			out(sprintf("      ...progress %d/%d (OK=%d SKIP=%d FAIL=%d)", $i + 1, $total, $ok, $skip, $fail));
+		if (($i % 200) === 0) {
+			out(sprintf("      ...progress %d/%d records (model=%d sql=%d)", $i, $n_records, $written_model, $written_sql));
 		}
 	}
 
-	out(sprintf("[4b] done. records OK=%d SKIP=%d FAIL=%d ; attribute values edited=%d (of which %d soft-deleted via direct SQL).",
-		$ok, $skip, $fail, $attrs_edited, $deleted_sql_migrated));
+	out(sprintf("[6b] records processed=%d ; value rows written: model path=%d, scoped SQL=%d.", $ok, $written_model, $written_sql));
+	if ($fail > 0) { throw new Exception("$fail record(s) failed — rolling back."); }
 
-	if ($fail > 0) {
-		throw new Exception("$fail record(s) failed — rolling back.");
+	# --- 6c. READ BACK every planned row and repair the ones the model did not write ---
+	# This is the fix for the second code path: ca_attributes::editAttribute can skip a
+	# value silently, InformationServiceAttributeValue::parseValue can answer
+	# `_dont_save`, and BaseModelWithAttributes::editAttribute queues nothing when it
+	# believes nothing changed. In all those cases the row keeps the numeric item_id
+	# that ListAttributeValue::parseValue had stored in value_longtext1.
+	$verified = [];
+	$repair_reasons = [];
+	$value_ids = array_keys($plan);
+	foreach (array_chunk($value_ids, 500) as $chunk) {
+		$vqr = $trans_db->query(mig_sql_read_values(count($chunk)), $chunk);
+		while ($vqr->nextRow()) {
+			$vid = (int)$vqr->get('value_id');
+			$row = [
+				'item_id'         => $vqr->get('item_id'),
+				'value_longtext1' => $vqr->get('value_longtext1'),
+				'value_longtext2' => $vqr->get('value_longtext2'),
+			];
+			$expected = mig_expected_row($plan[$vid]['label'], $plan[$vid]['uri']);
+			if (!mig_row_matches_expected($row, $expected)) {
+				$reason = mig_row_residual_reason($row);
+				$reason = ($reason === '' ? 'mismatch' : $reason);
+				$repair_reasons[$reason] = ($repair_reasons[$reason] ?? 0) + 1;
+				$rewrite_sql($vid, $plan[$vid]['label'], $plan[$vid]['uri']);
+				$repaired++;
+			}
+			$verified[$vid] = true;
+		}
+	}
+	$missing = array_diff($value_ids, array_keys($verified));
+	if ($missing) {
+		throw new Exception(count($missing) . " planned value row(s) vanished during the migration (value_id " . implode(',', array_slice($missing, 0, 10)) . "...) — rolling back.");
+	}
+	out(sprintf("[6c] read-back of %d row(s): %d repaired by scoped SQL (model path had not written them).", count($verified), $repaired));
+	foreach ($repair_reasons as $reason => $cnt) {
+		out(sprintf("[6c]   %-9s : %d row(s)", $reason, $cnt));
 	}
 
-	# --- 4c. [B1] Reset item_id to NULL — SCOPED to the migrated value_ids only ---
-	$scoped_value_ids = array_values(array_unique($migrated_value_ids));
-	$b1_affected = 0;
-	$batch = 500;
-	for ($off = 0; $off < count($scoped_value_ids); $off += $batch) {
-		$chunk = array_slice($scoped_value_ids, $off, $batch);
-		if (!$chunk) { break; }
-		$ph = implode(',', array_fill(0, count($chunk), '?'));
-		$trans_db->query(
-			"UPDATE ca_attribute_values SET item_id = NULL
-			 WHERE element_id = ? AND item_id IS NOT NULL AND value_id IN ($ph)",
-			array_merge([$element_id], $chunk)
-		);
-		$b1_affected += (int)$trans_db->affectedRows();
+	# --- 6d. Final integrity assertion, INSIDE the transaction (DEFECT 3) ---
+	$vqr = $trans_db->query(mig_sql_hybrid_check(), [$element_id]);
+	$vqr->nextRow();
+	$hybrid_n = (int)$vqr->get('n');
+
+	$vqr = $trans_db->query(mig_sql_orphan_check(), [$element_id]);
+	$vqr->nextRow();
+	$orphan_n = (int)$vqr->get('n');
+
+	$tolerated_hybrid = $exclude_deleted ? $v_deleted : 0;
+	if ($hybrid_n > $tolerated_hybrid || $orphan_n !== 0) {
+		throw new Exception(sprintf(
+			"integrity assertion FAILED before commit: %d hybrid row(s) (tolerated %d) and %d orphaned row(s) for element_id=%d, ALL TABLES.",
+			$hybrid_n, $tolerated_hybrid, $orphan_n, $element_id));
 	}
-	$expected_model_reset = $attrs_edited - $deleted_sql_migrated;
-	out(sprintf("[4c] item_id reset to NULL on %d migrated row(s) via scoped value_id IN(...) (expected model-path edits = %d).", $b1_affected, $expected_model_reset));
-	if ($b1_affected !== $expected_model_reset) {
-		out(sprintf("[4c] WARNING: scoped reset count (%d) != model-path edited count (%d).", $b1_affected, $expected_model_reset));
-	}
+	out(sprintf("[6d] integrity OK inside the transaction: hybrid=%d (tolerated %d) orphan=%d.", $hybrid_n, $tolerated_hybrid, $orphan_n));
 
 	$trans->commit();
 	out("[apply] transaction COMMITTED.");
@@ -609,7 +827,7 @@ try {
 }
 
 # ----------------------------------------------------------------------
-# 5. POST-APPLY VERIFICATION (read-only)
+# 7. POST-COMMIT REPORT (read-only)
 # ----------------------------------------------------------------------
 out("");
 out("[verify] element datatype now:");
@@ -650,39 +868,15 @@ while ($qr->nextRow()) {
 		(string)$qr->get('value_longtext2')));
 }
 
-out("[verify] asserting integrity across ALL tables for element_id=" . $element_id . " ...");
-
-$qr = $db->query(
-	"SELECT COUNT(*) AS n FROM ca_attribute_values av
-	 WHERE av.element_id = ? AND av.item_id IS NOT NULL
-	   AND av.value_longtext1 IS NOT NULL AND av.value_longtext1 <> ''",
-	[$element_id]
-);
-$qr->nextRow();
-$hybrid_n = (int)$qr->get('n');
-
-$qr = $db->query(
-	"SELECT COUNT(*) AS n FROM ca_attribute_values av
-	 WHERE av.element_id = ? AND av.item_id IS NULL
-	   AND av.value_longtext1 REGEXP '^[0-9]+$'",
-	[$element_id]
-);
-$qr->nextRow();
-$orphan_n = (int)$qr->get('n');
-
-if ($hybrid_n !== 0 || $orphan_n !== 0) {
-	err(sprintf("[verify] ERROR: %d hybrid row(s) (item_id + longtext1) and %d orphaned row(s) (numeric residual, item_id NULL) for element_id=%d, ALL TABLES.", $hybrid_n, $orphan_n, $element_id));
-	abort("post-apply verification FAILED: hybrid and/or orphaned rows remain.");
-}
-out(sprintf("[verify] OK: 0 hybrid rows AND 0 orphaned rows for element_id=%d across all tables.", $element_id));
-
 out("");
 out(sprintf("[reindex] %d live ca_objects were modified and SHOULD BE REINDEXED (not done by this script).", $n_objects));
-out("          Soft-deleted records migrated via direct SQL do NOT need reindexing.");
+out("          Soft-deleted / dangling records migrated via direct SQL do NOT need reindexing.");
 out("          Run e.g.: php " . CA_BASE_DIR . "/support/utils/caUtils reindex-search-index -t ca_objects");
 out("          If other tables were migrated, reindex them too.");
 out("");
 out("=====================================================================");
-out(" APPLY complete.");
+out(sprintf(" APPLY complete. %d value row(s) migrated (%d model, %d SQL, %d repaired).",
+	$n_planned, $written_model, $written_sql, $repaired));
+out(" Restore script: " . $backup_file);
 out("=====================================================================");
 exit(0);
