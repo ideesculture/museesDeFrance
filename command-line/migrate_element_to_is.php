@@ -228,7 +228,7 @@ $dump_table = function (string $table, string $suffix, string $where) use ($cred
 	}
 	$errf = SCRATCHPAD . '/backup_' . $suffix . '_' . $element_id . '.err';
 	$cmd = sprintf(
-		'mysqldump %s %s %s --where=%s --no-create-info --complete-insert --skip-extended-insert 2>%s > %s',
+		'mysqldump --single-transaction %s %s %s --where=%s --no-create-info --complete-insert --skip-extended-insert 2>%s > %s',
 		$cred, $db_name, escapeshellarg($table),
 		escapeshellarg($where),
 		escapeshellarg($errf), escapeshellarg($f)

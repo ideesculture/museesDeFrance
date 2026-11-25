@@ -136,7 +136,7 @@
     <script type="text/javascript">
         jQuery(document).ready(function()
             {
-                jQuery("#registre_biens_affectes").tablesorter().tablesorterPager({container: $("#searchNav")}); ;
+                if (jQuery("#registre_biens_affectes tbody tr").length) { jQuery("#registre_biens_affectes").tablesorter().tablesorterPager({container: $("#searchNav")}); } /* IdéesCulture 2026-11-25 : tablesorter plante sur un registre vide */ ;
             }
         );
 

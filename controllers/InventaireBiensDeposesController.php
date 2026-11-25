@@ -62,6 +62,8 @@ class InventaireBiensDeposesController extends ActionController
     # Sidebar info handler
     # -------------------------------------------------------
     public function Info($pa_parameters) {
+        // IdéesCulture 2026-11-25 : la vue attend plugin_url (sinon image d'en-tête cherchée à la racine du site -> 404)
+        $this->view->setVar('plugin_url', __CA_URL_ROOT__ . "/app/plugins/museesDeFrance");
         return $this->render('inventaireBiensAffectes/widget_inventaire_info_html.php', true);
     }
 

@@ -98,7 +98,7 @@ if (!isset($campagnes_par_rd) || !$campagnes_par_rd) {
 	</script>
 	
 	<script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
-	<script src='<?php print __CA_URL_ROOT__; ?>/js/jquery/jQueryRotateCompressed.2.2.js'
+	<script src='<?php print __CA_URL_ROOT__; ?>/assets/jquery/jQueryRotateCompressed.2.2.js'
 	        type='text/javascript'></script>
 	<script type="text/javascript">google.charts.load("current", {packages: ["corechart"]});</script>
 
@@ -119,9 +119,13 @@ if (!isset($campagnes_par_rd) || !$campagnes_par_rd) {
             });
         </script>
         <div id="museesDeFrance_rc<?php _p($i); ?>" style="<?php print ($i != 1 ? "display:none;" : ""); ?>">
+            <?php /* IdéesCulture (vicq) 2026-11-25 : pas de graphique sans campagne (Google Charts refuse un tableau
+                     réduit à son en-tête), et une fonction de tracé par RD (le nom unique
+                     drawChart faisait tracer N fois le dernier graphique). */ ?>
+            <?php if (is_array($rd["recolements"] ?? null) && sizeof($rd["recolements"])) { ?>
             <script type="text/javascript">
-                google.charts.setOnLoadCallback(drawChart);
-                function drawChart() {
+                google.charts.setOnLoadCallback(drawChart<?php _p($i);?>);
+                function drawChart<?php _p($i);?>() {
                     var data<?php _p($i);?> = google.visualization.arrayToDataTable([
                         ['Récolés', 'Récolés', 'A récoler', {role: 'annotation'}],
                         <?php
@@ -167,6 +171,10 @@ if (!isset($campagnes_par_rd) || !$campagnes_par_rd) {
             <h2>Suivi graphique</h2>
 
             <div id="chart_div<?php _p($i); ?>" style="width: 744px; height: 220px;"></div>
+            <?php } else { ?>
+            <h2>Suivi graphique</h2>
+            <p><em>Aucune campagne de récolement pour l'instant : le graphique s'affichera dès la première campagne.</em></p>
+            <?php } ?>
 
             <h2>Tableau de progression</h2>
             <table class="listtable">
