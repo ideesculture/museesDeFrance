@@ -13532,7 +13532,7 @@
         </restriction>
       </typeRestrictions>
     </metadataElement>
-    <metadataElement code="extent" datatype="Text">
+    <metadataElement code="mdf_extent" datatype="Text">
       <labels>
         <label locale="en_US">
           <name>Extent and medium of the unit</name>
@@ -20862,7 +20862,7 @@
           </labels>
           <settings/>
           <elements>
-            <metadataElement code="status" datatype="List" list="status_types">
+            <metadataElement code="mdf_status" datatype="List" list="status_types">
               <labels>
                 <label locale="en_US">
                   <name>Status</name>
@@ -32316,8 +32316,8 @@
                 <setting name="sortDirection">ASC</setting>
               </settings>
             </placement>
-            <placement code="ca_attribute_extent">
-              <bundle>ca_attribute_extent</bundle>
+            <placement code="ca_attribute_mdf_extent">
+              <bundle>ca_attribute_mdf_extent</bundle>
               <settings>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
@@ -33397,8 +33397,8 @@
                 <setting name="sortDirection">ASC</setting>
               </settings>
             </placement>
-            <placement code="ca_attribute_extent">
-              <bundle>ca_attribute_extent</bundle>
+            <placement code="ca_attribute_mdf_extent">
+              <bundle>ca_attribute_mdf_extent</bundle>
               <settings>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
