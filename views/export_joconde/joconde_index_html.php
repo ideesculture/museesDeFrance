@@ -1,4 +1,5 @@
-<?php 
+<?php
+require_once(__CA_APP_DIR__."/plugins/museesDeFrance/controllers/FichiersController.php"); 
 	$folders = $this->getVar("folders");
 	$folders_contents = $this->getVar("folders_contents");	
 	$base_url =  __CA_URL_ROOT__."/app/plugins/museesDeFrance/export-joconde";
@@ -11,12 +12,12 @@
 
 <ul>
 <?php foreach($folders as $folder) : ?>
-	<li><?php print $folder; ?> <a href="<?php print $base_url."/".$folder.".zip"; ?>"><span style="color:white;background:darkgrey;font-size:8px;padding:2px 4px;border-radius:6px;">ZIP</span></a</li>
+	<li><?php print $folder; ?> <a href="<?php print FichiersController::url($this->request, "export-joconde/".$folder.".zip"); ?>"><span style="color:white;background:darkgrey;font-size:8px;padding:2px 4px;border-radius:6px;">ZIP</span></a</li>
 <?php if($folders_contents[$folder]) : ?>
 	<ul>
 <?php	foreach($folders_contents[$folder] as $key=>$content) :
 			if($content != "." && $content != ".."): ?>
-				<li><a href="<?php print __CA_URL_ROOT__; ?>/app/plugins/museesDeFrance/export-joconde/<?php print $folder."/".$content; ?>"><?php print $content; ?></a></li>
+				<li><a href="<?php print FichiersController::url($this->request, "export-joconde/".$folder."/".$content); ?>"><?php print $content; ?></a></li>
 <?php		endif;
 		endforeach; ?>
 	</ul>

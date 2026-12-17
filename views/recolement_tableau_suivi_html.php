@@ -1,4 +1,5 @@
 <?php
+require_once(__CA_APP_DIR__."/plugins/museesDeFrance/controllers/FichiersController.php");
 require_once __CA_BASE_DIR__ . '/vendor/phpoffice/phpexcel/Classes/PHPExcel.php';
 require_once __CA_BASE_DIR__ . '/vendor/phpoffice/phpexcel/Classes/PHPExcel/Writer/Excel2007.php';
 
@@ -120,7 +121,7 @@ $vo_phpexcel_writer->save(__CA_BASE_DIR__ . "/app/plugins/museesDeFrance/downloa
 <p>Vous pouvez télécharger depuis cette page le fichier au format .xls (Microsoft Excel).<br/> Ce fichier est lisible
 	également avec OpenOffice ou LibreOffice.</p>
 
-<a class="form-button" href="<?php print __CA_URL_ROOT__; ?>/app/plugins/museesDeFrance/download/tableau-suivi.xlsx">
+<a class="form-button" href="<?php print FichiersController::url($this->request, "download/tableau-suivi.xlsx"); ?>">
 	<span class="form-button">
 		<img class="form-button-left"
 		     src="<?php print __CA_URL_ROOT__; ?>/app/plugins/museesDeFrance/views/images/page_white_excel.png"
