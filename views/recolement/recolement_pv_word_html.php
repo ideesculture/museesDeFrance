@@ -1,4 +1,5 @@
 <?php
+require_once(__CA_APP_DIR__."/plugins/museesDeFrance/controllers/FichiersController.php");
 
 $InfosPv = $this->getVar('InfosPv');
 require_once __CA_BASE_DIR__ . '/app/plugins/museesDeFrance/helpers/Template.php';
@@ -79,7 +80,7 @@ $template->save(__CA_BASE_DIR__ . "/app/plugins/museesDeFrance/download/PV_recol
 	également avec OpenOffice ou LibreOffice.</p>
 
 <a class="form-button"
-   href="<?php print __CA_URL_ROOT__ . "/app/plugins/museesDeFrance/download/PV_recolement_" . $InfosPv["info"]["idno"] . ".docx"; ?>">
+   href="<?php print FichiersController::url($this->request, "download/PV_recolement_" . $InfosPv["info"]["idno"] . ".docx"); ?>">
 	<span class="form-button">
 		<img class="form-button-left"
 		     src="<?php print __CA_URL_ROOT__; ?>/app/plugins/museesDeFrance/views/images/page_white_word.png"

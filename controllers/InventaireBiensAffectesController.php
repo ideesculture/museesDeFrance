@@ -1,4 +1,5 @@
 <?php
+require_once(__CA_APP_DIR__."/plugins/museesDeFrance/controllers/FichiersController.php");
 if(__CollectiveAccess_Schema_Rev__>=178) { $vb_prefix = true;} else { $vb_prefix = false;}
 require_once __CA_APP_DIR__ . "/plugins/museesDeFrance/lib/inventaire/BienAffecte.php";
 require_once __CA_APP_DIR__ . "/plugins/museesDeFrance/lib/inventaire/RegistreBiensAffectes.php";
@@ -313,7 +314,7 @@ class InventaireBiensAffectesController extends ActionController {
 		$command = "cd ".__CA_APP_DIR__."/plugins/museesDeFrance/tmp/ && /usr/local/bin/wkhtmltoimage --footer-right \"[page]/[topage]\" --footer-font-size 8 inventaire.html inventaire.pdf";
 		exec($command, $output);
 
-		return json_encode(["result"=>"ok", "message"=>"<p><a href='".__CA_URL_ROOT__."/app/plugins/museesDeFrance/tmp/inventaire.pdf'>inventaire g&eacute;n&eacute;r&eacute;</a></p>"]);
+		return json_encode(["result"=>"ok", "message"=>"<p><a href='".FichiersController::url($this->request, "tmp/inventaire.pdf")."'>inventaire g&eacute;n&eacute;r&eacute;</a></p>"]);
 		die();
         
     }
@@ -334,7 +335,7 @@ class InventaireBiensAffectesController extends ActionController {
         if($result['exit_status'] === 0){
             // do something if command execution succeeds
             print "---------------------<br/>";
-            print "<a target='_blank' href='".__CA_URL_ROOT__."/app/plugins/museesDeFrance/tmp/inventaire.pdf'>Télécharger l'inventaire généré</a> <small>Attention, fichier souvent de plus 100 MO.</small>";
+            print "<a target='_blank' href='".FichiersController::url($this->request, "tmp/inventaire.pdf")."'>Télécharger l'inventaire généré</a> <small>Attention, fichier souvent de plus 100 MO.</small>";
 
         } else {
             print "Error : ".$result['exit_status'];

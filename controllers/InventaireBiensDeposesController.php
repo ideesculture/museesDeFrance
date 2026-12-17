@@ -1,4 +1,5 @@
 <?php
+require_once(__CA_APP_DIR__."/plugins/museesDeFrance/controllers/FichiersController.php");
 require_once(__CA_APP_DIR__."/plugins/museesDeFrance/lib/inventaire/BienDepose.php");
 /**
  * Created by PhpStorm.
@@ -77,7 +78,7 @@ class InventaireBiensDeposesController extends ActionController
         if($result['exit_status'] === 0){
             // do something if command execution succeeds
             print "---------------------<br/>";
-            print "<a target='_blank' href='".__CA_URL_ROOT__."/app/plugins/museesDeFrance/tmp/inventaire.pdf'>Télécharger l'inventaire généré</a> <small>Attention, fichier souvent de plus 100 MO.</small>";
+            print "<a target='_blank' href='".FichiersController::url($this->request, "tmp/inventaire.pdf")."'>Télécharger l'inventaire généré</a> <small>Attention, fichier souvent de plus 100 MO.</small>";
 
         } else {
             print "Error : ".$result['exit_status'];
