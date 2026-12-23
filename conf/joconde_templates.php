@@ -18,8 +18,16 @@ return [
 	// Templates pour chaque champ (dans l'ordre correspondant aux headers)
 	// Note: Les variables $museo, $item, $credits, $medianame sont calculées dynamiquement
 	'templates' => [
+		// REF = code Muséofile + numéro local (object_id) complété à gauche par des 0
+		// sur 6 chiffres (ex. M0767 + 12447 -> M0767012447, 11 caractères, demande SMF 11/2026).
+		// Stable d'un export à l'autre : object_id ne change jamais pour une notice.
+		// Pas de troncature : un numéro de plus de 6 chiffres arrête l'export.
 		'REF' => function($vt_object, $museo, $item) {
-			return $museo.$item;
+			$item = (string)$item;
+			if (!ctype_digit($item) || strlen($item) > 6) {
+				throw new RuntimeException("REF Joconde : numéro local '{$item}' non numérique ou > 6 chiffres");
+			}
+			return $museo.str_pad($item, 6, '0', STR_PAD_LEFT);
 		},
 		'INV' => "^ca_objects.idno <ifdef code='ca_objects.otherNumber.objectNo'>; <unit relativeto='ca_objects.otherNumber'> ^ca_objects.otherNumber.objectNo (^ca_objects.otherNumber.objectNumberType)</unit></ifdef>",
 		'DOMN' => "^ca_objects.domaine",

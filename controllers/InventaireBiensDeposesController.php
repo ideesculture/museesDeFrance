@@ -80,6 +80,8 @@ class InventaireBiensDeposesController extends ActionController
 
     public function RenderPdf() {
         $wkhtmltopdf_app = $this->opo_external_app_config->get('wkhtmltopdf_app');
+        // CollectiveAccess 2.0 : le réglage est une liste de chemins possibles, plus une chaîne
+        if (is_array($wkhtmltopdf_app)) { $va_executables = array_filter($wkhtmltopdf_app, 'is_executable'); $wkhtmltopdf_app = reset($va_executables); }
         print "<style>html, body {font-family: monospace;}</style>";
         $command = 'cd '.__CA_APP_DIR__.'/plugins/museesDeFrance/tmp/ && '.$wkhtmltopdf_app.' --footer-right "[page]/[topage]" --footer-font-size 8 inventaire.html inventaire.pdf';
         //print $command;

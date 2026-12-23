@@ -127,10 +127,12 @@ class JocondeExporter {
         if (!$set->getPrimaryKey()) {
             throw new RuntimeException("Set '{$setCode}' not found.");
         }
-        $setItems = array_filter(explode(
+        // getWithTemplate() joins units with "; ": trim so ids are clean
+        // (the REF template rejects a non-numeric local number)
+        $setItems = array_values(array_filter(array_map('trim', explode(
             ';',
             $set->getWithTemplate("<unit relativeTo='ca_set_items'>^ca_set_items.row_id</unit>")
-        ));
+        )), 'strlen'));
         $this->log("Set '{$setCode}' resolved to " . count($setItems) . ' notice(s).');
 
         // Iterate over notices
@@ -202,10 +204,15 @@ class JocondeExporter {
     ): array {
         $perObject = ['image_ok' => 0, 'image_failed' => 0, 'no_image' => 0, 'no_credits' => 0];
 
+        // REF exactly as written in the .txt: used for image names and rapport.txt
+        $ref = $this->buildRef($vtObject, $museo, $itemId);
+
+        // Only the primary representation is exported: its rank is 1
+        // (rank = order of the representations in CollectiveAccess, 1 = primary).
         $representationId = $vtObject->getPrimaryRepresentationID();
         $medianame = '';
         if ($representationId) {
-            $medianame = $this->processMedia($vtObject, $representationId, $museo, $itemId,
+            $medianame = $this->processMedia($vtObject, $representationId, $ref, 1,
                                              $refexport, $imgTooSmall, $perObject);
         } else {
             $perObject['no_image']++;
@@ -214,7 +221,7 @@ class JocondeExporter {
         $credits = $vtObject->get('credits_photo');
         if (empty($credits) && $medianame !== '') {
             $perObject['no_credits']++;
-            $sansCredit[] = [$medianame, $vtObject->getWithTemplate('^ca_objects.idno'), $museo . $itemId];
+            $sansCredit[] = [$medianame, $vtObject->getWithTemplate('^ca_objects.idno'), $ref];
         }
 
         $row = [];
@@ -229,24 +236,44 @@ class JocondeExporter {
     }
 
     /**
-     * Copy / resize the primary representation into the export media dir.
-     * Returns the media filename (used in REFIM) or '' if the image was
-     * dropped (too small, or copy failed).
+     * REF of a notice, computed by the REF template and post-processed the
+     * same way as in the .txt, so image names and rapport.txt match it.
+     */
+    private function buildRef(ca_objects $vtObject, string $museo, string $itemId): string {
+        $template = $this->templates['REF'] ?? null;
+        if (is_callable($template)) {
+            $ref = $template($vtObject, $museo, $itemId, '', '');
+        } elseif (is_string($template)) {
+            $ref = $vtObject->getWithTemplate($template);
+        } else {
+            $ref = $museo . $itemId;
+        }
+        $constantFields = $this->config->get('JocondeConstantFields') ?: [];
+        return $this->postProcessField('REF', $ref, $constantFields);
+    }
+
+    /**
+     * Copy / resize a representation into the export media dir.
+     * The file is named REF_rank.ext (e.g. M0767012447_1.jpg): stable across
+     * exports, independent of the representation id, extension of the copied
+     * file kept. Returns the media filename (used in REFIM) or '' if the
+     * image was dropped (too small, or copy failed).
      */
     private function processMedia(
-        ca_objects $vtObject, int $representationId, string $museo, string $itemId,
+        ca_objects $vtObject, int $representationId, string $ref, int $rank,
         string $refexport, array &$imgTooSmall, array &$perObject
     ): string {
         $rep = new ca_object_representations($representationId);
         $vsMediaName = $rep->get('original_filename');
         $vsMediaPath = $rep->getMediaPath('media', 'large');
-        $medianame = $museo . '00_' . $representationId . '_1.jpg';
+        $ext = pathinfo((string)$vsMediaPath, PATHINFO_EXTENSION);
+        $medianame = $ref . '_' . $rank . ($ext !== '' ? '.' . $ext : '');
         $mediapath = $this->exportRoot . '/' . $refexport . '/media/' . $medianame;
         $mediaSize = @getimagesize($vsMediaPath);
         if (!$mediaSize) {
             $perObject['image_failed']++;
             $imgTooSmall[] = [$vsMediaName, $vtObject->getWithTemplate('^ca_objects.idno'),
-                              $museo . $itemId, 'image illisible'];
+                              $ref, 'image illisible'];
             return '';
         }
 
@@ -270,7 +297,7 @@ class JocondeExporter {
                 $perObject['image_ok']++;
             } else {
                 $imgTooSmall[] = [$vsMediaName, $vtObject->getWithTemplate('^ca_objects.idno'),
-                                  $museo . $itemId, 'taille inférieure à 640 x 480 pixels'];
+                                  $ref, 'taille inférieure à 640 x 480 pixels'];
                 $perObject['image_failed']++;
                 return '';
             }
@@ -298,7 +325,7 @@ class JocondeExporter {
                 $perObject['image_ok']++;
             } else {
                 $imgTooSmall[] = [$vsMediaName, $vtObject->getWithTemplate('^ca_objects.idno'),
-                                  $museo . $itemId, 'taille inférieure à 640 x 480 pixels'];
+                                  $ref, 'taille inférieure à 640 x 480 pixels'];
                 $perObject['image_failed']++;
                 return '';
             }

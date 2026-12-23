@@ -1,12 +1,17 @@
 <?php
 require_once(__CA_APP_DIR__."/plugins/museesDeFrance/controllers/FichiersController.php");
-require_once __CA_BASE_DIR__ . '/vendor/phpoffice/phpexcel/Classes/PHPExcel.php';
-require_once __CA_BASE_DIR__ . '/vendor/phpoffice/phpexcel/Classes/PHPExcel/Writer/Excel2007.php';
+// CollectiveAccess 2.0 livre PhpSpreadsheet et plus PHPExcel ; la 1.7 n'a que PHPExcel.
+// Tous les appels de cette vue existent à l'identique dans les deux bibliothèques.
+$vb_phpspreadsheet = class_exists('\\PhpOffice\\PhpSpreadsheet\\Spreadsheet');
+if (!$vb_phpspreadsheet) {
+	require_once __CA_BASE_DIR__ . '/vendor/phpoffice/phpexcel/Classes/PHPExcel.php';
+	require_once __CA_BASE_DIR__ . '/vendor/phpoffice/phpexcel/Classes/PHPExcel/Writer/Excel2007.php';
+}
 
 $campagnes = $this->getVar('campagnes');
 $rd = $this->getVar('rd');
 
-$vo_phpexcel = new PHPExcel();
+$vo_phpexcel = $vb_phpspreadsheet ? new \PhpOffice\PhpSpreadsheet\Spreadsheet() : new PHPExcel();
 
 $vo_phpexcel->getProperties()->setCreator("CollectiveAccess - recolement SMF");
 $vo_phpexcel->getProperties()->setLastModifiedBy("CollectiveAccess - recolement SMF");
@@ -45,10 +50,10 @@ if (!isset($campagnes) || !$campagnes) {
 		//Largeur
 		$sheet->getColumnDimension($column)->setWidth(16.5);
 		//Mettre une bordure sur une case
-		$sheet->getStyle($cell)->getBorders()->getLeft()->setBorderStyle(PHPExcel_Style_Border::BORDER_THIN);
-		$sheet->getStyle($cell)->getBorders()->getRight()->setBorderStyle(PHPExcel_Style_Border::BORDER_THIN);
-		$sheet->getStyle($cell)->getBorders()->getTop()->setBorderStyle(PHPExcel_Style_Border::BORDER_THIN);
-		$sheet->getStyle($cell)->getBorders()->getBottom()->setBorderStyle(PHPExcel_Style_Border::BORDER_THIN);
+		$sheet->getStyle($cell)->getBorders()->getLeft()->setBorderStyle('thin');
+		$sheet->getStyle($cell)->getBorders()->getRight()->setBorderStyle('thin');
+		$sheet->getStyle($cell)->getBorders()->getTop()->setBorderStyle('thin');
+		$sheet->getStyle($cell)->getBorders()->getBottom()->setBorderStyle('thin');
 		$sheet->getStyle($cell)->getFont()->setBold(true);
 	}
 
@@ -75,10 +80,10 @@ if (!isset($campagnes) || !$campagnes) {
 		for ($column = 'A'; $column <= 'L'; $column++) {
 			$cell = $column . $line;
 			//Mettre une bordure sur une case
-			$sheet->getStyle($cell)->getBorders()->getLeft()->setBorderStyle(PHPExcel_Style_Border::BORDER_THIN);
-			$sheet->getStyle($cell)->getBorders()->getRight()->setBorderStyle(PHPExcel_Style_Border::BORDER_THIN);
-			$sheet->getStyle($cell)->getBorders()->getTop()->setBorderStyle(PHPExcel_Style_Border::BORDER_THIN);
-			$sheet->getStyle($cell)->getBorders()->getBottom()->setBorderStyle(PHPExcel_Style_Border::BORDER_THIN);
+			$sheet->getStyle($cell)->getBorders()->getLeft()->setBorderStyle('thin');
+			$sheet->getStyle($cell)->getBorders()->getRight()->setBorderStyle('thin');
+			$sheet->getStyle($cell)->getBorders()->getTop()->setBorderStyle('thin');
+			$sheet->getStyle($cell)->getBorders()->getBottom()->setBorderStyle('thin');
 		}
 
 		$sheet->getRowDimension(1)->setRowHeight(-1);
@@ -90,27 +95,14 @@ if (!isset($campagnes) || !$campagnes) {
 	$sheet->getStyle('A1')->getFont()->setSize(16);
 	$sheet->getStyle('A1')->getFont()->setBold(true);
 
-	$sheet->getRowDimension('3')->setRowHeight(33);
+	$sheet->getRowDimension(3)->setRowHeight(33);
 
-	$sheet->duplicateStyleArray(
-		array(
-			'alignment' => array(
-				'wrap' => true,
-				'horizontal' => PHPExcel_Style_Alignment::HORIZONTAL_CENTER,
-				'vertical' => PHPExcel_Style_Alignment::VERTICAL_CENTER
-			)
-		), 'A3:L3');
-	$sheet->duplicateStyleArray(
-		array(
-			'alignment' => array(
-				'wrap' => true,
-				'vertical' => PHPExcel_Style_Alignment::VERTICAL_CENTER
-			)
-		), 'A4:L256');
+	$sheet->getStyle('A3:L3')->getAlignment()->setWrapText(true)->setHorizontal('center')->setVertical('center');
+	$sheet->getStyle('A4:L256')->getAlignment()->setWrapText(true)->setVertical('center');
 
 }
 
-$vo_phpexcel_writer = new PHPExcel_Writer_Excel2007($vo_phpexcel);
+$vo_phpexcel_writer = $vb_phpspreadsheet ? new \PhpOffice\PhpSpreadsheet\Writer\Xlsx($vo_phpexcel) : new PHPExcel_Writer_Excel2007($vo_phpexcel);
 $vo_phpexcel_writer->save(__CA_BASE_DIR__ . "/app/plugins/museesDeFrance/download/tableau-suivi.xlsx");
 
 ?>

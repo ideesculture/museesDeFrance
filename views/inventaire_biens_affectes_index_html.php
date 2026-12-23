@@ -103,7 +103,7 @@
     if(is_array($va_objects)) {
         foreach ($va_objects as $vt_object) {
             // Ignore object if draft mode is off and object hasn't been validated
-            if ($vb_hide_drafts && $vt_object->get(validated) === "0") continue;
+            if ($vb_hide_drafts && $vt_object->get("validated") === "0") continue;
 
             print ($i % 2 == 0 ? "<tr>" : "<tr class='odd'>");
 
@@ -136,7 +136,7 @@
     <script type="text/javascript">
         jQuery(document).ready(function()
             {
-                if (jQuery("#registre_biens_affectes tbody tr").length) { jQuery("#registre_biens_affectes").tablesorter().tablesorterPager({container: $("#searchNav")}); } /* IdéesCulture 2026-11-25 : tablesorter plante sur un registre vide */ ;
+                if (!jQuery.browser) { jQuery.browser = { msie: false }; } /* jQuery 3 : le pager de tablesorter lit encore jQuery.browser */ if (jQuery("#registre_biens_affectes tbody tr").length) { jQuery("#registre_biens_affectes").tablesorter().tablesorterPager({container: $("#searchNav")}); } /* IdéesCulture 2026-11-25 : tablesorter plante sur un registre vide */ ;
             }
         );
 
