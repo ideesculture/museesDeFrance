@@ -188,8 +188,7 @@ class JocondeController extends ActionController
 	# -------------------------------------------------------
 	public function Info($pa_parameters)
 	{
-		$this->view->setVar('campagnes_rd', $this->opa_infos_campagnes_par_recolement_decennal);
-		return $this->render('widget_recolement_info_html.php', true);
+		return $this->render('export_joconde/widget_joconde_info_html.php', true);
 	}
 }
 

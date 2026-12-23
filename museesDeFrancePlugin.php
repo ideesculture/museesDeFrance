@@ -179,32 +179,12 @@ class museesDeFrancePlugin extends BaseApplicationPlugin
                 )
             );
 
-            if($this->opo_config->get('installProfileThesaurus')) {
-                $va_menu_items['smf5'] = array(
-                    'displayName' => _t("Installation"),
-                    "default" => array(
-                        'module' => 'museesDeFrance',
-                        'controller' => 'InstallProfileThesaurus',
-                        'action' => 'Index'
-                    )
-                );
-            }
-
-			$va_menu_items['smf6'] = array(
-				'displayName' => _t("À propos (Musées de France)"),
-				"default" => array(
-					'module' => 'museesDeFrance',
-					'controller' => 'InventaireBiensAffectes',
-					'action' => 'About'
-				)
-			);
-
 			if (!isset($pa_menu_bar['idc_tools'])) { $pa_menu_bar['idc_tools'] = array('displayName' => _t("Outils")); }
 			$pa_menu_bar['idc_tools']['navigation'] = $va_menu_items;
 		}
 	
 		print "<script type='text/javascript'>".file_get_contents(__CA_APP_DIR__."/plugins/museesDeFrance/assets/js/delimiteur.js")."</script>";
-		print "<link rel='stylesheet' href='".__CA_URL_ROOT__."/app/plugins/museesDeFrance/assets/css/delimiteur.css' type='text/css' media='all'> yea";
+		print "<link rel='stylesheet' href='".__CA_URL_ROOT__."/app/plugins/museesDeFrance/assets/css/delimiteur.css' type='text/css' media='all'>";
 
 		// --- Arborescent thesaurus picker (ALL SMFThesaurus InformationService elements) ---
 		// Loaded globally; the attach script is a no-op on pages that contain no
@@ -310,6 +290,18 @@ class museesDeFrancePlugin extends BaseApplicationPlugin
 			"handler" => array(
 				"module" => "museesDeFrance",
 				"controller" => "InventaireBiensDeposes",
+				"action" => 'Info',
+				"isplugin" => true),
+			"requires" => array(),
+			"parameters" => array()
+		);
+		$pa_widgets_config["museesDeFranceJocondeInfo"] = array(
+			"domain" => array(
+				"module" => "museesDeFrance",
+				"controller" => "Joconde"),
+			"handler" => array(
+				"module" => "museesDeFrance",
+				"controller" => "Joconde",
 				"action" => 'Info',
 				"isplugin" => true),
 			"requires" => array(),

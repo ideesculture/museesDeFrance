@@ -1,6 +1,8 @@
 <?php
 require_once(__CA_APP_DIR__."/plugins/museesDeFrance/controllers/FichiersController.php");
 require_once(__CA_APP_DIR__."/plugins/museesDeFrance/lib/inventaire/BienDepose.php");
+require_once(__CA_APP_DIR__."/plugins/museesDeFrance/lib/inventaire/RegistreBiensDeposes.php");
+require_once(__CA_APP_DIR__."/plugins/museesDeFrance/lib/inventaire/InventaireStorageGuard.php");
 /**
  * Created by PhpStorm.
  * User: gautier
@@ -9,6 +11,8 @@ require_once(__CA_APP_DIR__."/plugins/museesDeFrance/lib/inventaire/BienDepose.p
  */
 class InventaireBiensDeposesController extends ActionController
 {
+    use InventaireStorageGuard;
+
     # -------------------------------------------------------
     #
     # -------------------------------------------------------
@@ -20,10 +24,14 @@ class InventaireBiensDeposesController extends ActionController
 
     public function Index()
     {
+        if (!$this->storageReady()) { return; }
+        $this->view->setVar('plugin_dir', __CA_BASE_DIR__ . "/app/plugins/museesDeFrance");
+        $this->view->setVar('registre', new RegistreBiensDeposes());
         $this->render('inv_bd/inventaire_biens_deposes_index_html.php');
     }
     public function Transfert()
     {
+        if (!$this->storageReady()) { return; }
         $vs_object_id = $this->request->getParameter("id",pInteger);
 
         $vt_object = new ca_objects($vs_object_id);
@@ -40,6 +48,7 @@ class InventaireBiensDeposesController extends ActionController
 
     public function Modification()
     {
+        if (!$this->storageReady()) { return; }
         $vo_biendepose = new BienDepose("1");
         $vo_biendepose->set("epoque","Louis XV");
         $vo_biendepose->set("designation","Le titre");
@@ -48,6 +57,7 @@ class InventaireBiensDeposesController extends ActionController
 
     public function Creation()
     {
+        if (!$this->storageReady()) { return; }
         $vo_biendepose = new BienDepose("2");
         $vo_biendepose->set("designation","Titre 2");
         $vo_biendepose->set("epoque","Louis XVI");

@@ -85,7 +85,7 @@
 <div style="clear: both;"><!-- empty --></div>
 <div class="sectionBox">
     <a href="#" id="showRefine" onclick="jQuery('#searchRefineBox').slideDown();jQuery('#showRefine').hide();" data-original-title="Affiner les résultats" style="display: block;">
-        <?php print caNavIcon($this->request,__CA_NAV_ICON_FILTER__); ?>
+        <?php print caNavIcon(__CA_NAV_ICON_FILTER__, 1); ?>
 
     </a>
     <table id="registre_biens_affectes" class="listtable">

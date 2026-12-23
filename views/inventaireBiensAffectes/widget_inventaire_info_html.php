@@ -34,15 +34,8 @@
 
 <h3>Documentation :
 	<div>Service des musées de France :<br/>
-		<a class='button'
-		   href="http://www.culture.gouv.fr/documentation/joconde/fr/partenaires/AIDEMUSEES/inventaire-informatise.htm">Inventaire
-			informatisé</a><br/>
-        <a class='button'
-           href="
-        http://www.culture.gouv.fr/documentation/joconde/fr/partenaires/AIDEMUSEES/methode.htm
-		<a class='button'
-		   href="http://www.culture.gouv.fr/documentation/joconde/fr/partenaires/AIDEMUSEES/dossier-inp-inv-rec.pdf">Dossier
-			de l'INP</a>
+		<a class='button' href="https://www.culture.gouv.fr/thematiques/musees/pour-les-professionnels/conserver-et-gerer-les-collections/informatiser-les-collections-d-un-musee-de-france/informatisation-reglementaire-des-collections-d-un-musee-de-france/mettre-en-aeuvre-l-edition-informatisee-reglementaire-des-registres-d-inventaire-et-de-depot-d-un-musee-de-france" target="_blank" rel="noopener">Édition informatisée des registres</a><br/>
+		<a class='button' href="https://www.culture.gouv.fr/thematiques/musees/pour-les-professionnels/conserver-et-gerer-les-collections/gerer-les-collections/inventorier-et-recoler-les-collections-des-musees-de-france" target="_blank" rel="noopener">Inventorier et récoler les collections</a><br/>
 	</div>
 </h3>
 <h3>Assistance :
