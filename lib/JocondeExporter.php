@@ -127,10 +127,12 @@ class JocondeExporter {
         if (!$set->getPrimaryKey()) {
             throw new RuntimeException("Set '{$setCode}' not found.");
         }
-        $setItems = array_filter(explode(
+        // getWithTemplate() joins units with "; ": trim so ids are clean
+        // (the REF template rejects a non-numeric local number)
+        $setItems = array_values(array_filter(array_map('trim', explode(
             ';',
             $set->getWithTemplate("<unit relativeTo='ca_set_items'>^ca_set_items.row_id</unit>")
-        ));
+        )), 'strlen'));
         $this->log("Set '{$setCode}' resolved to " . count($setItems) . ' notice(s).');
 
         // Iterate over notices
