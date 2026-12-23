@@ -55,7 +55,7 @@ class museesDeFrancePlugin extends BaseApplicationPlugin
 			$vs_buf = "";
 		}
 
-		if($va_params["caEditorInspectorAppend"]) {
+		if(!empty($va_params["caEditorInspectorAppend"])) {
 			$vs_buf = $va_params["caEditorInspectorAppend"];
 		}
 		
@@ -66,6 +66,7 @@ class museesDeFrancePlugin extends BaseApplicationPlugin
 
 
 		if ($vs_table_name == "ca_objects") {
+			$vs_inventaire_link_text_affectes = $vs_inventaire_link_text_deposes = null;
 
 			$vs_inventaire_url = caNavUrl($this->getRequest(), "museesDeFrance", "InventaireBiensAffectes", "Transfer", array("id"=>$vn_item_id));
 			$vs_depot_url = caNavUrl($this->getRequest(), "museesDeFrance", "InventaireBiensDeposes", "Transfer", array("id"=>$vn_item_id));
@@ -83,13 +84,13 @@ class museesDeFrancePlugin extends BaseApplicationPlugin
 			}
 
 			if ($vs_inventaire_link_text_affectes)
-				$vs_buf = "<div style=\"text-align:center;width:100%;margin-top:10px;\">"
+				$vs_buf .= "<div style=\"text-align:center;width:100%;margin-top:10px;\">"
 					. "<a href=\"" . $vs_inventaire_url . "\" class='form-button-gradient'>"
 					. "<img class='form-button-left' src=\"" . __CA_URL_ROOT__ . "/app/plugins/museesDeFrance/views/images/inventaire_16x16.png\" border='0'>"
 					. $vs_inventaire_link_text_affectes
 					. "</a></div>";
             if ($vs_inventaire_link_text_deposes)
-                $vs_buf = "<div style=\"text-align:center;width:100%;margin-top:10px;\">"
+                $vs_buf .= "<div style=\"text-align:center;width:100%;margin-top:10px;\">"
                     . "<a href=\"" . $vs_depot_url . "\" class='form-button-gradient'>"
                     . "<img class='form-button-left' src=\"" . __CA_URL_ROOT__ . "/app/plugins/museesDeFrance/views/images/inventaire_16x16.png\" border='0'>"
                     . $vs_inventaire_link_text_deposes
@@ -106,7 +107,7 @@ class museesDeFrancePlugin extends BaseApplicationPlugin
 			if ($t_item->get("table_num") == "57") {
 				$vs_action = "updateSet/" . $vn_item_id;
 
-				$vs_buf = "<div style=\"text-align:center;width:100%;margin-top:10px;\">"
+				$vs_buf .= "<div style=\"text-align:center;width:100%;margin-top:10px;\">"
 					. "<a href=\"" . $vs_inventaire_url . "\" class='form-button-gradient'>"
 					. "<img class='form-button-left' src=\"" . __CA_URL_ROOT__ . "/app/plugins/museesDeFrance/views/images/inventaire_16x16.png\" border='0'>"
 					. "Importer dans l'inventaire<br/> des <b>biens affectés</b>"
@@ -133,8 +134,10 @@ class museesDeFrancePlugin extends BaseApplicationPlugin
 				return true;
 			}
 
-			if (isset($pa_menu_bar['recolementsmf_menu'])) {
-				$va_menu_items = $pa_menu_bar['recolementsmf_menu']['navigation'];
+			// The entries join the "Outils" menu shared with the IdéesCulture plugins (key idc_tools),
+			// created here when no other plugin or navigation file has.
+			if (isset($pa_menu_bar['idc_tools'])) {
+				$va_menu_items = $pa_menu_bar['idc_tools']['navigation'];
 				if (!is_array($va_menu_items)) {
 					$va_menu_items = array();
 				}
@@ -177,34 +180,12 @@ class museesDeFrancePlugin extends BaseApplicationPlugin
                 )
             );
 
-            if($this->opo_config->get('installProfileThesaurus')) {
-                $va_menu_items['smf5'] = array(
-                    'displayName' => _t("Installation"),
-                    "default" => array(
-                        'module' => 'museesDeFrance',
-                        'controller' => 'InstallProfileThesaurus',
-                        'action' => 'Index'
-                    )
-                );
-            }
-
-			$va_menu_items['smf6'] = array(
-				'displayName' => _t("A propos"),
-				"default" => array(
-					'module' => 'museesDeFrance',
-					'controller' => 'InventaireBiensAffectes',
-					'action' => 'About'
-				)
-			);
-
-			$pa_menu_bar['recolementsmf_menu'] = array(
-				'displayName' => _t("Procédures<br/>réglementaires"),
-				'navigation' => $va_menu_items
-			);
+			if (!isset($pa_menu_bar['idc_tools'])) { $pa_menu_bar['idc_tools'] = array('displayName' => _t("Outils")); }
+			$pa_menu_bar['idc_tools']['navigation'] = $va_menu_items;
 		}
 	
 		print "<script type='text/javascript'>".file_get_contents(__CA_APP_DIR__."/plugins/museesDeFrance/assets/js/delimiteur.js")."</script>";
-		print "<link rel='stylesheet' href='".__CA_URL_ROOT__."/app/plugins/museesDeFrance/assets/css/delimiteur.css' type='text/css' media='all'> yea";
+		print "<link rel='stylesheet' href='".__CA_URL_ROOT__."/app/plugins/museesDeFrance/assets/css/delimiteur.css' type='text/css' media='all'>";
 
 		// --- Arborescent thesaurus picker (ALL SMFThesaurus InformationService elements) ---
 		// Loaded globally; the attach script is a no-op on pages that contain no
@@ -310,6 +291,18 @@ class museesDeFrancePlugin extends BaseApplicationPlugin
 			"handler" => array(
 				"module" => "museesDeFrance",
 				"controller" => "InventaireBiensDeposes",
+				"action" => 'Info',
+				"isplugin" => true),
+			"requires" => array(),
+			"parameters" => array()
+		);
+		$pa_widgets_config["museesDeFranceJocondeInfo"] = array(
+			"domain" => array(
+				"module" => "museesDeFrance",
+				"controller" => "Joconde"),
+			"handler" => array(
+				"module" => "museesDeFrance",
+				"controller" => "Joconde",
 				"action" => 'Info',
 				"isplugin" => true),
 			"requires" => array(),

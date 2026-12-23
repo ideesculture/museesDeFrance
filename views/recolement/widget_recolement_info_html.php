@@ -29,8 +29,11 @@
 $va_global = $this->getVar('global');
 $va_campagnes_rd = $this->getVar('campagnes_rd');
 
-//var_dump($va_campagnes_rd);die();
+$vs_plugin_url = __CA_URL_ROOT__."/app/plugins/museesDeFrance";
 ?>
+<div>
+	<img src="<?php print $vs_plugin_url; ?>/views/images/inventaire_256x256.png" alt="" style="width: 84%;height:auto;padding-left:8%;"/>
+</div>
 <h3>Statistiques :
 	<div>
 		<?php foreach($va_campagnes_rd as $rd => $va_campagnes) : 
@@ -50,12 +53,8 @@ $va_campagnes_rd = $this->getVar('campagnes_rd');
 </h3>
 <h3>Documentation :
 	<div>Service des musées de France :<br/>
-		<a class='button'
-		   href="http://www.culture.gouv.fr/documentation/joconde/fr/partenaires/AIDEMUSEES/recolement-informatise.htm">Récolement
-			informatisé</a><br/>
-		<a class='button'
-		   href="http://www.culture.gouv.fr/documentation/joconde/fr/partenaires/AIDEMUSEES/dossier-inp-inv-rec.pdf">Dossier
-			de l'INP</a>
+		<a class='button' href="https://www.culture.gouv.fr/thematiques/musees/pour-les-professionnels/conserver-et-gerer-les-collections/gerer-les-collections/inventorier-et-recoler-les-collections-des-musees-de-france" target="_blank" rel="noopener">Inventorier et récoler les collections</a><br/>
+		<a class='button' href="https://www.culture.gouv.fr/thematiques/musees/pour-les-professionnels/conserver-et-gerer-les-collections/informatiser-les-collections-d-un-musee-de-france/informatisation-reglementaire-des-collections-d-un-musee-de-france/L-informatisation-du-post-recolement-decennal-des-collections-d-un-musee-de-France" target="_blank" rel="noopener">Informatisation du post-récolement</a><br/>
 	</div>
 </h3>
 <h3>Assistance :
@@ -63,3 +62,8 @@ $va_campagnes_rd = $this->getVar('campagnes_rd');
 		<a class='button' href="mailto:contact@ideesculture.com">contact@ideesculture.com</a><br/>
 	</div>
 </h3>
+<style>
+    #leftNav #widgets h3 {
+        padding-top: 20px;
+    }
+</style>

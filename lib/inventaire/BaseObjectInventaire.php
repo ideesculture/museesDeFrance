@@ -7,6 +7,7 @@
  */
 
 require_once("InterfaceInventaire.php");
+require_once("InventaireStorage.php");
 require_once(__CA_LIB_DIR__."/Db.php");
 
 class BaseObjectInventaire implements InterfaceInventaire {
@@ -57,20 +58,9 @@ class BaseObjectInventaire implements InterfaceInventaire {
             $this->fields = array("numinv","designation");
         }
 
-        $ps_plugin_path = __CA_BASE_DIR__ . "/app/plugins/museesDeFrance";
-        if (file_exists($ps_plugin_path . '/conf/local/museesDeFrance.conf')) {
-            $this->opo_config = Configuration::load($ps_plugin_path . '/conf/local/museesDeFrance.conf');
-        } else {
-            $this->opo_config = Configuration::load($ps_plugin_path . '/conf/museesDeFrance.conf');
-        }
-
-        $this->opo_db = New Db("", array(
-            "username" => 	$this->opo_config->get("db_user"),
-            "password" => 	$this->opo_config->get("db_password"),
-            "host" =>	 	$this->opo_config->get("db_host"),
-            "database" =>	$this->opo_config->get("db_database"),
-            "type" =>		"mysql"
-        ));
+        $this->opo_config = InventaireStorage::config();
+        // connexion partagée ; les tables manquantes sont créées au premier accès
+        $this->opo_db = InventaireStorage::db($this->opo_config);
     }
 
     /**

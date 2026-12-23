@@ -3,6 +3,7 @@ require_once(__CA_APP_DIR__."/plugins/museesDeFrance/controllers/FichiersControl
 if(__CollectiveAccess_Schema_Rev__>=178) { $vb_prefix = true;} else { $vb_prefix = false;}
 require_once __CA_APP_DIR__ . "/plugins/museesDeFrance/lib/inventaire/BienAffecte.php";
 require_once __CA_APP_DIR__ . "/plugins/museesDeFrance/lib/inventaire/RegistreBiensAffectes.php";
+require_once __CA_APP_DIR__ . "/plugins/museesDeFrance/lib/inventaire/InventaireStorageGuard.php";
 require_once __CA_MODELS_DIR__ . "/ca_objects.php";
 
 
@@ -53,6 +54,8 @@ function liveExecuteWkhtmlToPdfCommand($cmd)
 }
 
 class InventaireBiensAffectesController extends ActionController {
+    use InventaireStorageGuard;
+
     private $opo_config;
     private $opo_external_app_config;
 
@@ -78,6 +81,7 @@ class InventaireBiensAffectesController extends ActionController {
     }
 
     public function Index() {
+        if (!$this->storageReady()) { return; }
         // Check if draft parameter is strictly equal to 0, every other value allows to display drafts
         $vb_hide_drafts = false;
         if (($this->request->getParameter("draft", pInteger) === "0") || ($this->request->getParameter("hidedrafts", pString) === "on")) {
@@ -110,6 +114,7 @@ class InventaireBiensAffectesController extends ActionController {
     }
 
     public function Photos() {
+        if (!$this->storageReady()) { return; }
         $vt_registre = new RegistreBiensAffectes();
         $this->view->setVar("registre", $vt_registre);
 
@@ -118,6 +123,7 @@ class InventaireBiensAffectesController extends ActionController {
     }
 
     public function Transfer() {
+        if (!$this->storageReady()) { return; }
         $vs_object_id = $this->request->getParameter("id", pInteger);
 
         $vt_object = new ca_objects($vs_object_id);
@@ -140,6 +146,7 @@ class InventaireBiensAffectesController extends ActionController {
     }
 
     public function TransferSetAjax() {
+        if (!$this->storageReady()) { return; }
         // Force error_reporting if errors are printed on screen
         error_reporting(E_ALL & ~E_NOTICE & ~E_DEPRECATED & ~E_STRICT);
 
@@ -185,6 +192,7 @@ class InventaireBiensAffectesController extends ActionController {
     }
 
     public function Bulletiner() {
+        if (!$this->storageReady()) { return; }
         $vn_revue_id = $this->request->getParameter("id", pInteger);
 
         $vt_revue = new ca_objects($vn_revue_id);
@@ -196,6 +204,7 @@ class InventaireBiensAffectesController extends ActionController {
     }
 
     public function TransferSet() {
+        if (!$this->storageReady()) { return; }
         $vs_set_id = $this->request->getParameter("id", pInteger);
 
         $this->view->setVar('id', $vs_set_id);
@@ -204,6 +213,7 @@ class InventaireBiensAffectesController extends ActionController {
     }
 
     public function Validate() {
+        if (!$this->storageReady()) { return; }
         $vs_object_id = $this->request->getParameter("object_id", pInteger);
         if (!in_array(
             $this->opo_request->getUserID(),
@@ -228,6 +238,7 @@ class InventaireBiensAffectesController extends ActionController {
     }
 
     public function ValidateAll() {
+        if (!$this->storageReady()) { return; }
         $vt_registre = new RegistreBiensAffectes();
         $va_objects  = $vt_registre->getObjects();
         foreach ($va_objects as $vt_inventaire_object) {
@@ -237,6 +248,7 @@ class InventaireBiensAffectesController extends ActionController {
     }
 
     public function Unvalidate() {
+        if (!$this->storageReady()) { return; }
         $vs_object_id = $this->request->getParameter("id", pInteger);
 
         $vt_object = new ca_objects($vs_object_id);
@@ -255,6 +267,7 @@ class InventaireBiensAffectesController extends ActionController {
     }
 
     public function Remove() {
+        if (!$this->storageReady()) { return; }
         $vs_object_id = $this->request->getParameter("object_id", pInteger);
 
         $vt_object = new ca_objects($vs_object_id);
@@ -279,17 +292,15 @@ class InventaireBiensAffectesController extends ActionController {
     }
 
     public function Modify() {
+        if (!$this->storageReady()) { return; }
         $vo_bienaffecte = new BienAffecte("1");
         $vo_bienaffecte->set("epoque", "Louis XV");
         $vo_bienaffecte->set("designation", "Le titre");
         $vo_bienaffecte->save();
     }
 
-    public function About() {
-        $this->render('inventaireBiensAffectes/inventaire_about_html.php');
-    }
-
     public function GeneratePDF() {
+        if (!$this->storageReady()) { return; }
         $vt_registre = new RegistreBiensAffectes();
         $this->view->setVar("registre", $vt_registre);
 
@@ -309,6 +320,7 @@ class InventaireBiensAffectesController extends ActionController {
     }
     
     public function GeneratePDFajax() {
+        if (!$this->storageReady()) { return; }
    		$command = "cd ".__CA_APP_DIR__."/plugins/museesDeFrance/tmp/ && rm inventaire.pdf && rm inventaire.html";
 		exec($command, $output);
 		$command = "cd ".__CA_APP_DIR__."/plugins/museesDeFrance/tmp/ && /usr/local/bin/wkhtmltoimage --footer-right \"[page]/[topage]\" --footer-font-size 8 inventaire.html inventaire.pdf";

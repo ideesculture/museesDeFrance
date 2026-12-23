@@ -44,7 +44,7 @@
 <div style="clear: both;"><!-- empty --></div>
 <div class="sectionBox">
 <a href="#" id="showRefine" onclick="jQuery('#searchRefineBox').slideDown();jQuery('#showRefine').hide();" data-original-title="Affiner les résultats" style="display: block;">
-    <?php print caNavIcon($this->request,__CA_NAV_BUTTON_FILTER__); ?>
+    <?php print caNavIcon(__CA_NAV_ICON_FILTER__, 1); ?>
 </a>
 <?php
     $vs_registre_class = $vt_registre->objectmodel;
@@ -74,7 +74,7 @@ foreach($vt_registre->getObjects() as $vt_object) {
 <?php print caFormControlBox(
     null,
     null,
-    caNavButton($this->request,__CA_NAV_BUTTON_RIGHT_ARROW__,"Afficher le registre","", $this->request->getModulePath(), $this->request->getController(), 'Index')
+    caNavButton($this->request,__CA_NAV_ICON_RIGHT_ARROW__,"Afficher le registre","", $this->request->getModulePath(), $this->request->getController(), 'Index')
 ); ?>
 
 <div class="editorBottomPadding"><!-- empty --></div>
