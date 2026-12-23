@@ -133,8 +133,10 @@ class museesDeFrancePlugin extends BaseApplicationPlugin
 				return true;
 			}
 
-			if (isset($pa_menu_bar['recolementsmf_menu'])) {
-				$va_menu_items = $pa_menu_bar['recolementsmf_menu']['navigation'];
+			// The entries join the "Outils" menu shared with the IdéesCulture plugins (key idc_tools),
+			// created here when no other plugin or navigation file has.
+			if (isset($pa_menu_bar['idc_tools'])) {
+				$va_menu_items = $pa_menu_bar['idc_tools']['navigation'];
 				if (!is_array($va_menu_items)) {
 					$va_menu_items = array();
 				}
@@ -189,7 +191,7 @@ class museesDeFrancePlugin extends BaseApplicationPlugin
             }
 
 			$va_menu_items['smf6'] = array(
-				'displayName' => _t("A propos"),
+				'displayName' => _t("À propos (Musées de France)"),
 				"default" => array(
 					'module' => 'museesDeFrance',
 					'controller' => 'InventaireBiensAffectes',
@@ -197,10 +199,8 @@ class museesDeFrancePlugin extends BaseApplicationPlugin
 				)
 			);
 
-			$pa_menu_bar['recolementsmf_menu'] = array(
-				'displayName' => _t("Procédures<br/>réglementaires"),
-				'navigation' => $va_menu_items
-			);
+			if (!isset($pa_menu_bar['idc_tools'])) { $pa_menu_bar['idc_tools'] = array('displayName' => _t("Outils")); }
+			$pa_menu_bar['idc_tools']['navigation'] = $va_menu_items;
 		}
 	
 		print "<script type='text/javascript'>".file_get_contents(__CA_APP_DIR__."/plugins/museesDeFrance/assets/js/delimiteur.js")."</script>";
