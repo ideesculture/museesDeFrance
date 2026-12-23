@@ -376,7 +376,7 @@ function getEntityID($ps_forename, $ps_surname_with_date, $pn_type_id, $pn_sourc
 	$vn_date = NULL;
     // do a search and print out the titles of all found entities
     $e_search = new EntitySearch();
-    $qr_results = $e_search->search(ps_forename." ".$ps_forename);
+    $qr_results = $e_search->search($ps_forename." ".$ps_forename);
 
     if ($qr_results->numHits() == 0) {
 		if ($VERBOSE) print "\tCREATING ENTITY  {$ps_surname},{$ps_forename}\n";

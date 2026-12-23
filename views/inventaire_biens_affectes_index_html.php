@@ -103,7 +103,7 @@
     if(is_array($va_objects)) {
         foreach ($va_objects as $vt_object) {
             // Ignore object if draft mode is off and object hasn't been validated
-            if ($vb_hide_drafts && $vt_object->get(validated) === "0") continue;
+            if ($vb_hide_drafts && $vt_object->get("validated") === "0") continue;
 
             print ($i % 2 == 0 ? "<tr>" : "<tr class='odd'>");
 
