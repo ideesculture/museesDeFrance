@@ -8973,6 +8973,8 @@
       </labels>
       <settings>
         <setting name="fieldWidth">40</setting>
+        <setting name="useDatePicker">1</setting>
+        <setting name="datePickerDateFormat">dd/mm/yy</setting>
       </settings>
       <typeRestrictions>
         <restriction>
@@ -8998,6 +9000,8 @@
       </labels>
       <settings>
         <setting name="fieldWidth">40</setting>
+        <setting name="useDatePicker">1</setting>
+        <setting name="datePickerDateFormat">dd/mm/yy</setting>
       </settings>
       <typeRestrictions>
         <restriction>
@@ -9024,6 +9028,8 @@
       </labels>
       <settings>
         <setting name="fieldWidth">40</setting>
+        <setting name="useDatePicker">1</setting>
+        <setting name="datePickerDateFormat">dd/mm/yy</setting>
       </settings>
       <typeRestrictions>
         <restriction>
@@ -9050,6 +9056,8 @@
       </labels>
       <settings>
         <setting name="fieldWidth">40</setting>
+        <setting name="useDatePicker">1</setting>
+        <setting name="datePickerDateFormat">dd/mm/yy</setting>
       </settings>
       <typeRestrictions>
         <restriction>
@@ -9075,6 +9083,8 @@
       </labels>
       <settings>
         <setting name="fieldWidth">40</setting>
+        <setting name="useDatePicker">1</setting>
+        <setting name="datePickerDateFormat">dd/mm/yy</setting>
       </settings>
       <typeRestrictions>
         <restriction>
