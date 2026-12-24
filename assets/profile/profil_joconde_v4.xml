@@ -14107,7 +14107,7 @@
           <description>Coordinates documenting the location of the item linking to GoogleMaps.</description>
         </label>
         <label locale="fr_FR">
-          <name>Georéférence</name>
+          <name>Géoréférence</name>
           <description>Coordonnées documentant l'emplacement de l'item lié à GoogleMaps.</description>
         </label>
       </labels>
