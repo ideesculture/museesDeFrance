@@ -37143,20 +37143,32 @@
         <type code="loan" default="1">
           <labels>
             <label locale="en_US">
-              <typename>has as part of</typename>
-              <typename_reverse>is part of</typename_reverse>
+              <typename>Borrowed object</typename>
+              <typename_reverse>is borrowed in</typename_reverse>
             </label>
             <label locale="fr_FR">
-              <typename>a pour partie</typename>
-              <typename_reverse>est une partie de</typename_reverse>
+              <typename>Objet emprunté</typename>
+              <typename_reverse>est emprunté dans</typename_reverse>
             </label>
             <label locale="en_CA">
-              <typename>has as part of</typename>
-              <typename_reverse>is part of</typename_reverse>
+              <typename>Borrowed object</typename>
+              <typename_reverse>is borrowed in</typename_reverse>
             </label>
             <label locale="sv_SE">
-              <typename>har som en del av</typename>
-              <typename_reverse>är en del av</typename_reverse>
+              <typename>Lånat föremål</typename>
+              <typename_reverse>är lånat i</typename_reverse>
+            </label>
+          </labels>
+        </type>
+        <type code="etude" default="0">
+          <labels>
+            <label locale="en_US">
+              <typename>Loan under study</typename>
+              <typename_reverse>is under study for</typename_reverse>
+            </label>
+            <label locale="fr_FR">
+              <typename>Prêt à l'étude</typename>
+              <typename_reverse>est à l'étude pour</typename_reverse>
             </label>
           </labels>
         </type>
