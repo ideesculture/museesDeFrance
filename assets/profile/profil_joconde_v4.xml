@@ -9313,7 +9313,7 @@
       </labels>
       <settings>
         <setting name="fieldWidth">100%</setting>
-        <setting name="fieldHeight">10</setting>
+        <setting name="fieldHeight">18</setting>
         <setting name="usewysiwygeditor">1</setting>
       </settings>
       <typeRestrictions>
@@ -9340,7 +9340,7 @@
       </labels>
       <settings>
         <setting name="fieldWidth">100%</setting>
-        <setting name="fieldHeight">14</setting>
+        <setting name="fieldHeight">30</setting>
         <setting name="usewysiwygeditor">1</setting>
       </settings>
       <typeRestrictions>
