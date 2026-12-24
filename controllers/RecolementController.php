@@ -89,7 +89,8 @@ class RecolementController extends ActionController
 	{
 		$o_search = new OccurrenceSearch();
 		//$qr_hits = $o_search->search("ca_occurrences.type_id:118");
-        $qr_hits = $o_search->search($this->opo_config->get("type_occurrence_campagne"));
+        // CollectiveAccess 2.0 : un numéro de type cherché nu ne retrouve plus les campagnes, il faut nommer le champ.
+        $qr_hits = $o_search->search("ca_occurrences.type_id:".(int)$this->opo_config->get("type_occurrence_campagne"));
         //var_dump($qr_hits->numHits());die();
 		$global=[];
 		while ($qr_hits->nextHit()) {
@@ -98,7 +99,9 @@ class RecolementController extends ActionController
 			//print $idno."\n";
 			$campagne = new ca_occurrences();
 			$campagne->load(array('idno' => $idno));
-			if ($campagne->get("type_id") !== $this->opo_config->get("type_occurrence_campagne")) continue;
+			// Comparaison en entiers : en 2.0 get("type_id") ne rend plus la même forme que la valeur lue dans la conf,
+			// et la comparaison stricte écartait TOUTES les campagnes (écran vide à la Mayenne, 23/12/2026).
+			if ((int)$campagne->get("ca_occurrences.type_id", array("convertCodesToDisplayText" => false)) !== (int)$this->opo_config->get("type_occurrence_campagne")) continue;
 			$recolement_decennal = $campagne->get("recolement_decennal", array("convertCodesToDisplayText" => true));
 
 			// freaky thing just to be sure we always have the recolement_decennal value, even inside infos of a recolement via $idno
