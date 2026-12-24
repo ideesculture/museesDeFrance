@@ -38656,16 +38656,9 @@
       <description>Confers actions needed by those editing catalogue entries</description>
       <actions>
         <action>can_view_logs</action>
-        <action>can_configure_user_interfaces</action>
-        <action>can_configure_metadata_elements</action>
-        <action>can_configure_relationship_types</action>
-        <action>can_configure_bundle_mappings</action>
-        <action>can_configure_locales</action>
-        <action>can_view_configuration_check</action>
         <action>can_manage_system_search_forms</action>
         <action>can_manage_system_bundle_displays</action>
         <action>can_administrate_sets</action>
-        <action>can_do_search_reindex</action>
         <action>can_use_plugin_tools</action>
         <action>can_manage_clients</action>
         <action>can_do_library_checkin</action>
