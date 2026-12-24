@@ -10718,6 +10718,83 @@
         </restriction>
       </typeRestrictions>
     </metadataElement>
+    <metadataElement code="duree_media" datatype="TimeCode">
+      <labels>
+        <label locale="fr_FR">
+          <name>Durée</name>
+          <description>Durée de l'enregistrement sonore ou audiovisuel (1:23:45, ou 5m 30s).</description>
+        </label>
+      </labels>
+      <settings/>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_object_representations</table>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="poids_fichier" datatype="Filesize">
+      <labels>
+        <label locale="fr_FR">
+          <name>Poids du fichier</name>
+          <description>Poids du fichier d'origine (2,5 Mo, 1.2 GB).</description>
+        </label>
+      </labels>
+      <settings/>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_object_representations</table>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="couleur_affichage" datatype="Color">
+      <labels>
+        <label locale="fr_FR">
+          <name>Couleur d'affichage</name>
+          <description>Couleur de l'exposition sur le site public.</description>
+        </label>
+      </labels>
+      <settings/>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_occurrences</table>
+          <type>exhibition</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="media_externe" datatype="ExternalMedia">
+      <labels>
+        <label locale="fr_FR">
+          <name>Média externe</name>
+          <description>Adresse d'une vidéo ou d'un son hébergé ailleurs (YouTube, Vimeo…), lu dans la page.</description>
+        </label>
+      </labels>
+      <settings/>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_set_items</table>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
     <metadataElement code="caption" datatype="Text">
       <labels>
         <label locale="en_US">
@@ -14030,7 +14107,7 @@
           <description>Coordinates documenting the location of the item linking to GoogleMaps.</description>
         </label>
         <label locale="fr_FR">
-          <name>Georéférence</name>
+          <name>Géoréférence</name>
           <description>Coordonnées documentant l'emplacement de l'item lié à GoogleMaps.</description>
         </label>
       </labels>
@@ -23606,21 +23683,15 @@
               <bundle>preferred_labels</bundle>
               <settings>
                 <setting name="label" locale="en_US">Caption</setting>
+                <setting name="label" locale="fr_FR">Légende</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
                 <setting name="usewysiwygeditor"/>
               </settings>
             </placement>
-            <placement code="ca_attribute_caption">
-              <bundle>ca_attribute_caption</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="sort">1</setting>
-                <setting name="sortDirection">ASC</setting>
-              </settings>
+            <placement code="ca_attribute_media_externe">
+              <bundle>ca_attribute_media_externe</bundle>
             </placement>
           </bundlePlacements>
         </screen>
@@ -24475,6 +24546,12 @@
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
               </settings>
+            </placement>
+            <placement code="ca_attribute_duree_media">
+              <bundle>ca_attribute_duree_media</bundle>
+            </placement>
+            <placement code="ca_attribute_poids_fichier">
+              <bundle>ca_attribute_poids_fichier</bundle>
             </placement>
           </bundlePlacements>
         </screen>
@@ -30797,6 +30874,9 @@
                 <setting name="hierarchicalBrowserHeight">200px</setting>
               </settings>
             </placement>
+            <placement code="ca_attribute_couleur_affichage">
+              <bundle>ca_attribute_couleur_affichage</bundle>
+            </placement>
           </bundlePlacements>
         </screen>
         <screen idno="conservation" default="1" typeRestrictions="conservation" includeSubtypes="0">
@@ -32117,6 +32197,12 @@
                 <setting name="sort">1</setting>
                 <setting name="sortDirection">ASC</setting>
               </settings>
+            </placement>
+            <placement code="ca_attribute_duree_media">
+              <bundle>ca_attribute_duree_media</bundle>
+            </placement>
+            <placement code="ca_attribute_poids_fichier">
+              <bundle>ca_attribute_poids_fichier</bundle>
             </placement>
           </bundlePlacements>
         </screen>
@@ -34152,6 +34238,7 @@
               <bundle>preferred_labels</bundle>
               <settings>
                 <setting name="label" locale="en_US">Set caption</setting>
+                <setting name="label" locale="fr_FR">Légende</setting>
                 <setting name="add_label" locale="en_US">Add caption</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
@@ -34159,15 +34246,8 @@
                 <setting name="usewysiwygeditor"/>
               </settings>
             </placement>
-            <placement code="ca_attribute_caption">
-              <bundle>ca_attribute_caption</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="sort">1</setting>
-                <setting name="sortDirection">ASC</setting>
-              </settings>
+            <placement code="ca_attribute_media_externe">
+              <bundle>ca_attribute_media_externe</bundle>
             </placement>
           </bundlePlacements>
         </screen>
