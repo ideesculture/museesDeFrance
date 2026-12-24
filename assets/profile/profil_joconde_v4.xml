@@ -9303,21 +9303,22 @@
     <metadataElement code="tour_description" datatype="Text">
       <labels>
         <label locale="en_US">
-          <name>Introduction</name>
+          <name>Description</name>
           <description>Narrative description for tour. This is the primary text used when publicly presenting the tour.</description>
         </label>
         <label locale="fr_FR">
-          <name>Introduction</name>
+          <name>Description</name>
           <description>Description narrative du parcours. Ceci est le texte utilisé par défaut pour présenter le parcours.</description>
         </label>
       </labels>
       <settings>
-        <setting name="fieldWidth">70</setting>
-        <setting name="fieldHeight">6</setting>
+        <setting name="fieldWidth">100%</setting>
+        <setting name="fieldHeight">18</setting>
+        <setting name="usewysiwygeditor">1</setting>
       </settings>
       <typeRestrictions>
         <restriction>
-          <table>ca_representation_annotations</table>
+          <table>ca_tours</table>
           <settings>
             <setting name="minAttributesPerRow">1</setting>
             <setting name="maxAttributesPerRow">3</setting>
@@ -9329,24 +9330,98 @@
     <metadataElement code="tour_stop_description" datatype="Text">
       <labels>
         <label locale="en_US">
-          <name>Introduction</name>
+          <name>Description</name>
           <description>Narrative description for tour stop. This is the primary text used when publicly presenting the stop.</description>
         </label>
         <label locale="fr_FR">
-          <name>Introduction</name>
+          <name>Description</name>
           <description>Description narrative du point du parcours. Ceci est le texte utilisé par défaut pour présenter le point du parcours.</description>
         </label>
       </labels>
       <settings>
-        <setting name="fieldWidth">70</setting>
-        <setting name="fieldHeight">6</setting>
+        <setting name="fieldWidth">100%</setting>
+        <setting name="fieldHeight">30</setting>
+        <setting name="usewysiwygeditor">1</setting>
       </settings>
       <typeRestrictions>
         <restriction>
-          <table>ca_representation_annotations</table>
+          <table>ca_tour_stops</table>
           <settings>
             <setting name="minAttributesPerRow">1</setting>
             <setting name="maxAttributesPerRow">3</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="tour_stop_media" datatype="Media">
+      <labels>
+        <label locale="en_US">
+          <name>Images</name>
+          <description>Images of the tour stop</description>
+        </label>
+        <label locale="fr_FR">
+          <name>Images</name>
+          <description>Images du point d'intérêt</description>
+        </label>
+      </labels>
+      <settings/>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_tour_stops</table>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="tour_stop_audio" datatype="Media">
+      <labels>
+        <label locale="en_US">
+          <name>Audio</name>
+          <description>Audio commentary of the tour stop, per language</description>
+        </label>
+        <label locale="fr_FR">
+          <name>Audio</name>
+          <description>Commentaire audio du point d'intérêt, par langue</description>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">0</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_tour_stops</table>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="tour_stop_video" datatype="Media">
+      <labels>
+        <label locale="en_US">
+          <name>Video</name>
+          <description>Video of the tour stop, per language</description>
+        </label>
+        <label locale="fr_FR">
+          <name>Vidéo</name>
+          <description>Vidéo du point d'intérêt, par langue</description>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">0</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_tour_stops</table>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
             <setting name="minimumAttributeBundlesToDisplay">1</setting>
           </settings>
         </restriction>
@@ -9363,7 +9438,7 @@
           <description>Location of this stop.</description>
         </label>
         <label locale="fr_FR">
-          <name>Georeference</name>
+          <name>Géoréférence</name>
           <description>Location of this stop.</description>
         </label>
         <label locale="sv_SE">
@@ -10790,6 +10865,14 @@
           <settings>
             <setting name="minAttributesPerRow">0</setting>
             <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_tour_stops</table>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
             <setting name="minimumAttributeBundlesToDisplay">1</setting>
           </settings>
         </restriction>
@@ -24216,6 +24299,38 @@
                 <setting name="expand_collapse_no_value">bubbles</setting>
                 <setting name="sort">1</setting>
                 <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_tour_stop_media">
+              <bundle>ca_attribute_tour_stop_media</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_tour_stop_audio">
+              <bundle>ca_attribute_tour_stop_audio</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_tour_stop_video">
+              <bundle>ca_attribute_tour_stop_video</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_media_externe">
+              <bundle>ca_attribute_media_externe</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
               </settings>
             </placement>
             <placement code="icon">
