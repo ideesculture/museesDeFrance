@@ -9312,8 +9312,9 @@
         </label>
       </labels>
       <settings>
-        <setting name="fieldWidth">70</setting>
-        <setting name="fieldHeight">6</setting>
+        <setting name="fieldWidth">100%</setting>
+        <setting name="fieldHeight">10</setting>
+        <setting name="usewysiwygeditor">1</setting>
       </settings>
       <typeRestrictions>
         <restriction>
@@ -9338,8 +9339,9 @@
         </label>
       </labels>
       <settings>
-        <setting name="fieldWidth">70</setting>
-        <setting name="fieldHeight">6</setting>
+        <setting name="fieldWidth">100%</setting>
+        <setting name="fieldHeight">14</setting>
+        <setting name="usewysiwygeditor">1</setting>
       </settings>
       <typeRestrictions>
         <restriction>
@@ -9375,6 +9377,56 @@
         </restriction>
       </typeRestrictions>
     </metadataElement>
+    <metadataElement code="tour_stop_audio" datatype="Media">
+      <labels>
+        <label locale="en_US">
+          <name>Audio</name>
+          <description>Audio commentary of the tour stop, per language</description>
+        </label>
+        <label locale="fr_FR">
+          <name>Audio</name>
+          <description>Commentaire audio du point d'intérêt, par langue</description>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">0</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_tour_stops</table>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="tour_stop_video" datatype="Media">
+      <labels>
+        <label locale="en_US">
+          <name>Video</name>
+          <description>Video of the tour stop, per language</description>
+        </label>
+        <label locale="fr_FR">
+          <name>Vidéo</name>
+          <description>Vidéo du point d'intérêt, par langue</description>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">0</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_tour_stops</table>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
     <metadataElement code="tour_stop_georeference" datatype="Geocode">
       <labels>
         <label locale="en_US">
@@ -9386,7 +9438,7 @@
           <description>Location of this stop.</description>
         </label>
         <label locale="fr_FR">
-          <name>Georeference</name>
+          <name>Géoréférence</name>
           <description>Location of this stop.</description>
         </label>
         <label locale="sv_SE">
@@ -24251,6 +24303,22 @@
             </placement>
             <placement code="ca_attribute_tour_stop_media">
               <bundle>ca_attribute_tour_stop_media</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_tour_stop_audio">
+              <bundle>ca_attribute_tour_stop_audio</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_tour_stop_video">
+              <bundle>ca_attribute_tour_stop_video</bundle>
               <settings>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
