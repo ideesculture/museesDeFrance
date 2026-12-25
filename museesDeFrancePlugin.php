@@ -84,7 +84,7 @@ class museesDeFrancePlugin extends BaseApplicationPlugin
 			}
 
 			// one bordered line: label on the left, button on the right (same look as the Documents block of the inspector)
-			$vs_line = fn($ps_url, $ps_button, $ps_title) => "<div class='mdfInspectorLine' style='display:flex;align-items:center;justify-content:space-between;gap:6px;margin:4px 0;padding:5px 8px;border:1px solid rgba(128,128,128,.45);border-radius:3px;font-size:12px;line-height:1.3;'>"
+			$vs_line = fn($ps_url, $ps_button, $ps_title) => "<div class='mdfInspectorLine' style='display:flex;align-items:center;justify-content:space-between;gap:6px;margin:4px 0;padding:5px 8px;border:0;border-radius:3px;font-size:12px;line-height:1.3;'>"
 				. "<span>Musée de France</span>"
 				. "<a href=\"" . $ps_url . "\" title=\"" . htmlspecialchars(str_replace('&nbsp;', ' ', $ps_title), ENT_QUOTES) . "\" style='display:inline-block;margin-left:4px;padding:2px 8px;border-radius:3px;background:#1b6f7a;color:#fff;font-size:11px;text-decoration:none;white-space:nowrap;'>" . $ps_button . "</a>"
 				. "</div>";
