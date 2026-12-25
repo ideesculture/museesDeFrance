@@ -83,18 +83,15 @@ class museesDeFrancePlugin extends BaseApplicationPlugin
 				$vs_inventaire_link_text_deposes = "Afficher dans le registre des biens&nbsp;déposés";
 			}
 
+			// one bordered line: label on the left, button on the right (same look as the Documents block of the inspector)
+			$vs_line = fn($ps_url, $ps_button, $ps_title) => "<div class='mdfInspectorLine' style='display:flex;align-items:center;justify-content:space-between;gap:6px;margin:4px 0;padding:5px 8px;border:0;border-radius:3px;font-size:12px;line-height:1.3;'>"
+				. "<span>Musée de France</span>"
+				. "<a href=\"" . $ps_url . "\" title=\"" . htmlspecialchars(str_replace('&nbsp;', ' ', $ps_title), ENT_QUOTES) . "\" style='display:inline-block;margin-left:4px;padding:2px 8px;border-radius:3px;background:#1b6f7a;color:#fff;font-size:11px;text-decoration:none;white-space:nowrap;'>" . $ps_button . "</a>"
+				. "</div>";
 			if ($vs_inventaire_link_text_affectes)
-				$vs_buf .= "<div style=\"text-align:center;width:100%;margin-top:10px;\">"
-					. "<a href=\"" . $vs_inventaire_url . "\" class='form-button-gradient'>"
-					. "<img class='form-button-left' src=\"" . __CA_URL_ROOT__ . "/app/plugins/museesDeFrance/views/images/inventaire_16x16.png\" border='0'>"
-					. $vs_inventaire_link_text_affectes
-					. "</a></div>";
-            if ($vs_inventaire_link_text_deposes)
-                $vs_buf .= "<div style=\"text-align:center;width:100%;margin-top:10px;\">"
-                    . "<a href=\"" . $vs_depot_url . "\" class='form-button-gradient'>"
-                    . "<img class='form-button-left' src=\"" . __CA_URL_ROOT__ . "/app/plugins/museesDeFrance/views/images/inventaire_16x16.png\" border='0'>"
-                    . $vs_inventaire_link_text_deposes
-                    . "</a></div>";
+				$vs_buf .= $vs_line($vs_inventaire_url, "Inventaire", $vs_inventaire_link_text_affectes);
+			if ($vs_inventaire_link_text_deposes)
+				$vs_buf .= $vs_line($vs_depot_url, "Biens déposés", $vs_inventaire_link_text_deposes);
 
 		}
 
