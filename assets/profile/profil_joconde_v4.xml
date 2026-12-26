@@ -20840,25 +20840,22 @@
           <name>Collection editor</name>
         </label>
         <label locale="fr_FR">
-          <name>Editeur de collection</name>
+          <name>Collections – simplifié</name>
         </label>
       </labels>
       <screens>
-        <screen idno="basic" default="1">
+        <screen idno="identite" default="1">
           <labels>
-            <label locale="en_US">
-              <name>Basic info</name>
-            </label>
             <label locale="fr_FR">
-              <name>Information basique</name>
+              <name>Identité</name>
             </label>
           </labels>
           <bundlePlacements>
             <placement code="preferred_labels">
               <bundle>preferred_labels</bundle>
               <settings>
+                <setting name="label" locale="fr_FR">Nom</setting>
                 <setting name="label" locale="en_US">Name</setting>
-                <setting name="label" locale="fr_FR">Nom de la collection</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
@@ -20873,6 +20870,22 @@
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
                 <setting name="usewysiwygeditor"/>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_unitdate">
+              <bundle>ca_attribute_unitdate</bundle>
+            </placement>
+            <placement code="ca_attribute_scopecontent">
+              <bundle>ca_attribute_scopecontent</bundle>
+            </placement>
+            <placement code="ca_attribute_internal_notes">
+              <bundle>ca_attribute_internal_notes</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
               </settings>
             </placement>
             <placement code="access">
@@ -20891,109 +20904,22 @@
                 <setting name="expand_collapse_no_value">bubbles</setting>
               </settings>
             </placement>
-            <placement code="ca_attribute_description">
-              <bundle>ca_attribute_description</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-              </settings>
-            </placement>
-            <placement code="ca_attribute_internal_notes">
-              <bundle>ca_attribute_internal_notes</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="sort">1</setting>
-                <setting name="sortDirection">ASC</setting>
-              </settings>
-            </placement>
           </bundlePlacements>
         </screen>
-        <screen idno="additional" default="0">
+        <screen idno="relations" default="0">
           <labels>
-            <label locale="en_US">
-              <name>Use of collection info</name>
-            </label>
             <label locale="fr_FR">
-              <name>Information sur l'utilisation de la collection</name>
+              <name>Relations</name>
             </label>
           </labels>
           <bundlePlacements>
-            <placement code="ca_attribute_useDate">
-              <bundle>ca_attribute_useDate</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="sort">1</setting>
-                <setting name="sortDirection">ASC</setting>
-              </settings>
-            </placement>
-            <placement code="ca_attribute_useMethod">
-              <bundle>ca_attribute_useMethod</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="sort">1</setting>
-                <setting name="sortDirection">ASC</setting>
-              </settings>
-            </placement>
-            <placement code="ca_attribute_useNote">
-              <bundle>ca_attribute_useNote</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="sort">1</setting>
-                <setting name="sortDirection">ASC</setting>
-              </settings>
-            </placement>
-            <placement code="ca_attribute_useProvisos">
-              <bundle>ca_attribute_useProvisos</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="sort">1</setting>
-                <setting name="sortDirection">ASC</setting>
-              </settings>
-            </placement>
-            <placement code="ca_attribute_useRefNo">
-              <bundle>ca_attribute_useRefNo</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="sort">1</setting>
-                <setting name="sortDirection">ASC</setting>
-              </settings>
-            </placement>
-            <placement code="ca_attribute_useResult">
-              <bundle>ca_attribute_useResult</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="sort">1</setting>
-                <setting name="sortDirection">ASC</setting>
-              </settings>
-            </placement>
-            <placement code="ca_attribute_useResearcher">
-              <bundle>ca_attribute_useResearcher</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="sort">1</setting>
-                <setting name="sortDirection">ASC</setting>
-              </settings>
+            <placement code="ca_objects">
+              <bundle>ca_objects</bundle>
             </placement>
             <placement code="ca_entities">
               <bundle>ca_entities</bundle>
               <settings>
+                <setting name="label" locale="fr_FR">Entités liées</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
@@ -21027,83 +20953,6 @@
                 <setting name="disableSorts">0</setting>
                 <setting name="useHierarchicalBrowser">1</setting>
                 <setting name="hierarchicalBrowserHeight">200px</setting>
-              </settings>
-            </placement>
-          </bundlePlacements>
-        </screen>
-        <screen idno="altnames" default="0">
-          <labels>
-            <label locale="en_US">
-              <name>Alternate names</name>
-            </label>
-            <label locale="fr_FR">
-              <name>Noms alternatifs</name>
-            </label>
-          </labels>
-          <bundlePlacements>
-            <placement code="nonpreferred_labels">
-              <bundle>nonpreferred_labels</bundle>
-              <settings>
-                <setting name="label" locale="en_US">Alternate names</setting>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="usewysiwygeditor"/>
-              </settings>
-            </placement>
-          </bundlePlacements>
-        </screen>
-        <screen idno="keywords" default="0">
-          <labels>
-            <label locale="en_US">
-              <name>Keywords</name>
-            </label>
-            <label locale="fr_FR">
-              <name>Mots clés</name>
-            </label>
-          </labels>
-          <bundlePlacements>
-            <placement code="ca_list_items">
-              <bundle>ca_list_items</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
-                <setting name="list_format">bubbles</setting>
-                <setting name="dontShowDeleteButton">0</setting>
-                <setting name="minRelationshipsPerRow"/>
-                <setting name="maxRelationshipsPerRow"/>
-                <setting name="showCurrentOnly">0</setting>
-                <setting name="disableQuickadd">0</setting>
-                <setting name="prepopulateQuickaddFields">0</setting>
-                <setting name="sortDirection">ASC</setting>
-                <setting name="disableSorts">0</setting>
-                <setting name="useHierarchicalBrowser">1</setting>
-                <setting name="hierarchicalBrowserHeight">200px</setting>
-              </settings>
-            </placement>
-          </bundlePlacements>
-        </screen>
-        <screen idno="links" default="0">
-          <labels>
-            <label locale="en_US">
-              <name>Links</name>
-            </label>
-            <label locale="fr_FR">
-              <name>Liens</name>
-            </label>
-          </labels>
-          <bundlePlacements>
-            <placement code="ca_attribute_external_link">
-              <bundle>ca_attribute_external_link</bundle>
-              <settings>
-                <setting name="add_label" locale="en_US">Add external link</setting>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="sort">1</setting>
-                <setting name="sortDirection">ASC</setting>
               </settings>
             </placement>
           </bundlePlacements>
@@ -28157,7 +28006,7 @@
           <name>ISAD/EAD : Collection editor</name>
         </label>
         <label locale="fr_FR">
-          <name>ISAD/EAD : Editeur de collection</name>
+          <name>Collections – avancé</name>
         </label>
       </labels>
       <screens>
@@ -28202,6 +28051,7 @@
             <placement code="preferred_labels">
               <bundle>preferred_labels</bundle>
               <settings>
+                <setting name="label" locale="fr_FR">Nom</setting>
                 <setting name="label" locale="en_US">Title</setting>
                 <setting name="add_label" locale="en_US">Add title</setting>
                 <setting name="readonly"/>
@@ -28233,6 +28083,7 @@
             <placement code="ca_entities">
               <bundle>ca_entities</bundle>
               <settings>
+                <setting name="label" locale="fr_FR">Entités liées</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
@@ -28258,6 +28109,15 @@
                 <setting name="sort">1</setting>
                 <setting name="sortDirection">ASC</setting>
               </settings>
+            </placement>
+            <placement code="nonpreferred_labels">
+              <bundle>nonpreferred_labels</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Autres noms</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_internal_notes">
+              <bundle>ca_attribute_internal_notes</bundle>
             </placement>
           </bundlePlacements>
         </screen>
@@ -28550,6 +28410,7 @@
             <placement code="ca_list_items">
               <bundle>ca_list_items</bundle>
               <settings>
+                <setting name="label" locale="fr_FR">Mots clés</setting>
                 <setting name="label" locale="en_US">CA Custom Subject Authority</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
@@ -28622,6 +28483,7 @@
             <placement code="ca_entities">
               <bundle>ca_entities</bundle>
               <settings>
+                <setting name="label" locale="fr_FR">Entités liées</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
@@ -28641,6 +28503,7 @@
             <placement code="ca_events">
               <bundle>ca_occurrences</bundle>
               <settings>
+                <setting name="label" locale="fr_FR">Fiches de gestion liées</setting>
                 <setting name="label" locale="en_US">Related events</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
@@ -28679,12 +28542,18 @@
                 <setting name="hierarchicalBrowserHeight">200px</setting>
               </settings>
             </placement>
+            <placement code="ca_attribute_external_link">
+              <bundle>ca_attribute_external_link</bundle>
+            </placement>
           </bundlePlacements>
         </screen>
         <screen idno="admin" default="0">
           <labels>
             <label locale="en_US">
               <name>Record admin</name>
+            </label>
+            <label locale="fr_FR">
+              <name>Administration</name>
             </label>
           </labels>
           <bundlePlacements>
@@ -28710,6 +28579,85 @@
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
+              </settings>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="utilisation" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Utilisation</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="ca_attribute_useDate">
+              <bundle>ca_attribute_useDate</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_useMethod">
+              <bundle>ca_attribute_useMethod</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_useNote">
+              <bundle>ca_attribute_useNote</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_useProvisos">
+              <bundle>ca_attribute_useProvisos</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_useRefNo">
+              <bundle>ca_attribute_useRefNo</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_useResult">
+              <bundle>ca_attribute_useResult</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_useResearcher">
+              <bundle>ca_attribute_useResearcher</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
               </settings>
             </placement>
           </bundlePlacements>
