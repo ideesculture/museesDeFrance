@@ -19066,35 +19066,26 @@
           <name>Loan editor</name>
         </label>
         <label locale="fr_FR">
-          <name>Editeur de prêt</name>
+          <name>Prêts – simplifié</name>
         </label>
         <label locale="sv_SE">
           <name>Lån redigerare</name>
         </label>
       </labels>
       <screens>
-        <screen idno="basic" default="1">
+        <screen idno="pret" default="1">
           <labels>
-            <label locale="en_US">
-              <name>Basic info</name>
-            </label>
-            <label locale="en_CA">
-              <name>Basic info</name>
-            </label>
             <label locale="fr_FR">
-              <name>Informations basiques</name>
-            </label>
-            <label locale="sv_SE">
-              <name>Grundläggande info</name>
+              <name>Prêt</name>
             </label>
           </labels>
           <bundlePlacements>
             <placement code="preferred_labels">
               <bundle>preferred_labels</bundle>
               <settings>
+                <setting name="label" locale="fr_FR">Intitulé du prêt</setting>
                 <setting name="label" locale="en_US">Short description of loan</setting>
                 <setting name="label" locale="en_CA">Short description of loan</setting>
-                <setting name="label" locale="fr_FR">Rapide description du prêt</setting>
                 <setting name="label" locale="sv_SE">Kort beskrivning av lån</setting>
                 <setting name="add_label" locale="en_US">Add short description</setting>
                 <setting name="add_label" locale="en_CA">Add short description</setting>
@@ -19118,6 +19109,7 @@
             <placement code="ca_entities">
               <bundle>ca_entities</bundle>
               <settings>
+                <setting name="label" locale="fr_FR">Emprunteur ou prêteur</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
@@ -19133,8 +19125,8 @@
                 <setting name="disableSorts">0</setting>
               </settings>
             </placement>
-            <placement code="ca_attribute_loan_authorizatio">
-              <bundle>ca_attribute_loan_authorization_date</bundle>
+            <placement code="ca_attribute_loan_out_date">
+              <bundle>ca_attribute_loan_out_date</bundle>
               <settings>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
@@ -19153,28 +19145,8 @@
                 <setting name="sortDirection">ASC</setting>
               </settings>
             </placement>
-            <placement code="ca_attribute_loan_out_date">
-              <bundle>ca_attribute_loan_out_date</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="sort">1</setting>
-                <setting name="sortDirection">ASC</setting>
-              </settings>
-            </placement>
             <placement code="ca_attribute_loan_return_date">
               <bundle>ca_attribute_loan_return_date</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="sort">1</setting>
-                <setting name="sortDirection">ASC</setting>
-              </settings>
-            </placement>
-            <placement code="ca_attribute_loan_renewal_date">
-              <bundle>ca_attribute_loan_renewal_date</bundle>
               <settings>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
@@ -19203,73 +19175,19 @@
                 <setting name="sortDirection">ASC</setting>
               </settings>
             </placement>
-            <placement code="ca_attribute_loan_purpose">
-              <bundle>ca_attribute_loan_purpose</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="sort">1</setting>
-                <setting name="sortDirection">ASC</setting>
-              </settings>
-            </placement>
           </bundlePlacements>
         </screen>
-        <screen idno="relationships" default="0">
+        <screen idno="objets" default="0">
           <labels>
-            <label locale="en_US">
-              <name>Relationships</name>
-            </label>
-            <label locale="en_CA">
-              <name>Relationships</name>
-            </label>
             <label locale="fr_FR">
-              <name>Relations</name>
-            </label>
-            <label locale="sv_SE">
-              <name>Relationer</name>
+              <name>Objets</name>
             </label>
           </labels>
           <bundlePlacements>
             <placement code="ca_objects">
               <bundle>ca_objects</bundle>
               <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
-                <setting name="list_format">bubbles</setting>
-                <setting name="dontShowDeleteButton">0</setting>
-                <setting name="minRelationshipsPerRow"/>
-                <setting name="maxRelationshipsPerRow"/>
-                <setting name="showCurrentOnly">0</setting>
-                <setting name="disableQuickadd">0</setting>
-                <setting name="prepopulateQuickaddFields">0</setting>
-                <setting name="sortDirection">ASC</setting>
-                <setting name="disableSorts">0</setting>
-              </settings>
-            </placement>
-            <placement code="ca_entities">
-              <bundle>ca_entities</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
-                <setting name="list_format">bubbles</setting>
-                <setting name="dontShowDeleteButton">0</setting>
-                <setting name="minRelationshipsPerRow"/>
-                <setting name="maxRelationshipsPerRow"/>
-                <setting name="showCurrentOnly">0</setting>
-                <setting name="disableQuickadd">0</setting>
-                <setting name="prepopulateQuickaddFields">0</setting>
-                <setting name="sortDirection">ASC</setting>
-                <setting name="disableSorts">0</setting>
-              </settings>
-            </placement>
-            <placement code="ca_movements">
-              <bundle>ca_movements</bundle>
-              <settings>
+                <setting name="label" locale="fr_FR">Objets prêtés</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
@@ -31030,6 +30948,196 @@
                 <setting name="expand_collapse_no_value">bubbles</setting>
                 <setting name="sort">1</setting>
                 <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+          </bundlePlacements>
+        </screen>
+      </screens>
+    </userInterface>
+    <userInterface code="loan_advanced_ui" type="ca_loans">
+      <labels>
+        <label locale="fr_FR">
+          <name>Prêts – avancé</name>
+        </label>
+      </labels>
+      <screens>
+        <screen idno="pret" default="1">
+          <labels>
+            <label locale="fr_FR">
+              <name>Prêt</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="preferred_labels">
+              <bundle>preferred_labels</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Intitulé du prêt</setting>
+                <setting name="label" locale="en_US">Short description of loan</setting>
+                <setting name="label" locale="en_CA">Short description of loan</setting>
+                <setting name="label" locale="sv_SE">Kort beskrivning av lån</setting>
+                <setting name="add_label" locale="en_US">Add short description</setting>
+                <setting name="add_label" locale="en_CA">Add short description</setting>
+                <setting name="add_label" locale="fr_FR">Ajouter une courte description</setting>
+                <setting name="add_label" locale="sv_SE">Lägg till kort beskrivning</setting>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="usewysiwygeditor"/>
+              </settings>
+            </placement>
+            <placement code="idno">
+              <bundle>idno</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="usewysiwygeditor"/>
+              </settings>
+            </placement>
+            <placement code="ca_entities">
+              <bundle>ca_entities</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Emprunteur ou prêteur</setting>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
+                <setting name="list_format">bubbles</setting>
+                <setting name="dontShowDeleteButton">0</setting>
+                <setting name="minRelationshipsPerRow"/>
+                <setting name="maxRelationshipsPerRow"/>
+                <setting name="showCurrentOnly">0</setting>
+                <setting name="disableQuickadd">0</setting>
+                <setting name="prepopulateQuickaddFields">0</setting>
+                <setting name="sortDirection">ASC</setting>
+                <setting name="disableSorts">0</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_loan_purpose">
+              <bundle>ca_attribute_loan_purpose</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_loan_authorizatio">
+              <bundle>ca_attribute_loan_authorization_date</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_loan_out_date">
+              <bundle>ca_attribute_loan_out_date</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_loan_in_date">
+              <bundle>ca_attribute_loan_in_date</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_loan_return_date">
+              <bundle>ca_attribute_loan_return_date</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_loan_renewal_date">
+              <bundle>ca_attribute_loan_renewal_date</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_loan_conditions">
+              <bundle>ca_attribute_loan_conditions</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_loan_note">
+              <bundle>ca_attribute_loan_note</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="liens" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Objets et liens</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="ca_objects">
+              <bundle>ca_objects</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Objets prêtés</setting>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
+                <setting name="list_format">bubbles</setting>
+                <setting name="dontShowDeleteButton">0</setting>
+                <setting name="minRelationshipsPerRow"/>
+                <setting name="maxRelationshipsPerRow"/>
+                <setting name="showCurrentOnly">0</setting>
+                <setting name="disableQuickadd">0</setting>
+                <setting name="prepopulateQuickaddFields">0</setting>
+                <setting name="sortDirection">ASC</setting>
+                <setting name="disableSorts">0</setting>
+              </settings>
+            </placement>
+            <placement code="ca_movements">
+              <bundle>ca_movements</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Mouvements liés</setting>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
+                <setting name="list_format">bubbles</setting>
+                <setting name="dontShowDeleteButton">0</setting>
+                <setting name="minRelationshipsPerRow"/>
+                <setting name="maxRelationshipsPerRow"/>
+                <setting name="showCurrentOnly">0</setting>
+                <setting name="disableQuickadd">0</setting>
+                <setting name="prepopulateQuickaddFields">0</setting>
+                <setting name="sortDirection">ASC</setting>
+                <setting name="disableSorts">0</setting>
               </settings>
             </placement>
           </bundlePlacements>
