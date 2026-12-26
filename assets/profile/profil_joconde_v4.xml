@@ -1563,7 +1563,7 @@
           <settings>
             <setting name="entity_class">ORG</setting>
             <setting name="use_suffix_for_orgs">0</setting>
-            <setting name="org_label">Collectivité</setting>
+            <setting name="org_label">Organisation</setting>
           </settings>
         </item>
         <item idno="fam" enabled="1" default="0" value="fam" rank="113">
@@ -22658,6 +22658,7 @@
             <placement code="idno">
               <bundle>idno</bundle>
               <settings>
+                <setting name="label" locale="fr_FR">Identifiant</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
@@ -29007,6 +29008,7 @@
             <placement code="idno">
               <bundle>idno</bundle>
               <settings>
+                <setting name="label" locale="fr_FR">Identifiant</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
