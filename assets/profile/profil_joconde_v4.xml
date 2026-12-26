@@ -21642,6 +21642,9 @@
             <placement code="ca_attribute_redacteur5">
               <bundle>ca_attribute_redacteur</bundle>
             </placement>
+            <placement code="ca_attribute_georeference">
+              <bundle>ca_attribute_georeference</bundle>
+            </placement>
           </bundlePlacements>
         </screen>
         <screen idno="screen_19_9" default="0">
@@ -23985,6 +23988,9 @@
             </placement>
             <placement code="ca_attribute_redacteur5">
               <bundle>ca_attribute_redacteur</bundle>
+            </placement>
+            <placement code="ca_attribute_georeference">
+              <bundle>ca_attribute_georeference</bundle>
             </placement>
           </bundlePlacements>
         </screen>
