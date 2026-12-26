@@ -1047,6 +1047,54 @@
             </label>
           </labels>
         </item>
+        <item idno="titre_uniforme" enabled="1" default="0" value="titre_uniforme" rank="77">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Titre uniforme (500)</name_singular>
+              <name_plural>Titre uniforme (500)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="titre_parallele" enabled="1" default="0" value="titre_parallele" rank="78">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Titre parallèle (510)</name_singular>
+              <name_plural>Titre parallèle (510)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="titre_couverture" enabled="1" default="0" value="titre_couverture" rank="79">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Titre de couverture (512)</name_singular>
+              <name_plural>Titre de couverture (512)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="titre_dos" enabled="1" default="0" value="titre_dos" rank="80">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Titre de dos (516)</name_singular>
+              <name_plural>Titre de dos (516)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="titre_variante" enabled="1" default="0" value="titre_variante" rank="81">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Autre variante du titre (517)</name_singular>
+              <name_plural>Autre variante du titre (517)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="titre_ajoute" enabled="1" default="0" value="titre_ajoute" rank="82">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Titre ajouté par le catalogueur (540)</name_singular>
+              <name_plural>Titre ajouté par le catalogueur (540)</name_plural>
+            </label>
+          </labels>
+        </item>
       </items>
     </list>
     <list code="workflow_statuses" hierarchical="0" system="0" vocabulary="0">
@@ -3637,6 +3685,118 @@
             </label>
           </labels>
         </item>
+        <item idno="fro" enabled="1" default="0" value="fro" rank="392">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Français médiéval</name_singular>
+              <name_plural>Français médiéval</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="frm" enabled="1" default="0" value="frm" rank="393">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Français (1400-1600)</name_singular>
+              <name_plural>Français (1400-1600)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="lat" enabled="1" default="0" value="lat" rank="394">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Latin</name_singular>
+              <name_plural>Latin</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="grc" enabled="1" default="0" value="grc" rank="395">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Grec ancien</name_singular>
+              <name_plural>Grec ancien</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="oci" enabled="1" default="0" value="oci" rank="396">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Langue d'oc</name_singular>
+              <name_plural>Langue d'oc</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="baq" enabled="1" default="0" value="baq" rank="397">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Basque</name_singular>
+              <name_plural>Basque</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="bre" enabled="1" default="0" value="bre" rank="398">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Breton</name_singular>
+              <name_plural>Breton</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="cat" enabled="1" default="0" value="cat" rank="399">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Catalan</name_singular>
+              <name_plural>Catalan</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="pro" enabled="1" default="0" value="pro" rank="400">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Provençal</name_singular>
+              <name_plural>Provençal</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="gmh" enabled="1" default="0" value="gmh" rank="401">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Allemand (moyen)</name_singular>
+              <name_plural>Allemand (moyen)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="goh" enabled="1" default="0" value="goh" rank="402">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Allemand (vieux)</name_singular>
+              <name_plural>Allemand (vieux)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="heb" enabled="1" default="0" value="heb" rank="403">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Hébreu</name_singular>
+              <name_plural>Hébreu</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="mul" enabled="1" default="0" value="mul" rank="404">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Multilingue</name_singular>
+              <name_plural>Multilingue</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="und" enabled="1" default="0" value="und" rank="405">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Indéterminé</name_singular>
+              <name_plural>Indéterminé</name_plural>
+            </label>
+          </labels>
+        </item>
       </items>
     </list>
     <list code="location_types" hierarchical="0" system="0" vocabulary="0">
@@ -6157,6 +6317,314 @@
               <name_singular>déposé vers</name_singular>
               <name_plural>déposé vers</name_plural>
               <description/>
+            </label>
+          </labels>
+        </item>
+      </items>
+    </list>
+    <list code="bib_note_types" hierarchical="0" system="0" vocabulary="0" defaultSort="1">
+      <labels>
+        <label locale="fr_FR">
+          <name>Bibliothèque : types de note (UNIMARC 3XX)</name>
+        </label>
+      </labels>
+      <items>
+        <item idno="n300" enabled="1" default="1" value="n300" rank="1">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Note générale (300)</name_singular>
+              <name_plural>Note générale (300)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="n303" enabled="1" default="0" value="n303" rank="2">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Note sur la description bibliographique (303)</name_singular>
+              <name_plural>Note sur la description bibliographique (303)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="n304" enabled="1" default="0" value="n304" rank="3">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Note sur le titre et la mention de responsabilité (304)</name_singular>
+              <name_plural>Note sur le titre et la mention de responsabilité (304)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="n305" enabled="1" default="0" value="n305" rank="4">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Note sur l'édition et l'histoire bibliographique (305)</name_singular>
+              <name_plural>Note sur l'édition et l'histoire bibliographique (305)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="n306" enabled="1" default="0" value="n306" rank="5">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Note sur la publication, la production, la distribution (306)</name_singular>
+              <name_plural>Note sur la publication, la production, la distribution (306)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="n307" enabled="1" default="0" value="n307" rank="6">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Note sur la description matérielle (307)</name_singular>
+              <name_plural>Note sur la description matérielle (307)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="n308" enabled="1" default="0" value="n308" rank="7">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Note sur la collection (308)</name_singular>
+              <name_plural>Note sur la collection (308)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="n310" enabled="1" default="0" value="n310" rank="8">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Note sur la reliure et la disponibilité (310)</name_singular>
+              <name_plural>Note sur la reliure et la disponibilité (310)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="n312" enabled="1" default="0" value="n312" rank="9">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Note sur les titres associés (312)</name_singular>
+              <name_plural>Note sur les titres associés (312)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="n320" enabled="1" default="0" value="n320" rank="10">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Note sur les bibliographies et les index (320)</name_singular>
+              <name_plural>Note sur les bibliographies et les index (320)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="n321" enabled="1" default="0" value="n321" rank="11">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Note sur les index, extraits et citations publiés séparément (321)</name_singular>
+              <name_plural>Note sur les index, extraits et citations publiés séparément (321)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="n324" enabled="1" default="0" value="n324" rank="12">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Note sur l'original reproduit (324)</name_singular>
+              <name_plural>Note sur l'original reproduit (324)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="n327" enabled="1" default="0" value="n327" rank="13">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Note de contenu (327)</name_singular>
+              <name_plural>Note de contenu (327)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="n328" enabled="1" default="0" value="n328" rank="14">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Note de thèse (328)</name_singular>
+              <name_plural>Note de thèse (328)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="n333" enabled="1" default="0" value="n333" rank="15">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Note sur le public destinataire (333)</name_singular>
+              <name_plural>Note sur le public destinataire (333)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="n334" enabled="1" default="0" value="n334" rank="16">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Note sur la récompense (334)</name_singular>
+              <name_plural>Note sur la récompense (334)</name_plural>
+            </label>
+          </labels>
+        </item>
+      </items>
+    </list>
+    <list code="bib_classification_types" hierarchical="0" system="0" vocabulary="0" defaultSort="1">
+      <labels>
+        <label locale="fr_FR">
+          <name>Bibliothèque : classifications</name>
+        </label>
+      </labels>
+      <items>
+        <item idno="dewey" enabled="1" default="1" value="dewey" rank="1">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Classification décimale Dewey (676)</name_singular>
+              <name_plural>Classification décimale Dewey (676)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="cdu" enabled="1" default="0" value="cdu" rank="2">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Classification décimale universelle (675)</name_singular>
+              <name_plural>Classification décimale universelle (675)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="autre" enabled="1" default="0" value="autre" rank="3">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Autre classification (686)</name_singular>
+              <name_plural>Autre classification (686)</name_plural>
+            </label>
+          </labels>
+        </item>
+      </items>
+    </list>
+    <list code="bib_pays" hierarchical="0" system="0" vocabulary="0" defaultSort="1">
+      <labels>
+        <label locale="fr_FR">
+          <name>Bibliothèque : pays de publication</name>
+        </label>
+      </labels>
+      <items>
+        <item idno="fr" enabled="1" default="1" value="fr" rank="1">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>France</name_singular>
+              <name_plural>France</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="de" enabled="1" default="0" value="de" rank="2">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Allemagne</name_singular>
+              <name_plural>Allemagne</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="be" enabled="1" default="0" value="be" rank="3">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Belgique</name_singular>
+              <name_plural>Belgique</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="es" enabled="1" default="0" value="es" rank="4">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Espagne</name_singular>
+              <name_plural>Espagne</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="us" enabled="1" default="0" value="us" rank="5">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>États-Unis</name_singular>
+              <name_plural>États-Unis</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="it" enabled="1" default="0" value="it" rank="6">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Italie</name_singular>
+              <name_plural>Italie</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="nl" enabled="1" default="0" value="nl" rank="7">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Pays-Bas</name_singular>
+              <name_plural>Pays-Bas</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="pt" enabled="1" default="0" value="pt" rank="8">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Portugal</name_singular>
+              <name_plural>Portugal</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="gb" enabled="1" default="0" value="gb" rank="9">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Royaume-Uni</name_singular>
+              <name_plural>Royaume-Uni</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="ch" enabled="1" default="0" value="ch" rank="10">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Suisse</name_singular>
+              <name_plural>Suisse</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="xx" enabled="1" default="0" value="xx" rank="11">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Inconnu</name_singular>
+              <name_plural>Inconnu</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="zz" enabled="1" default="0" value="zz" rank="12">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Multiple</name_singular>
+              <name_plural>Multiple</name_plural>
+            </label>
+          </labels>
+        </item>
+      </items>
+    </list>
+    <list code="bib_rangs_responsabilite" hierarchical="0" system="0" vocabulary="0" defaultSort="1">
+      <labels>
+        <label locale="fr_FR">
+          <name>Bibliothèque : rangs de responsabilité</name>
+        </label>
+      </labels>
+      <items>
+        <item idno="principale" enabled="1" default="0" value="principale" rank="1">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Responsabilité principale (7x0)</name_singular>
+              <name_plural>Responsabilité principale (7x0)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="autre_principale" enabled="1" default="0" value="autre_principale" rank="2">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Autre responsabilité principale (7x1)</name_singular>
+              <name_plural>Autre responsabilité principale (7x1)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="secondaire" enabled="1" default="0" value="secondaire" rank="3">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Responsabilité secondaire (7x2)</name_singular>
+              <name_plural>Responsabilité secondaire (7x2)</name_plural>
             </label>
           </labels>
         </item>
@@ -19055,6 +19523,1195 @@
         </restriction>
       </typeRestrictions>
     </metadataElement>
+    <metadataElement code="bib_ark" datatype="Text">
+      <labels>
+        <label locale="fr_FR">
+          <name>Identifiant pérenne de la notice (003)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">1</setting>
+        <setting name="fieldWidth">60</setting>
+        <setting name="fieldHeight">1</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>book</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>audio</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_isbn_precisions" datatype="Container">
+      <labels>
+        <label locale="fr_FR">
+          <name>ISBN : précisions (010)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">1</setting>
+      </settings>
+      <elements>
+        <metadataElement code="bib_isbn_qualificatif" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Qualificatif ($b)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">30</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_isbn_prix" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Disponibilité, prix ($d)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">20</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_isbn_errone" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>ISBN erroné ($z)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">20</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+      </elements>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>book</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>audio</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_num_bibnat" datatype="Container">
+      <labels>
+        <label locale="fr_FR">
+          <name>Numéro de bibliographie nationale (020)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">1</setting>
+      </settings>
+      <elements>
+        <metadataElement code="bib_num_bibnat_pays" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Code de pays ($a)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">8</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_num_bibnat_numero" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Numéro ($b)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">25</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+      </elements>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>book</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>audio</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_depot_legal" datatype="Container">
+      <labels>
+        <label locale="fr_FR">
+          <name>Numéro de dépôt légal (021)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">1</setting>
+      </settings>
+      <elements>
+        <metadataElement code="bib_depot_legal_pays" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Code de pays ($a)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">8</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_depot_legal_numero" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Numéro ($b)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">25</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+      </elements>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>book</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>audio</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_ean" datatype="Text">
+      <labels>
+        <label locale="fr_FR">
+          <name>EAN (073)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">1</setting>
+        <setting name="fieldWidth">30</setting>
+        <setting name="fieldHeight">1</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>book</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>audio</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_titre_resp" datatype="Container">
+      <labels>
+        <label locale="fr_FR">
+          <name>Titre et mention de responsabilité : sous-zones (200)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">1</setting>
+        <setting name="lineBreakAfterNumberOfElements">2</setting>
+      </settings>
+      <elements>
+        <metadataElement code="bib_titre_complement" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Complément du titre ($e)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">60</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_titre_autre_auteur" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Titre d'un autre auteur ($c)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">60</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_titre_parallele" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Titre parallèle ($d)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">60</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_resp_premiere" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Première mention de responsabilité ($f)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">60</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_resp_suivante" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Mention de responsabilité suivante ($g)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">60</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_partie_numero" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Numéro de partie ($h)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">15</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_partie_titre" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Titre de partie ($i)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">40</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+      </elements>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>book</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>audio</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_edition" datatype="Container">
+      <labels>
+        <label locale="fr_FR">
+          <name>Mention d'édition (205)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">1</setting>
+        <setting name="lineBreakAfterNumberOfElements">2</setting>
+      </settings>
+      <elements>
+        <metadataElement code="bib_edition_mention" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Mention d'édition ($a)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">30</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_edition_autre" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Autre mention d'édition ($b)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">25</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_edition_resp" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Mention de responsabilité relative à l'édition ($f)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">60</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+      </elements>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>book</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>audio</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_adresse" datatype="Container">
+      <labels>
+        <label locale="fr_FR">
+          <name>Adresse bibliographique (210, 214)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">1</setting>
+        <setting name="lineBreakAfterNumberOfElements">3</setting>
+      </settings>
+      <elements>
+        <metadataElement code="bib_adresse_lieu" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Lieu de publication ($a)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">25</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_adresse_editeur" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Nom de l'éditeur ($c)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">30</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_adresse_date" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Date de publication ($d)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">15</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_adresse_lieu_impr" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Lieu d'impression ($e)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">25</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_adresse_imprimeur" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Nom de l'imprimeur ($g)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">30</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_adresse_date_impr" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Date d'impression ($h)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">15</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+      </elements>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>book</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>audio</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_collation" datatype="Container">
+      <labels>
+        <label locale="fr_FR">
+          <name>Description matérielle : autres sous-zones (215)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">1</setting>
+      </settings>
+      <elements>
+        <metadataElement code="bib_collation_illustration" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Illustrations, caractéristiques techniques ($c)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">40</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_collation_accompagnement" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Matériel d'accompagnement ($e)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">40</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+      </elements>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>book</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>audio</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_collection" datatype="Container">
+      <labels>
+        <label locale="fr_FR">
+          <name>Collection (225)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">1</setting>
+        <setting name="lineBreakAfterNumberOfElements">2</setting>
+      </settings>
+      <elements>
+        <metadataElement code="bib_collection_titre" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Titre de la collection ($a)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">50</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_collection_sous_coll" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Titre de la sous-collection ($i)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">50</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_collection_volume" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Numéro de volume ($v)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">15</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_collection_issn" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>ISSN de la collection ($x)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">15</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+      </elements>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>book</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>audio</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_langue" datatype="Container">
+      <labels>
+        <label locale="fr_FR">
+          <name>Langue de la ressource (101)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">1</setting>
+      </settings>
+      <elements>
+        <metadataElement code="bib_langue_texte" datatype="List" list="language_types">
+          <labels>
+            <label locale="fr_FR">
+              <name>Langue du texte ($a)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="render">select</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_langue_originale" datatype="List" list="language_types">
+          <labels>
+            <label locale="fr_FR">
+              <name>Langue de l'œuvre originale ($c)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="render">select</setting>
+          </settings>
+        </metadataElement>
+      </elements>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>book</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>audio</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_pays_publication" datatype="List" list="bib_pays">
+      <labels>
+        <label locale="fr_FR">
+          <name>Pays de publication (102)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">1</setting>
+        <setting name="render">select</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>book</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>audio</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_note" datatype="Container">
+      <labels>
+        <label locale="fr_FR">
+          <name>Note (3XX)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">1</setting>
+        <setting name="lineBreakAfterNumberOfElements">1</setting>
+      </settings>
+      <elements>
+        <metadataElement code="bib_note_type" datatype="List" list="bib_note_types">
+          <labels>
+            <label locale="fr_FR">
+              <name>Type de note</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="render">select</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_note_texte" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Texte de la note ($a)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">90</setting>
+            <setting name="fieldHeight">3</setting>
+          </settings>
+        </metadataElement>
+      </elements>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>book</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>audio</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_titre_original" datatype="Text">
+      <labels>
+        <label locale="fr_FR">
+          <name>Titre original, pour une traduction (454 $t)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">1</setting>
+        <setting name="fieldWidth">90</setting>
+        <setting name="fieldHeight">1</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>book</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>audio</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_classification" datatype="Container">
+      <labels>
+        <label locale="fr_FR">
+          <name>Classification (675, 676, 686)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">1</setting>
+      </settings>
+      <elements>
+        <metadataElement code="bib_classification_type" datatype="List" list="bib_classification_types">
+          <labels>
+            <label locale="fr_FR">
+              <name>Classification</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="render">select</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_classification_indice" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Indice ($a)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">25</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_classification_edition" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Édition ($v)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">12</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+      </elements>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>book</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>audio</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_origine_notice" datatype="Container">
+      <labels>
+        <label locale="fr_FR">
+          <name>Origine de la notice (801)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">1</setting>
+      </settings>
+      <elements>
+        <metadataElement code="bib_origine_pays" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Pays ($a)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">8</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_origine_agence" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Agence de catalogage ($b)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">25</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_origine_date" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Date de la transaction ($c)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">12</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_origine_regles" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Règles de catalogage ($g)</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">15</setting>
+            <setting name="fieldHeight">1</setting>
+          </settings>
+        </metadataElement>
+      </elements>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>book</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>audio</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_resp_rang" datatype="List" list="bib_rangs_responsabilite">
+      <labels>
+        <label locale="fr_FR">
+          <name>Rang de la responsabilité</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="render">select</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects_x_entities</table>
+          <type>resp_auteur</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects_x_entities</table>
+          <type>resp_traducteur</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects_x_entities</table>
+          <type>resp_illustrateur</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects_x_entities</table>
+          <type>resp_prefacier</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects_x_entities</table>
+          <type>resp_editeur_scientifique</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects_x_entities</table>
+          <type>resp_directeur_publication</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects_x_entities</table>
+          <type>resp_adaptateur</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects_x_entities</table>
+          <type>resp_commissaire</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects_x_entities</table>
+          <type>resp_photographe</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
   </elementSets>
   <userInterfaces>
     <userInterface code="loan_cataloguers_ui" type="ca_loans">
@@ -30695,7 +32352,7 @@
     <userInterface code="book_object_editor" type="ca_objects" typeRestrictions="book,audio,video" includeSubtypes="0">
       <labels>
         <label locale="fr_FR">
-          <name>MARC : Editeur de livre</name>
+          <name>Livres – simplifié</name>
         </label>
       </labels>
       <screens>
@@ -30757,7 +32414,7 @@
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">expand</setting>
                 <setting name="expand_collapse_no_value">collapse</setting>
-                <setting name="restrict_to_relationship_types">creation_auteur</setting>
+                <setting name="restrict_to_relationship_types">resp_auteur</setting>
                 <setting name="dont_include_subtypes_in_type_restriction">0</setting>
                 <setting name="list_format">list</setting>
                 <setting name="dontShowDeleteButton">0</setting>
@@ -30839,171 +32496,10 @@
             </placement>
           </bundlePlacements>
         </screen>
-        <screen idno="screen_36_1" default="0">
-          <labels>
-            <label locale="fr_FR">
-              <name>Relations</name>
-            </label>
-          </labels>
-          <bundlePlacements>
-            <placement code="ca_objects1">
-              <bundle>ca_objects</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
-                <setting name="list_format">bubbles</setting>
-                <setting name="dontShowDeleteButton">0</setting>
-                <setting name="minRelationshipsPerRow"/>
-                <setting name="maxRelationshipsPerRow"/>
-                <setting name="showCurrentOnly">0</setting>
-                <setting name="disableQuickadd">0</setting>
-                <setting name="prepopulateQuickaddFields">0</setting>
-                <setting name="sortDirection">ASC</setting>
-                <setting name="disableSorts">0</setting>
-              </settings>
-            </placement>
-            <placement code="ca_entities2">
-              <bundle>ca_entities</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
-                <setting name="list_format">bubbles</setting>
-                <setting name="dontShowDeleteButton">0</setting>
-                <setting name="minRelationshipsPerRow"/>
-                <setting name="maxRelationshipsPerRow"/>
-                <setting name="showCurrentOnly">0</setting>
-                <setting name="disableQuickadd">0</setting>
-                <setting name="prepopulateQuickaddFields">0</setting>
-                <setting name="sortDirection">ASC</setting>
-                <setting name="disableSorts">0</setting>
-              </settings>
-            </placement>
-            <placement code="ca_list_items3">
-              <bundle>ca_list_items</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
-                <setting name="list_format">bubbles</setting>
-                <setting name="dontShowDeleteButton">0</setting>
-                <setting name="minRelationshipsPerRow"/>
-                <setting name="maxRelationshipsPerRow"/>
-                <setting name="showCurrentOnly">0</setting>
-                <setting name="disableQuickadd">0</setting>
-                <setting name="prepopulateQuickaddFields">0</setting>
-                <setting name="sortDirection">ASC</setting>
-                <setting name="disableSorts">0</setting>
-                <setting name="useHierarchicalBrowser">1</setting>
-                <setting name="hierarchicalBrowserHeight">200px</setting>
-                <setting name="restrictToTermsRelatedToCollection">0</setting>
-              </settings>
-            </placement>
-            <placement code="ca_movements4">
-              <bundle>ca_movements</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
-                <setting name="list_format">bubbles</setting>
-                <setting name="dontShowDeleteButton">0</setting>
-                <setting name="minRelationshipsPerRow"/>
-                <setting name="maxRelationshipsPerRow"/>
-                <setting name="showCurrentOnly">0</setting>
-                <setting name="disableQuickadd">0</setting>
-                <setting name="prepopulateQuickaddFields">0</setting>
-                <setting name="sortDirection">ASC</setting>
-                <setting name="disableSorts">0</setting>
-              </settings>
-            </placement>
-            <placement code="ca_occurrences5">
-              <bundle>ca_occurrences</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
-                <setting name="list_format">bubbles</setting>
-                <setting name="dontShowDeleteButton">0</setting>
-                <setting name="minRelationshipsPerRow"/>
-                <setting name="maxRelationshipsPerRow"/>
-                <setting name="showCurrentOnly">0</setting>
-                <setting name="disableQuickadd">0</setting>
-                <setting name="prepopulateQuickaddFields">0</setting>
-                <setting name="sortDirection">ASC</setting>
-                <setting name="disableSorts">0</setting>
-              </settings>
-            </placement>
-            <placement code="ca_places6">
-              <bundle>ca_places</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
-                <setting name="list_format">bubbles</setting>
-                <setting name="dontShowDeleteButton">0</setting>
-                <setting name="minRelationshipsPerRow"/>
-                <setting name="maxRelationshipsPerRow"/>
-                <setting name="showCurrentOnly">0</setting>
-                <setting name="disableQuickadd">0</setting>
-                <setting name="prepopulateQuickaddFields">0</setting>
-                <setting name="sortDirection">ASC</setting>
-                <setting name="disableSorts">0</setting>
-                <setting name="useHierarchicalBrowser">1</setting>
-                <setting name="hierarchicalBrowserHeight">200px</setting>
-              </settings>
-            </placement>
-            <placement code="ca_storage_locations7">
-              <bundle>ca_storage_locations</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
-                <setting name="list_format">bubbles</setting>
-                <setting name="dontShowDeleteButton">0</setting>
-                <setting name="minRelationshipsPerRow"/>
-                <setting name="maxRelationshipsPerRow"/>
-                <setting name="showCurrentOnly">0</setting>
-                <setting name="disableQuickadd">0</setting>
-                <setting name="prepopulateQuickaddFields">0</setting>
-                <setting name="sortDirection">ASC</setting>
-                <setting name="disableSorts">0</setting>
-                <setting name="useHierarchicalBrowser">1</setting>
-                <setting name="hierarchicalBrowserHeight">200px</setting>
-              </settings>
-            </placement>
-          </bundlePlacements>
-        </screen>
-        <screen idno="screen_36_2" default="0">
-          <labels>
-            <label locale="fr_FR">
-              <name>Liens</name>
-            </label>
-          </labels>
-          <bundlePlacements>
-            <placement code="ca_attribute_external_link1">
-              <bundle>ca_attribute_external_link</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="sort">1</setting>
-                <setting name="sortDirection">ASC</setting>
-              </settings>
-            </placement>
-          </bundlePlacements>
-        </screen>
         <screen idno="screen_36_3" default="0">
           <labels>
             <label locale="fr_FR">
-              <name>Notes</name>
+              <name>Notes et liens</name>
             </label>
           </labels>
           <bundlePlacements>
@@ -31035,6 +32531,36 @@
                 <setting name="expand_collapse_no_value">bubbles</setting>
                 <setting name="sort">1</setting>
                 <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_external_link1">
+              <bundle>ca_attribute_external_link</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_storage_locations7">
+              <bundle>ca_storage_locations</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
+                <setting name="list_format">bubbles</setting>
+                <setting name="dontShowDeleteButton">0</setting>
+                <setting name="minRelationshipsPerRow"/>
+                <setting name="maxRelationshipsPerRow"/>
+                <setting name="showCurrentOnly">0</setting>
+                <setting name="disableQuickadd">0</setting>
+                <setting name="prepopulateQuickaddFields">0</setting>
+                <setting name="sortDirection">ASC</setting>
+                <setting name="disableSorts">0</setting>
+                <setting name="useHierarchicalBrowser">1</setting>
+                <setting name="hierarchicalBrowserHeight">200px</setting>
               </settings>
             </placement>
           </bundlePlacements>
@@ -31070,10 +32596,279 @@
         </screen>
       </screens>
     </userInterface>
+    <userInterface code="book_object_avance_editor" type="ca_objects" typeRestrictions="book,audio,video" includeSubtypes="0">
+      <labels>
+        <label locale="fr_FR">
+          <name>Livres – avancé</name>
+        </label>
+      </labels>
+      <screens>
+        <screen idno="identification" default="1">
+          <labels>
+            <label locale="fr_FR">
+              <name>Identification</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="idno">
+              <bundle>idno</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Identifiant de la notice (001)</setting>
+              </settings>
+            </placement>
+            <placement code="bib_ark">
+              <bundle>ca_attribute_bib_ark</bundle>
+            </placement>
+            <placement code="isbn">
+              <bundle>ca_attribute_isbn</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">ISBN (010 $a)</setting>
+              </settings>
+            </placement>
+            <placement code="bib_isbn_precisions">
+              <bundle>ca_attribute_bib_isbn_precisions</bundle>
+            </placement>
+            <placement code="bib_num_bibnat">
+              <bundle>ca_attribute_bib_num_bibnat</bundle>
+            </placement>
+            <placement code="bib_depot_legal">
+              <bundle>ca_attribute_bib_depot_legal</bundle>
+            </placement>
+            <placement code="bib_ean">
+              <bundle>ca_attribute_bib_ean</bundle>
+            </placement>
+            <placement code="worldcat_ref">
+              <bundle>ca_attribute_worldcat_ref</bundle>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="titre_edition" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Titre et édition</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="preferred_labels">
+              <bundle>preferred_labels</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Titre propre (200 $a)</setting>
+              </settings>
+            </placement>
+            <placement code="bib_titre_resp">
+              <bundle>ca_attribute_bib_titre_resp</bundle>
+            </placement>
+            <placement code="bib_edition">
+              <bundle>ca_attribute_bib_edition</bundle>
+            </placement>
+            <placement code="editeur_isbd">
+              <bundle>ca_attribute_editeur_isbd</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Éditeur, forme ISBD (affichée dans le simplifié)</setting>
+              </settings>
+            </placement>
+            <placement code="objectProductionDate">
+              <bundle>ca_attribute_objectProductionDate</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Date de publication normalisée</setting>
+              </settings>
+            </placement>
+            <placement code="bib_adresse">
+              <bundle>ca_attribute_bib_adresse</bundle>
+            </placement>
+            <placement code="book_importance">
+              <bundle>ca_attribute_book_importance</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Importance matérielle (215 $a)</setting>
+              </settings>
+            </placement>
+            <placement code="book_format">
+              <bundle>ca_attribute_book_format</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Format (215 $d)</setting>
+              </settings>
+            </placement>
+            <placement code="bib_collation">
+              <bundle>ca_attribute_bib_collation</bundle>
+            </placement>
+            <placement code="bib_collection">
+              <bundle>ca_attribute_bib_collection</bundle>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="langue_pays" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Langue et pays</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="bib_langue">
+              <bundle>ca_attribute_bib_langue</bundle>
+            </placement>
+            <placement code="bib_pays_publication">
+              <bundle>ca_attribute_bib_pays_publication</bundle>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="notes" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Notes</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="description">
+              <bundle>ca_attribute_description</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Résumé (330 $a)</setting>
+              </settings>
+            </placement>
+            <placement code="bib_note">
+              <bundle>ca_attribute_bib_note</bundle>
+            </placement>
+            <placement code="note">
+              <bundle>ca_attribute_note</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Notes libres</setting>
+              </settings>
+            </placement>
+            <placement code="internal_notes">
+              <bundle>ca_attribute_internal_notes</bundle>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="titres_liens" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Titres et liens</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="nonpreferred_labels">
+              <bundle>nonpreferred_labels</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Variantes du titre (500 à 540)</setting>
+              </settings>
+            </placement>
+            <placement code="bib_titre_original">
+              <bundle>ca_attribute_bib_titre_original</bundle>
+            </placement>
+            <placement code="hierarchy_location">
+              <bundle>hierarchy_location</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Ensemble et volume (461, 463)</setting>
+              </settings>
+            </placement>
+            <placement code="ca_objects">
+              <bundle>ca_objects</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Notices liées</setting>
+              </settings>
+            </placement>
+            <placement code="ca_occurrences">
+              <bundle>ca_occurrences</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Fiches liées</setting>
+              </settings>
+            </placement>
+            <placement code="ca_movements">
+              <bundle>ca_movements</bundle>
+            </placement>
+            <placement code="ca_storage_locations">
+              <bundle>ca_storage_locations</bundle>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="responsabilites" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Responsabilités</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="ca_entities">
+              <bundle>ca_entities</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Personnes, collectivités et familles responsables (700 à 722)</setting>
+                <setting name="restrict_to_relationship_types">resp_auteur</setting>
+                <setting name="restrict_to_relationship_types">resp_traducteur</setting>
+                <setting name="restrict_to_relationship_types">resp_illustrateur</setting>
+                <setting name="restrict_to_relationship_types">resp_prefacier</setting>
+                <setting name="restrict_to_relationship_types">resp_editeur_scientifique</setting>
+                <setting name="restrict_to_relationship_types">resp_directeur_publication</setting>
+                <setting name="restrict_to_relationship_types">resp_adaptateur</setting>
+                <setting name="restrict_to_relationship_types">resp_commissaire</setting>
+                <setting name="restrict_to_relationship_types">resp_photographe</setting>
+              </settings>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="sujets" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Sujets et classification</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="ca_entities">
+              <bundle>ca_entities</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Personnes, collectivités et familles sujets (600 à 602)</setting>
+                <setting name="restrict_to_relationship_types">sujet</setting>
+              </settings>
+            </placement>
+            <placement code="ca_places">
+              <bundle>ca_places</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Lieux sujets (607)</setting>
+                <setting name="restrict_to_relationship_types">sujet</setting>
+              </settings>
+            </placement>
+            <placement code="ca_list_items">
+              <bundle>ca_list_items</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Vocabulaire contrôlé</setting>
+              </settings>
+            </placement>
+            <placement code="tags">
+              <bundle>ca_attribute_tags</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Noms communs et mots libres (606, 610)</setting>
+              </settings>
+            </placement>
+            <placement code="bib_classification">
+              <bundle>ca_attribute_bib_classification</bundle>
+            </placement>
+            <placement code="bib_origine_notice">
+              <bundle>ca_attribute_bib_origine_notice</bundle>
+            </placement>
+            <placement code="external_link">
+              <bundle>ca_attribute_external_link</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Adresse électronique (856)</setting>
+              </settings>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="medias" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Médias</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="ca_object_representations">
+              <bundle>ca_object_representations</bundle>
+            </placement>
+          </bundlePlacements>
+        </screen>
+      </screens>
+    </userInterface>
     <userInterface code="marc_review_object_editor" type="ca_objects" typeRestrictions="article,issue,serial" includeSubtypes="0">
       <labels>
         <label locale="fr_FR">
-          <name>MARC : Editeur de revue/numéro/article</name>
+          <name>Périodiques</name>
         </label>
       </labels>
       <screens>
@@ -31702,6 +33497,27 @@
                 <setting name="sortDirection">ASC</setting>
                 <setting name="disableSorts">0</setting>
               </settings>
+            </placement>
+          </bundlePlacements>
+        </screen>
+      </screens>
+    </userInterface>
+    <userInterface code="idc_ca_objects_x_entities" type="ca_objects_x_entities">
+      <labels>
+        <label locale="fr_FR">
+          <name>Relation objet – entité</name>
+        </label>
+      </labels>
+      <screens>
+        <screen idno="champs_relation" default="1">
+          <labels>
+            <label locale="fr_FR">
+              <name>Champs de la relation</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="bib_resp_rang">
+              <bundle>ca_attribute_bib_resp_rang</bundle>
             </placement>
           </bundlePlacements>
         </screen>
@@ -32411,6 +34227,86 @@
             </label>
           </labels>
         </type>
+        <type code="resp_auteur" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <typename>a pour auteur</typename>
+              <typename_reverse>est auteur de</typename_reverse>
+            </label>
+          </labels>
+        </type>
+        <type code="resp_traducteur" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <typename>a pour traducteur</typename>
+              <typename_reverse>est traducteur de</typename_reverse>
+            </label>
+          </labels>
+        </type>
+        <type code="resp_illustrateur" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <typename>a pour illustrateur</typename>
+              <typename_reverse>est illustrateur de</typename_reverse>
+            </label>
+          </labels>
+        </type>
+        <type code="resp_prefacier" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <typename>a pour préfacier</typename>
+              <typename_reverse>est préfacier de</typename_reverse>
+            </label>
+          </labels>
+        </type>
+        <type code="resp_editeur_scientifique" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <typename>a pour éditeur scientifique</typename>
+              <typename_reverse>est éditeur scientifique de</typename_reverse>
+            </label>
+          </labels>
+        </type>
+        <type code="resp_directeur_publication" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <typename>a pour directeur de publication</typename>
+              <typename_reverse>est directeur de publication de</typename_reverse>
+            </label>
+          </labels>
+        </type>
+        <type code="resp_adaptateur" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <typename>a pour adaptateur</typename>
+              <typename_reverse>est adaptateur de</typename_reverse>
+            </label>
+          </labels>
+        </type>
+        <type code="resp_commissaire" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <typename>a pour commissaire d'exposition</typename>
+              <typename_reverse>est commissaire d'exposition de</typename_reverse>
+            </label>
+          </labels>
+        </type>
+        <type code="resp_photographe" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <typename>a pour photographe</typename>
+              <typename_reverse>est photographe de</typename_reverse>
+            </label>
+          </labels>
+        </type>
+        <type code="sujet" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <typename>a pour sujet</typename>
+              <typename_reverse>est le sujet de</typename_reverse>
+            </label>
+          </labels>
+        </type>
       </types>
     </relationshipTable>
     <relationshipTable name="ca_objects_x_objects">
@@ -32892,6 +34788,14 @@
             <label locale="fr_FR">
               <typename>Lieu de publication</typename>
               <typename_reverse>Lieu de publication</typename_reverse>
+            </label>
+          </labels>
+        </type>
+        <type code="sujet" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <typename>a pour sujet</typename>
+              <typename_reverse>est le sujet de</typename_reverse>
             </label>
           </labels>
         </type>
