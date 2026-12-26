@@ -20880,7 +20880,204 @@
     <userInterface code="depot" type="ca_objects" typeRestrictions="dep_art,dep_other,dep,dep_costume,dep_ethno,dep_archeo,dep_nat,dep_peinture,dep_techno,dep_complexe" includeSubtypes="0">
       <labels>
         <label locale="fr_FR">
-          <name>Joconde : Registre des biens déposés</name>
+          <name>Biens déposés – simplifié</name>
+        </label>
+      </labels>
+      <screens>
+        <screen idno="identification" default="1">
+          <labels>
+            <label locale="fr_FR">
+              <name>Identification</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="idno1">
+              <bundle>idno</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Numéro d'inventaire</setting>
+                <setting name="add_label" locale="fr_FR">Numéro d'inventaire</setting>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">dont_force</setting>
+                <setting name="expand_collapse_no_value">dont_force</setting>
+                <setting name="usewysiwygeditor"/>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_domaine6">
+              <bundle>ca_attribute_domaine</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">dont_force</setting>
+                <setting name="expand_collapse_no_value">dont_force</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_denomination_c4">
+              <bundle>ca_attribute_denomination_c</bundle>
+            </placement>
+            <placement code="preferred_labels3">
+              <bundle>preferred_labels</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Titre</setting>
+                <setting name="add_label" locale="fr_FR">Désignation principale</setting>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">dont_force</setting>
+                <setting name="expand_collapse_no_value">dont_force</setting>
+                <setting name="usewysiwygeditor"/>
+                <setting name="use_list_format">lookup</setting>
+              </settings>
+            </placement>
+            <placement code="ca_entities5">
+              <bundle>ca_entities</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Auteur, exécutant, collecteur</setting>
+                <setting name="add_label" locale="fr_FR">Auteur / exécutant / collecteur</setting>
+                <setting name="description" locale="en_US">206</setting>
+                <setting name="description" locale="fr_FR">206</setting>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">dont_force</setting>
+                <setting name="expand_collapse_no_value">dont_force</setting>
+                <setting name="restrict_to_relationship_types">origine_collector</setting>
+                <setting name="restrict_to_relationship_types">creation_auteur</setting>
+                <setting name="restrict_to_relationship_types">executant</setting>
+                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
+                <setting name="list_format">bubbles</setting>
+                <setting name="dontShowDeleteButton">0</setting>
+                <setting name="display_template">^ca_entities.preferred_labels</setting>
+                <setting name="minRelationshipsPerRow"/>
+                <setting name="maxRelationshipsPerRow"/>
+                <setting name="showCurrentOnly">0</setting>
+                <setting name="showCurrentUsingDate">effective_date</setting>
+                <setting name="disableQuickadd">0</setting>
+                <setting name="sortDirection">ASC</setting>
+                <setting name="disableSorts">0</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_periode_crea_exec">
+              <bundle>ca_attribute_periode_crea_exec</bundle>
+            </placement>
+            <placement code="ca_attribute_dateMillesime9">
+              <bundle>ca_attribute_dateMillesime</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Millésime</setting>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">dont_force</setting>
+                <setting name="expand_collapse_no_value">dont_force</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_materiaux_tech_c1">
+              <bundle>ca_attribute_materiaux_tech_c</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">dont_force</setting>
+                <setting name="expand_collapse_no_value">dont_force</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_dimensions11">
+              <bundle>ca_attribute_dimensions</bundle>
+              <settings>
+                <setting name="add_label" locale="fr_FR">Mesures</setting>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">dont_force</setting>
+                <setting name="expand_collapse_no_value">dont_force</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_description2">
+              <bundle>ca_attribute_description</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_object_representations1">
+              <bundle>ca_object_representations</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Médias</setting>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
+                <setting name="list_format">bubbles</setting>
+                <setting name="dontShowDeleteButton">0</setting>
+                <setting name="display_template">^ca_object_representations.preferred_labels</setting>
+                <setting name="minRelationshipsPerRow"/>
+                <setting name="maxRelationshipsPerRow"/>
+                <setting name="showCurrentOnly">0</setting>
+                <setting name="disableQuickadd">0</setting>
+                <setting name="prepopulateQuickaddFields">0</setting>
+                <setting name="sortDirection">ASC</setting>
+                <setting name="disableSorts">0</setting>
+              </settings>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="depot" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Dépôt</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="ca_attribute_date_inscriptiond">
+              <bundle>ca_attribute_date_inscriptiondepot</bundle>
+            </placement>
+            <placement code="ca_entities2">
+              <bundle>ca_entities</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Déposant (institution propriétaire)</setting>
+                <setting name="add_label" locale="fr_FR">Propriétaire</setting>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="restrict_to_relationship_types">origine_proprietaire</setting>
+                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
+                <setting name="list_format">list</setting>
+                <setting name="dontShowDeleteButton">0</setting>
+                <setting name="display_template">^ca_entities.preferred_labels</setting>
+                <setting name="minRelationshipsPerRow"/>
+                <setting name="maxRelationshipsPerRow"/>
+                <setting name="showCurrentOnly">0</setting>
+                <setting name="disableQuickadd">0</setting>
+                <setting name="prepopulateQuickaddFields">0</setting>
+                <setting name="sortDirection">ASC</setting>
+                <setting name="disableSorts">0</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_date_ref_acteDepo">
+              <bundle>ca_attribute_date_ref_acteDepot</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Date et référence de l'acte de dépôt</setting>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_date_ref_actefinD">
+              <bundle>ca_attribute_date_ref_actefinDepot</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Date et référence de l'acte mettant fin au dépôt</setting>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+          </bundlePlacements>
+        </screen>
+      </screens>
+    </userInterface>
+    <userInterface code="depot_avance" type="ca_objects" typeRestrictions="dep_art,dep_other,dep,dep_costume,dep_ethno,dep_archeo,dep_nat,dep_peinture,dep_techno,dep_complexe" includeSubtypes="0">
+      <labels>
+        <label locale="fr_FR">
+          <name>Biens déposés – avancé</name>
         </label>
       </labels>
       <screens>
@@ -22841,7 +23038,217 @@
     <userInterface code="joconde_inventaire" type="ca_objects" typeRestrictions="acq_archeo,acq_art,acq_other,acq,acq_costume,acq_ethno,acq_nat,acq_peinture,acq_techno,acq_complexe" includeSubtypes="0">
       <labels>
         <label locale="fr_FR">
-          <name>Joconde : Registre des biens affectés</name>
+          <name>Biens affectés – simplifié</name>
+        </label>
+      </labels>
+      <screens>
+        <screen idno="identification" default="1">
+          <labels>
+            <label locale="fr_FR">
+              <name>Identification</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="idno1">
+              <bundle>idno</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">N° d'inventaire</setting>
+                <setting name="add_label" locale="fr_FR">N° d'inventaire</setting>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">dont_force</setting>
+                <setting name="expand_collapse_no_value">dont_force</setting>
+                <setting name="usewysiwygeditor"/>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_domaine7">
+              <bundle>ca_attribute_domaine</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">dont_force</setting>
+                <setting name="expand_collapse_no_value">dont_force</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_denomination_c4">
+              <bundle>ca_attribute_denomination_c</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="preferred_labels4">
+              <bundle>preferred_labels</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Titre</setting>
+                <setting name="add_label" locale="fr_FR">Ajouter une désignation principale</setting>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">dont_force</setting>
+                <setting name="expand_collapse_no_value">dont_force</setting>
+                <setting name="usewysiwygeditor"/>
+                <setting name="use_list_format">lookup</setting>
+              </settings>
+            </placement>
+            <placement code="ca_entities6">
+              <bundle>ca_entities</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Auteur, exécutant, collecteur</setting>
+                <setting name="add_label" locale="fr_FR">Ajouter un autre auteur ou exécutant</setting>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">dont_force</setting>
+                <setting name="expand_collapse_no_value">dont_force</setting>
+                <setting name="restrict_to_relationship_types">origine_collector</setting>
+                <setting name="restrict_to_relationship_types">creation_createur</setting>
+                <setting name="restrict_to_relationship_types">creation_fabricant</setting>
+                <setting name="restrict_to_relationship_types">creation_auteur</setting>
+                <setting name="restrict_to_relationship_types">executant</setting>
+                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
+                <setting name="list_format">bubbles</setting>
+                <setting name="dontShowDeleteButton">0</setting>
+                <setting name="display_template">^ca_entities.preferred_labels</setting>
+                <setting name="minRelationshipsPerRow"/>
+                <setting name="maxRelationshipsPerRow"/>
+                <setting name="showCurrentOnly">0</setting>
+                <setting name="showCurrentUsingDate">effective_date</setting>
+                <setting name="disableQuickadd">0</setting>
+                <setting name="prepopulateQuickaddFields">0</setting>
+                <setting name="sortDirection">ASC</setting>
+                <setting name="disableSorts">0</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_periode_crea_exec">
+              <bundle>ca_attribute_periode_crea_exec</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_dateMillesime10">
+              <bundle>ca_attribute_dateMillesime</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Millésime</setting>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_materiaux_tech_c1">
+              <bundle>ca_attribute_materiaux_tech_c</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Matériaux et techniques</setting>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">dont_force</setting>
+                <setting name="expand_collapse_no_value">dont_force</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_dimensions11">
+              <bundle>ca_attribute_dimensions</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Mesures</setting>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">dont_force</setting>
+                <setting name="expand_collapse_no_value">dont_force</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_description5">
+              <bundle>ca_attribute_description</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_object_representations1">
+              <bundle>ca_object_representations</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Médias</setting>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
+                <setting name="list_format">bubbles</setting>
+                <setting name="dontShowDeleteButton">0</setting>
+                <setting name="display_template">^ca_object_representations.preferred_labels</setting>
+                <setting name="minRelationshipsPerRow"/>
+                <setting name="maxRelationshipsPerRow"/>
+                <setting name="showCurrentOnly">0</setting>
+                <setting name="disableQuickadd">0</setting>
+                <setting name="prepopulateQuickaddFields">0</setting>
+                <setting name="sortDirection">ASC</setting>
+                <setting name="disableSorts">0</setting>
+              </settings>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="acquisition" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Acquisition</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="ca_attribute_date_inventaire1">
+              <bundle>ca_attribute_date_inventaire</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_AcquisitionMode2">
+              <bundle>ca_attribute_AcquisitionMode</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">dont_force</setting>
+                <setting name="expand_collapse_no_value">dont_force</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_date_ref_acteAcqu">
+              <bundle>ca_attribute_date_ref_acteAcquisition</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">bubbles</setting>
+                <setting name="expand_collapse_no_value">bubbles</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+            <placement code="ca_attribute_prix6">
+              <bundle>ca_attribute_prix</bundle>
+              <settings>
+                <setting name="readonly"/>
+                <setting name="expand_collapse_value">dont_force</setting>
+                <setting name="expand_collapse_no_value">dont_force</setting>
+                <setting name="sort">1</setting>
+                <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+          </bundlePlacements>
+        </screen>
+      </screens>
+    </userInterface>
+    <userInterface code="joconde_inventaire_avance" type="ca_objects" typeRestrictions="acq_archeo,acq_art,acq_other,acq,acq_costume,acq_ethno,acq_nat,acq_peinture,acq_techno,acq_complexe" includeSubtypes="0">
+      <labels>
+        <label locale="fr_FR">
+          <name>Biens affectés – avancé</name>
         </label>
       </labels>
       <screens>
