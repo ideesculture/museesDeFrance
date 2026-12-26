@@ -33916,8 +33916,8 @@
             </label>
           </labels>
           <bundlePlacements>
-            <placement code="ca_attribute_archivistNote">
-              <bundle>ca_attribute_archivistNote</bundle>
+            <placement code="ca_attribute_archivistnote">
+              <bundle>ca_attribute_archivistnote</bundle>
               <settings>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
