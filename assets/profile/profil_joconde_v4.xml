@@ -1560,6 +1560,11 @@
               <description/>
             </label>
           </labels>
+          <settings>
+            <setting name="entity_class">ORG</setting>
+            <setting name="use_suffix_for_orgs">0</setting>
+            <setting name="org_label">Collectivité</setting>
+          </settings>
         </item>
         <item idno="fam" enabled="1" default="0" value="fam" rank="113">
           <labels>
@@ -1574,6 +1579,11 @@
               <description/>
             </label>
           </labels>
+          <settings>
+            <setting name="entity_class">ORG</setting>
+            <setting name="use_suffix_for_orgs">0</setting>
+            <setting name="org_label">Famille</setting>
+          </settings>
         </item>
       </items>
     </list>
