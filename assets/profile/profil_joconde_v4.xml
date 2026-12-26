@@ -22604,7 +22604,7 @@
           <name>ISAD/EAD : Event editor</name>
         </label>
         <label locale="fr_FR">
-          <name>ISAD/EAD : Editeur d'événement</name>
+          <name>Fiches documentaires</name>
         </label>
       </labels>
       <screens>
@@ -25695,13 +25695,13 @@
         </screen>
       </screens>
     </userInterface>
-    <userInterface code="occurrence_cataloguers_ui" type="ca_occurrences">
+    <userInterface code="occurrence_cataloguers_ui" type="ca_occurrences" typeRestrictions="campagne,recolement" includeSubtypes="0">
       <labels>
         <label locale="en_US">
           <name>Procedure editor</name>
         </label>
         <label locale="fr_FR">
-          <name>Editeur de procédure</name>
+          <name>Récolement</name>
         </label>
       </labels>
       <screens>
