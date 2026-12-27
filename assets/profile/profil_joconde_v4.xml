@@ -732,6 +732,30 @@
             </label>
           </labels>
         </item>
+        <item idno="exemplaire" enabled="1" default="0" value="exemplaire" rank="55">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Exemplaire</name_singular>
+              <name_plural>Exemplaires</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="etat_collections" enabled="1" default="0" value="etat_collections" rank="56">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>État des collections</name_singular>
+              <name_plural>États des collections</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="dossier_doc" enabled="1" default="0" value="dossier_doc" rank="57">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Dossier documentaire</name_singular>
+              <name_plural>Dossiers documentaires</name_plural>
+            </label>
+          </labels>
+        </item>
       </items>
     </list>
     <list code="object_sources" hierarchical="1" system="0" vocabulary="0">
@@ -6625,6 +6649,112 @@
             <label locale="fr_FR" preferred="1">
               <name_singular>Responsabilité secondaire (7x2)</name_singular>
               <name_plural>Responsabilité secondaire (7x2)</name_plural>
+            </label>
+          </labels>
+        </item>
+      </items>
+    </list>
+    <list code="bib_disponibilites" hierarchical="0" system="0" vocabulary="0" defaultSort="1">
+      <labels>
+        <label locale="fr_FR">
+          <name>Bibliothèque : disponibilité</name>
+        </label>
+      </labels>
+      <items>
+        <item idno="disponible" enabled="1" default="1" value="disponible" rank="1">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Disponible</name_singular>
+              <name_plural>Disponible</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="sur_place" enabled="1" default="0" value="sur_place" rank="2">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Consultation sur place uniquement</name_singular>
+              <name_plural>Consultation sur place uniquement</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="en_commande" enabled="1" default="0" value="en_commande" rank="3">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>En commande</name_singular>
+              <name_plural>En commande</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="en_traitement" enabled="1" default="0" value="en_traitement" rank="4">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>En traitement</name_singular>
+              <name_plural>En traitement</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="indisponible" enabled="1" default="0" value="indisponible" rank="5">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Indisponible</name_singular>
+              <name_plural>Indisponible</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="perdu" enabled="1" default="0" value="perdu" rank="6">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Perdu</name_singular>
+              <name_plural>Perdu</name_plural>
+            </label>
+          </labels>
+        </item>
+      </items>
+    </list>
+    <list code="bib_typologies_dossier" hierarchical="0" system="0" vocabulary="0" defaultSort="1">
+      <labels>
+        <label locale="fr_FR">
+          <name>Bibliothèque : typologie des dossiers documentaires</name>
+        </label>
+      </labels>
+      <items>
+        <item idno="biographique" enabled="1" default="0" value="biographique" rank="1">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Dossier biographique</name_singular>
+              <name_plural>Dossier biographique</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="thematique" enabled="1" default="0" value="thematique" rank="2">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Dossier thématique</name_singular>
+              <name_plural>Dossier thématique</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="geographique" enabled="1" default="0" value="geographique" rank="3">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Dossier géographique</name_singular>
+              <name_plural>Dossier géographique</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="institution" enabled="1" default="0" value="institution" rank="4">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Dossier d'institution</name_singular>
+              <name_plural>Dossier d'institution</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="autre" enabled="1" default="0" value="autre" rank="5">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Autre</name_singular>
+              <name_plural>Autre</name_plural>
             </label>
           </labels>
         </item>
@@ -18664,6 +18794,15 @@
             <setting name="minimumAttributeBundlesToDisplay">1</setting>
           </settings>
         </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>dossier_doc</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
       </typeRestrictions>
     </metadataElement>
     <metadataElement code="pagination" datatype="Text">
@@ -20418,6 +20557,15 @@
             <setting name="minimumAttributeBundlesToDisplay">1</setting>
           </settings>
         </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>dossier_doc</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
       </typeRestrictions>
     </metadataElement>
     <metadataElement code="bib_titre_original" datatype="Text">
@@ -20704,6 +20852,189 @@
         <restriction>
           <table>ca_objects_x_entities</table>
           <type>resp_photographe</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_cote" datatype="Text">
+      <labels>
+        <label locale="fr_FR">
+          <name>Cote</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="doesNotTakeLocale">1</setting>
+        <setting name="fieldWidth">40</setting>
+        <setting name="fieldHeight">1</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>exemplaire</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_disponibilite" datatype="List" list="bib_disponibilites">
+      <labels>
+        <label locale="fr_FR">
+          <name>Disponibilité</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="useDefaultWhenNull">1</setting>
+        <setting name="render">select</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>exemplaire</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>dossier_doc</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_etat_materiel" datatype="List" list="etat_global">
+      <labels>
+        <label locale="fr_FR">
+          <name>État matériel</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="render">select</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>exemplaire</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_typologie_dossier" datatype="List" list="bib_typologies_dossier">
+      <labels>
+        <label locale="fr_FR">
+          <name>Typologie du dossier</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="render">select</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>dossier_doc</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_description_contenu" datatype="Text">
+      <labels>
+        <label locale="fr_FR">
+          <name>Description du contenu</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="usewysiwygeditor">1</setting>
+        <setting name="fieldWidth">90</setting>
+        <setting name="fieldHeight">8</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>dossier_doc</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_etat_collection" datatype="Text">
+      <labels>
+        <label locale="fr_FR">
+          <name>État des collections</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="usewysiwygeditor">1</setting>
+        <setting name="fieldWidth">90</setting>
+        <setting name="fieldHeight">8</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>etat_collections</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_isbd_manuel" datatype="Text">
+      <labels>
+        <label locale="fr_FR">
+          <name>Notice ISBD saisie à la main (remplace la notice calculée)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="usewysiwygeditor">1</setting>
+        <setting name="fieldWidth">90</setting>
+        <setting name="fieldHeight">6</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>book</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>audio</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>video</type>
           <settings>
             <setting name="minAttributesPerRow">0</setting>
             <setting name="maxAttributesPerRow">1</setting>
@@ -32234,14 +32565,14 @@
         </screen>
       </screens>
     </userInterface>
-    <userInterface code="book_object_editor" type="ca_objects" typeRestrictions="book,audio,video" includeSubtypes="0">
+    <userInterface code="book_object_editor" type="ca_objects" typeRestrictions="book,audio,video,dossier_doc" includeSubtypes="0">
       <labels>
         <label locale="fr_FR">
           <name>Livres – simplifié</name>
         </label>
       </labels>
       <screens>
-        <screen idno="screen_36_0" default="0">
+        <screen idno="screen_36_0" default="0" typeRestrictions="book,audio,video" includeSubtypes="0">
           <labels>
             <label locale="fr_FR">
               <name>Identification</name>
@@ -32381,7 +32712,66 @@
             </placement>
           </bundlePlacements>
         </screen>
-        <screen idno="screen_36_3" default="0">
+        <screen idno="dossier_doc" default="0" typeRestrictions="dossier_doc" includeSubtypes="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Dossier documentaire</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="bib_typologie_dossier">
+              <bundle>ca_attribute_bib_typologie_dossier</bundle>
+            </placement>
+            <placement code="preferred_labels">
+              <bundle>preferred_labels</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Titre du dossier</setting>
+              </settings>
+            </placement>
+            <placement code="idno">
+              <bundle>idno</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Cote</setting>
+              </settings>
+            </placement>
+            <placement code="book_importance">
+              <bundle>ca_attribute_book_importance</bundle>
+            </placement>
+            <placement code="bib_description_contenu">
+              <bundle>ca_attribute_bib_description_contenu</bundle>
+            </placement>
+            <placement code="bib_note">
+              <bundle>ca_attribute_bib_note</bundle>
+            </placement>
+            <placement code="bib_disponibilite">
+              <bundle>ca_attribute_bib_disponibilite</bundle>
+            </placement>
+            <placement code="ca_storage_locations">
+              <bundle>ca_storage_locations</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Emplacement</setting>
+              </settings>
+            </placement>
+            <placement code="ca_entities">
+              <bundle>ca_entities</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Sujet (personne, organisation)</setting>
+                <setting name="restrict_to_relationship_types">sujet</setting>
+              </settings>
+            </placement>
+            <placement code="ca_places">
+              <bundle>ca_places</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Sujet (lieu)</setting>
+                <setting name="restrict_to_relationship_types">sujet</setting>
+              </settings>
+            </placement>
+            <placement code="external_link">
+              <bundle>ca_attribute_external_link</bundle>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="screen_36_3" default="0" typeRestrictions="book,audio,video" includeSubtypes="0">
           <labels>
             <label locale="fr_FR">
               <name>Notes et liens</name>
@@ -32620,6 +33010,9 @@
             </placement>
             <placement code="internal_notes">
               <bundle>ca_attribute_internal_notes</bundle>
+            </placement>
+            <placement code="bib_isbd_manuel">
+              <bundle>ca_attribute_bib_isbd_manuel</bundle>
             </placement>
           </bundlePlacements>
         </screen>
@@ -33191,6 +33584,114 @@
                 <setting name="expand_collapse_no_value">bubbles</setting>
                 <setting name="sort">1</setting>
                 <setting name="sortDirection">ASC</setting>
+              </settings>
+            </placement>
+          </bundlePlacements>
+        </screen>
+      </screens>
+    </userInterface>
+    <userInterface code="bib_exemplaire_editor" type="ca_objects" typeRestrictions="exemplaire" includeSubtypes="0">
+      <labels>
+        <label locale="fr_FR">
+          <name>Exemplaires</name>
+        </label>
+      </labels>
+      <screens>
+        <screen idno="exemplaire" default="1">
+          <labels>
+            <label locale="fr_FR">
+              <name>Exemplaire</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="hierarchy_location">
+              <bundle>hierarchy_location</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Notice de rattachement</setting>
+              </settings>
+            </placement>
+            <placement code="idno">
+              <bundle>idno</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Numéro d'exemplaire</setting>
+              </settings>
+            </placement>
+            <placement code="preferred_labels">
+              <bundle>preferred_labels</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Désignation de l'exemplaire</setting>
+              </settings>
+            </placement>
+            <placement code="bib_cote">
+              <bundle>ca_attribute_bib_cote</bundle>
+            </placement>
+            <placement code="bib_disponibilite">
+              <bundle>ca_attribute_bib_disponibilite</bundle>
+            </placement>
+            <placement code="bib_etat_materiel">
+              <bundle>ca_attribute_bib_etat_materiel</bundle>
+            </placement>
+            <placement code="ca_storage_locations">
+              <bundle>ca_storage_locations</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Emplacement</setting>
+              </settings>
+            </placement>
+            <placement code="note">
+              <bundle>ca_attribute_note</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Note sur l'exemplaire</setting>
+              </settings>
+            </placement>
+          </bundlePlacements>
+        </screen>
+      </screens>
+    </userInterface>
+    <userInterface code="bib_etat_collections_editor" type="ca_objects" typeRestrictions="etat_collections" includeSubtypes="0">
+      <labels>
+        <label locale="fr_FR">
+          <name>États des collections</name>
+        </label>
+      </labels>
+      <screens>
+        <screen idno="etat_collections" default="1">
+          <labels>
+            <label locale="fr_FR">
+              <name>État des collections</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="hierarchy_location">
+              <bundle>hierarchy_location</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Revue de rattachement</setting>
+              </settings>
+            </placement>
+            <placement code="idno">
+              <bundle>idno</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Identifiant</setting>
+              </settings>
+            </placement>
+            <placement code="preferred_labels">
+              <bundle>preferred_labels</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Intitulé (années ou volumes couverts)</setting>
+              </settings>
+            </placement>
+            <placement code="bib_etat_collection">
+              <bundle>ca_attribute_bib_etat_collection</bundle>
+            </placement>
+            <placement code="ca_storage_locations">
+              <bundle>ca_storage_locations</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Emplacement</setting>
+              </settings>
+            </placement>
+            <placement code="note">
+              <bundle>ca_attribute_note</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Note</setting>
               </settings>
             </placement>
           </bundlePlacements>
@@ -37540,6 +38041,120 @@
           <settings>
             <setting name="label" locale="fr_FR">Date de publication</setting>
             <setting name="maximum_length"><![CDATA[2048]]></setting>
+          </settings>
+        </placement>
+      </bundlePlacements>
+    </display>
+    <display code="bib_notice_isbd" type="ca_objects" system="1" typeRestrictions="book,audio,video" includeSubtypes="0">
+      <labels>
+        <label locale="fr_FR">
+          <name>Notice ISBD</name>
+        </label>
+      </labels>
+      <bundlePlacements>
+        <placement code="bib_notice_isbd_1">
+          <bundle>ca_objects.preferred_labels</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Notice ISBD</setting>
+            <setting name="format"><![CDATA[<ifdef code="ca_objects.bib_isbd_manuel">^ca_objects.bib_isbd_manuel</ifdef><ifnotdef code="ca_objects.bib_isbd_manuel"><b>^ca_objects.preferred_labels.name</b><unit relativeTo="ca_objects.bib_titre_resp" delimiter=" "><ifdef code="ca_objects.bib_titre_resp.bib_titre_parallele"> = ^ca_objects.bib_titre_resp.bib_titre_parallele</ifdef><ifdef code="ca_objects.bib_titre_resp.bib_titre_complement"> : ^ca_objects.bib_titre_resp.bib_titre_complement</ifdef><ifdef code="ca_objects.bib_titre_resp.bib_titre_autre_auteur"> ; ^ca_objects.bib_titre_resp.bib_titre_autre_auteur</ifdef><ifdef code="ca_objects.bib_titre_resp.bib_resp_premiere"> / ^ca_objects.bib_titre_resp.bib_resp_premiere</ifdef><ifdef code="ca_objects.bib_titre_resp.bib_resp_suivante"> ; ^ca_objects.bib_titre_resp.bib_resp_suivante</ifdef><ifdef code="ca_objects.bib_titre_resp.bib_partie_numero">. ^ca_objects.bib_titre_resp.bib_partie_numero</ifdef><ifdef code="ca_objects.bib_titre_resp.bib_partie_titre">, ^ca_objects.bib_titre_resp.bib_partie_titre</ifdef></unit><ifdef code="ca_objects.bib_edition.bib_edition_mention"><unit relativeTo="ca_objects.bib_edition" delimiter="">. — ^ca_objects.bib_edition.bib_edition_mention<ifdef code="ca_objects.bib_edition.bib_edition_autre">, ^ca_objects.bib_edition.bib_edition_autre</ifdef><ifdef code="ca_objects.bib_edition.bib_edition_resp"> / ^ca_objects.bib_edition.bib_edition_resp</ifdef></unit></ifdef><ifdef code="ca_objects.bib_adresse.bib_adresse_lieu|ca_objects.bib_adresse.bib_adresse_editeur|ca_objects.bib_adresse.bib_adresse_date">. — <unit relativeTo="ca_objects.bib_adresse" delimiter=" ; "><ifdef code="ca_objects.bib_adresse.bib_adresse_lieu">^ca_objects.bib_adresse.bib_adresse_lieu</ifdef><ifnotdef code="ca_objects.bib_adresse.bib_adresse_lieu">[S.l.]</ifnotdef><ifdef code="ca_objects.bib_adresse.bib_adresse_editeur"> : ^ca_objects.bib_adresse.bib_adresse_editeur</ifdef><ifdef code="ca_objects.bib_adresse.bib_adresse_date">, ^ca_objects.bib_adresse.bib_adresse_date</ifdef><ifdef code="ca_objects.bib_adresse.bib_adresse_imprimeur"> (<ifdef code="ca_objects.bib_adresse.bib_adresse_lieu_impr">^ca_objects.bib_adresse.bib_adresse_lieu_impr : </ifdef>^ca_objects.bib_adresse.bib_adresse_imprimeur<ifdef code="ca_objects.bib_adresse.bib_adresse_date_impr">, ^ca_objects.bib_adresse.bib_adresse_date_impr</ifdef>)</ifdef></unit></ifdef><ifdef code="ca_objects.book_importance|ca_objects.book_format">. — ^ca_objects.book_importance<ifdef code="ca_objects.bib_collation.bib_collation_illustration"> : ^ca_objects.bib_collation.bib_collation_illustration</ifdef><ifdef code="ca_objects.book_format"> ; ^ca_objects.book_format</ifdef><ifdef code="ca_objects.bib_collation.bib_collation_accompagnement"> + ^ca_objects.bib_collation.bib_collation_accompagnement</ifdef></ifdef><ifdef code="ca_objects.bib_collection.bib_collection_titre">. — <unit relativeTo="ca_objects.bib_collection" delimiter=" ">(^ca_objects.bib_collection.bib_collection_titre<ifdef code="ca_objects.bib_collection.bib_collection_sous_coll">. ^ca_objects.bib_collection.bib_collection_sous_coll</ifdef><ifdef code="ca_objects.bib_collection.bib_collection_issn">, ISSN ^ca_objects.bib_collection.bib_collection_issn</ifdef><ifdef code="ca_objects.bib_collection.bib_collection_volume"> ; ^ca_objects.bib_collection.bib_collection_volume</ifdef>)</unit></ifdef><ifdef code="ca_objects.bib_note.bib_note_texte"><br/><unit relativeTo="ca_objects.bib_note" delimiter=". — ">^ca_objects.bib_note.bib_note_texte</unit></ifdef><ifdef code="ca_objects.isbn"><br/>ISBN ^ca_objects.isbn</ifdef></ifnotdef>]]></setting>
+          </settings>
+        </placement>
+        <placement code="bib_notice_isbd_2">
+          <bundle>ca_objects.idno</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Exemplaires</setting>
+            <setting name="format"><![CDATA[<unit relativeTo="ca_objects.children" restrictToTypes="exemplaire" delimiter="<br/>">^ca_objects.idno<ifdef code="ca_objects.bib_cote"> · ^ca_objects.bib_cote</ifdef><ifdef code="ca_objects.bib_disponibilite"> · ^ca_objects.bib_disponibilite</ifdef><ifcount code="ca_storage_locations" min="1"> · <unit relativeTo="ca_storage_locations" delimiter=", ">^ca_storage_locations.preferred_labels.name</unit></ifcount></unit>]]></setting>
+          </settings>
+        </placement>
+      </bundlePlacements>
+    </display>
+    <display code="bib_dossiers_doc" type="ca_objects" system="1" typeRestrictions="dossier_doc" includeSubtypes="0">
+      <labels>
+        <label locale="fr_FR">
+          <name>Dossiers documentaires : fiche</name>
+        </label>
+      </labels>
+      <bundlePlacements>
+        <placement code="bib_dossiers_doc_1">
+          <bundle>ca_objects.idno</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Cote</setting>
+          </settings>
+        </placement>
+        <placement code="bib_dossiers_doc_2">
+          <bundle>ca_objects.preferred_labels</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Titre du dossier</setting>
+          </settings>
+        </placement>
+        <placement code="bib_dossiers_doc_3">
+          <bundle>ca_objects.bib_typologie_dossier</bundle>
+        </placement>
+        <placement code="bib_dossiers_doc_4">
+          <bundle>ca_entities</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Sujet (personne, organisation)</setting>
+          </settings>
+        </placement>
+        <placement code="bib_dossiers_doc_5">
+          <bundle>ca_places</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Sujet (lieu)</setting>
+          </settings>
+        </placement>
+        <placement code="bib_dossiers_doc_6">
+          <bundle>ca_objects.book_importance</bundle>
+        </placement>
+        <placement code="bib_dossiers_doc_7">
+          <bundle>ca_objects.bib_description_contenu</bundle>
+        </placement>
+        <placement code="bib_dossiers_doc_8">
+          <bundle>ca_objects.bib_note</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Notes</setting>
+            <setting name="format"><![CDATA[<unit relativeTo="ca_objects.bib_note" delimiter="<br/>">^ca_objects.bib_note.bib_note_texte</unit>]]></setting>
+          </settings>
+        </placement>
+        <placement code="bib_dossiers_doc_9">
+          <bundle>ca_objects.bib_disponibilite</bundle>
+        </placement>
+        <placement code="bib_dossiers_doc_10">
+          <bundle>ca_storage_locations</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Emplacement</setting>
+          </settings>
+        </placement>
+      </bundlePlacements>
+    </display>
+    <display code="bib_dossiers_doc_liste" type="ca_objects" system="1" typeRestrictions="dossier_doc" includeSubtypes="0">
+      <labels>
+        <label locale="fr_FR">
+          <name>Dossiers documentaires : liste</name>
+        </label>
+      </labels>
+      <bundlePlacements>
+        <placement code="bib_dossiers_doc_liste_1">
+          <bundle>ca_objects.idno</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Cote</setting>
+          </settings>
+        </placement>
+        <placement code="bib_dossiers_doc_liste_2">
+          <bundle>ca_objects.preferred_labels</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Titre du dossier</setting>
+          </settings>
+        </placement>
+        <placement code="bib_dossiers_doc_liste_3">
+          <bundle>ca_objects.bib_typologie_dossier</bundle>
+        </placement>
+        <placement code="bib_dossiers_doc_liste_4">
+          <bundle>ca_objects.bib_disponibilite</bundle>
+        </placement>
+        <placement code="bib_dossiers_doc_liste_5">
+          <bundle>ca_storage_locations</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Emplacement</setting>
           </settings>
         </placement>
       </bundlePlacements>
