@@ -58547,6 +58547,8 @@
         <action>can_view_entrees</action>
         <action>can_view_occupation</action>
         <action>can_view_state_machines</action>
+        <action>can_view_consultations</action>
+        <action>can_manage_consultations</action>
       </actions>
       <typeLevelAccessControl>
         <permission table="ca_occurrences" type="incident" access="edit"/>
@@ -58745,6 +58747,8 @@
         <action>can_view_entrees</action>
         <action>can_use_exploration</action>
         <action>can_use_exemplaires_tools</action>
+        <action>can_view_consultations</action>
+        <action>can_manage_consultations</action>
       </actions>
       <typeLevelAccessControl>
         <permission table="ca_occurrences" type="incident" access="none"/>
@@ -58930,6 +58934,8 @@
         <action>can_view_entrees</action>
         <action>can_use_exploration</action>
         <action>can_use_exemplaires_tools</action>
+        <action>can_view_consultations</action>
+        <action>can_manage_consultations</action>
       </actions>
       <typeLevelAccessControl>
         <permission table="ca_occurrences" type="incident" access="none"/>
@@ -59165,6 +59171,8 @@
         <action>can_view_entrees</action>
         <action>can_view_occupation</action>
         <action>can_view_state_machines</action>
+        <action>can_view_consultations</action>
+        <action>can_manage_consultations</action>
       </actions>
       <typeLevelAccessControl>
         <permission table="ca_occurrences" type="incident" access="none"/>
