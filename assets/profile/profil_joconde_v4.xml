@@ -1257,7 +1257,7 @@
         </label>
       </labels>
       <items>
-        <item idno="internal_only" enabled="1" default="0" value="0" rank="84">
+        <item idno="internal_only" enabled="1" default="1" value="0" rank="84">
           <labels>
             <label locale="fr_FR" preferred="1">
               <name_singular>non accessible au public</name_singular>
@@ -1295,7 +1295,7 @@
             </label>
           </labels>
         </item>
-        <item idno="public_access" enabled="1" default="1" value="1" rank="86">
+        <item idno="public_access" enabled="1" default="0" value="1" rank="86">
           <labels>
             <label locale="fr_FR" preferred="1">
               <name_singular>accessible au public</name_singular>
@@ -41788,6 +41788,9 @@
             </placement>
             <placement code="pret_statut">
               <bundle>ca_loans.pret_statut</bundle>
+              <settings>
+                <setting name="readonly">1</setting>
+              </settings>
             </placement>
             <placement code="proc_statut">
               <bundle>ca_loans.proc_statut</bundle>
@@ -54677,6 +54680,9 @@
             </placement>
             <placement code="pret_statut">
               <bundle>ca_loans.pret_statut</bundle>
+              <settings>
+                <setting name="readonly">1</setting>
+              </settings>
             </placement>
             <placement code="proc_statut">
               <bundle>ca_loans.proc_statut</bundle>
@@ -61364,6 +61370,8 @@
         <action>can_create_contenants</action>
         <action>can_fill_contenants</action>
         <action>can_view_occupation</action>
+        <action>can_use_simple_z3950_plugin</action>
+        <action>can_use_simple_sudoc_plugin</action>
         <action>can_use_archives_plugin</action>
         <action>can_view_archeologie</action>
         <action>can_view_entrees</action>
@@ -61551,6 +61559,8 @@
         <action>can_create_contenants</action>
         <action>can_fill_contenants</action>
         <action>can_view_occupation</action>
+        <action>can_use_simple_z3950_plugin</action>
+        <action>can_use_simple_sudoc_plugin</action>
         <action>can_use_archives_plugin</action>
         <action>can_view_archeologie</action>
         <action>can_view_entrees</action>
@@ -61779,6 +61789,8 @@
         <action>can_search_ca_tours</action>
         <action>can_see_period_conflicts</action>
         <action>can_set_home_location_ca_objects</action>
+        <action>can_use_simple_z3950_plugin</action>
+        <action>can_use_simple_sudoc_plugin</action>
         <action>can_use_archives_plugin</action>
         <action>can_use_book_editor_plugin</action>
         <action>can_use_document_templates</action>
