@@ -62828,6 +62828,9 @@
   <searchForms>
     <searchForm code="ca_objects_adv_search" type="ca_objects" system="1">
       <labels>
+        <label locale="fr_FR">
+          <name>Recherche étendue</name>
+        </label>
         <label locale="en_US">
           <name>Extended search</name>
         </label>
@@ -63077,6 +63080,102 @@
           <bundle>ca_objects.objectProductionDate</bundle>
           <settings>
             <setting name="width">100px</setting>
+          </settings>
+        </placement>
+      </bundlePlacements>
+    </searchForm>
+    <searchForm code="musee_recherche" type="ca_objects" system="1">
+      <labels>
+        <label locale="fr_FR">
+          <name>Objets de musée</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="form_width">3</setting>
+      </settings>
+      <bundlePlacements>
+        <placement code="musee_recherche_1">
+          <bundle>ca_objects.idno</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Numéro d'inventaire</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_2">
+          <bundle>ca_object_labels.name</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Titre</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_3">
+          <bundle>ca_objects.type_id</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Type</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_4">
+          <bundle>ca_objects.domaine</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Domaine</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_5">
+          <bundle>ca_objects.denomination_list</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Dénomination</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_6">
+          <bundle>ca_entity_labels.displayname</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Auteur, personne ou organisme</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_7">
+          <bundle>ca_objects.materiaux</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Matériaux</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_8">
+          <bundle>ca_objects.techniques</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Techniques</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_9">
+          <bundle>ca_objects.objectProductionDate</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Date de création</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_10">
+          <bundle>ca_objects.dateMillesime</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Millésime</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_11">
+          <bundle>ca_objects.AcquisitionMode</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Mode d'acquisition</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_12">
+          <bundle>ca_objects.date_inventaire</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Date d'inscription au registre</setting>
+            <setting name="width">200px</setting>
           </settings>
         </placement>
       </bundlePlacements>
