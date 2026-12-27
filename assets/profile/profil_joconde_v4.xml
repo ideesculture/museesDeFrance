@@ -26691,7 +26691,7 @@
           <name>Default : Object editor</name>
         </label>
         <label locale="fr_FR">
-          <name>Divers : Editeur d'objet</name>
+          <name>Objets – générique</name>
         </label>
       </labels>
       <screens>
@@ -26727,7 +26727,7 @@
             <placement code="idno3">
               <bundle>idno</bundle>
               <settings>
-                <setting name="label" locale="fr_FR">N° d'inventaire</setting>
+                <setting name="label" locale="fr_FR">Identifiant</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
@@ -26795,6 +26795,7 @@
             <placement code="access5">
               <bundle>access</bundle>
               <settings>
+                <setting name="label" locale="fr_FR">Visibilité</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
@@ -26810,87 +26811,10 @@
                 <setting name="sortDirection">ASC</setting>
               </settings>
             </placement>
-            <placement code="ca_objects7">
-              <bundle>ca_objects</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
-                <setting name="list_format">bubbles</setting>
-                <setting name="dontShowDeleteButton">0</setting>
-                <setting name="display_template">^ca_objects.preferred_labels</setting>
-                <setting name="minRelationshipsPerRow"/>
-                <setting name="maxRelationshipsPerRow"/>
-                <setting name="showCurrentOnly">0</setting>
-                <setting name="disableQuickadd">0</setting>
-                <setting name="prepopulateQuickaddFields">0</setting>
-                <setting name="sortDirection">ASC</setting>
-                <setting name="disableSorts">0</setting>
-              </settings>
-            </placement>
-            <placement code="ca_entities8">
-              <bundle>ca_entities</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
-                <setting name="list_format">bubbles</setting>
-                <setting name="dontShowDeleteButton">0</setting>
-                <setting name="display_template">^ca_entities.preferred_labels</setting>
-                <setting name="minRelationshipsPerRow"/>
-                <setting name="maxRelationshipsPerRow"/>
-                <setting name="showCurrentOnly">0</setting>
-                <setting name="disableQuickadd">0</setting>
-                <setting name="prepopulateQuickaddFields">0</setting>
-                <setting name="sortDirection">ASC</setting>
-                <setting name="disableSorts">0</setting>
-              </settings>
-            </placement>
-            <placement code="ca_storage_locations10">
-              <bundle>ca_storage_locations</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
-                <setting name="list_format">bubbles</setting>
-                <setting name="dontShowDeleteButton">0</setting>
-                <setting name="display_template">^ca_storage_locations.preferred_labels</setting>
-                <setting name="minRelationshipsPerRow"/>
-                <setting name="maxRelationshipsPerRow"/>
-                <setting name="showCurrentOnly">0</setting>
-                <setting name="disableQuickadd">0</setting>
-                <setting name="prepopulateQuickaddFields">0</setting>
-                <setting name="sortDirection">ASC</setting>
-                <setting name="disableSorts">0</setting>
-                <setting name="useHierarchicalBrowser">1</setting>
-                <setting name="hierarchicalBrowserHeight">200px</setting>
-              </settings>
-            </placement>
-            <placement code="ca_collections11">
-              <bundle>ca_collections</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
-                <setting name="list_format">bubbles</setting>
-                <setting name="dontShowDeleteButton">0</setting>
-                <setting name="display_template">^ca_collections.preferred_labels</setting>
-                <setting name="minRelationshipsPerRow"/>
-                <setting name="maxRelationshipsPerRow"/>
-                <setting name="showCurrentOnly">0</setting>
-                <setting name="disableQuickadd">0</setting>
-                <setting name="prepopulateQuickaddFields">0</setting>
-                <setting name="sortDirection">ASC</setting>
-                <setting name="disableSorts">0</setting>
-              </settings>
-            </placement>
             <placement code="status6">
               <bundle>status</bundle>
               <settings>
+                <setting name="label" locale="fr_FR">État de la notice</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
@@ -26965,16 +26889,6 @@
                 <setting name="sortDirection">ASC</setting>
               </settings>
             </placement>
-            <placement code="ca_attribute_style8">
-              <bundle>ca_attribute_style</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="sort">1</setting>
-                <setting name="sortDirection">ASC</setting>
-              </settings>
-            </placement>
             <placement code="ca_attribute_ecole14">
               <bundle>ca_attribute_ecole</bundle>
               <settings>
@@ -27023,7 +26937,7 @@
               <name>Media</name>
             </label>
             <label locale="fr_FR">
-              <name>Media</name>
+              <name>Médias</name>
             </label>
           </labels>
           <bundlePlacements>
@@ -27049,6 +26963,7 @@
             <placement code="ca_entities2">
               <bundle>ca_entities</bundle>
               <settings>
+                <setting name="label" locale="fr_FR">Photographe, auteur du média</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
@@ -27149,8 +27064,8 @@
             <placement code="ca_events">
               <bundle>ca_occurrences</bundle>
               <settings>
+                <setting name="label" locale="fr_FR">Événements liés</setting>
                 <setting name="label" locale="en_US">Related events</setting>
-                <setting name="label" locale="fr_FR">Evénements liés</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
@@ -27287,16 +27202,6 @@
                 <setting name="sortDirection">ASC</setting>
               </settings>
             </placement>
-            <placement code="ca_attribute_fonctions3">
-              <bundle>ca_attribute_fonctions</bundle>
-              <settings>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="sort">1</setting>
-                <setting name="sortDirection">ASC</setting>
-              </settings>
-            </placement>
             <placement code="ca_attribute_precisionFonction">
               <bundle>ca_attribute_precisionFonction</bundle>
               <settings>
@@ -27380,6 +27285,7 @@
             <placement code="ca_entities16">
               <bundle>ca_entities</bundle>
               <settings>
+                <setting name="label" locale="fr_FR">Personnes liées au contexte</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
@@ -27507,27 +27413,6 @@
                 <setting name="expand_collapse_no_value">bubbles</setting>
                 <setting name="sort">1</setting>
                 <setting name="sortDirection">ASC</setting>
-              </settings>
-            </placement>
-            <placement code="ca_entities4">
-              <bundle>ca_entities</bundle>
-              <settings>
-                <setting name="label" locale="fr_FR">Rédacteur</setting>
-                <setting name="add_label" locale="fr_FR">Rédacteur</setting>
-                <setting name="readonly"/>
-                <setting name="expand_collapse_value">bubbles</setting>
-                <setting name="expand_collapse_no_value">bubbles</setting>
-                <setting name="dont_include_subtypes_in_type_restriction">0</setting>
-                <setting name="list_format">bubbles</setting>
-                <setting name="dontShowDeleteButton">0</setting>
-                <setting name="display_template">^ca_entities.preferred_labels</setting>
-                <setting name="minRelationshipsPerRow"/>
-                <setting name="maxRelationshipsPerRow"/>
-                <setting name="showCurrentOnly">0</setting>
-                <setting name="disableQuickadd">0</setting>
-                <setting name="prepopulateQuickaddFields">0</setting>
-                <setting name="sortDirection">ASC</setting>
-                <setting name="disableSorts">0</setting>
               </settings>
             </placement>
           </bundlePlacements>
