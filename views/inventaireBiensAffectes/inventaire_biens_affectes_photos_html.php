@@ -16,7 +16,7 @@
 <?php case "0": ?>
 <?php break; ?>
 <?php case "1": ?>
-        <div class="searchNav">Le registre comporte 1 objet, c'est un bon début.</div>
+        <div class="searchNav">Le registre comporte 1 bien.</div>
 <?php break; ?>
         <?php default: ?>
 <div class="searchNav">Le registre comporte <?php print $vn_obj_nb; ?> objets.</div>

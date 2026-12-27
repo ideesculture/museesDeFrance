@@ -54138,7 +54138,7 @@
                 <setting name="dontShowAddButton">0</setting>
                 <setting name="dontShowDeleteButton">0</setting>
                 <setting name="display_template">^ca_places.preferred_labels</setting>
-                <setting name="minRelationshipsPerRow">1</setting>
+                <setting name="minRelationshipsPerRow">0</setting>
                 <setting name="maxRelationshipsPerRow">1</setting>
                 <setting name="disableQuickadd">0</setting>
                 <setting name="alwaysQuickAdd">0</setting>
@@ -59884,8 +59884,8 @@
               <typename_reverse>is borrowed in</typename_reverse>
             </label>
             <label locale="fr_FR">
-              <typename>Objet emprunté</typename>
-              <typename_reverse>est emprunté dans</typename_reverse>
+              <typename>Objet du prêt</typename>
+              <typename_reverse>fait partie du prêt</typename_reverse>
             </label>
             <label locale="en_CA">
               <typename>Borrowed object</typename>
@@ -61922,7 +61922,7 @@
     <display code="depot" type="ca_objects" system="1">
       <labels>
         <label locale="fr_FR">
-          <name>Depot</name>
+          <name>Dépôt</name>
         </label>
       </labels>
       <bundlePlacements>
@@ -62018,7 +62018,7 @@
     <display code="depot2" type="ca_objects" system="1">
       <labels>
         <label locale="fr_FR">
-          <name>Depot2</name>
+          <name>Dépôt (2)</name>
         </label>
       </labels>
       <bundlePlacements>
@@ -62498,30 +62498,43 @@
         </placement>
       </bundlePlacements>
     </display>
-    <display code="researcher_display" type="ca_objects" system="1">
+    <display code="researcher_display" type="ca_objects" system="1" typeRestrictions="acq,acq_art,acq_archeo,acq_nat,acq_ethno,acq_techno,acq_costume,acq_other,acq_peinture,acq_complexe,dep,dep_art,dep_other,dep_costume,dep_ethno,dep_archeo,dep_nat,dep_techno,dep_peinture,dep_complexe,fonds,subfonds,series,subseries,file,item,book,serial,issue,article,audio,video,contenant_archeo,boite_archives,lot_mobilier,isolat,prelevement,archive_fouille,exemplaire,etat_collections,dossier_doc,livre_ancien,manuscrit" includeSubtypes="0">
       <labels>
-        <label locale="en_US">
-          <name>Researcher Display</name>
+        <label locale="fr_FR">
+          <name>Liste générale</name>
         </label>
       </labels>
       <bundlePlacements>
-        <placement code="ca_objects_idno">
+        <placement code="liste_generale_1">
           <bundle>ca_objects.idno</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Numéro ou cote</setting>
+          </settings>
         </placement>
-        <placement code="ca_objects_preferred_labels">
-          <bundle>ca_objects.preferred_labels</bundle>
-        </placement>
-        <placement code="ca_objects_description">
-          <bundle>ca_objects.description</bundle>
-        </placement>
-        <placement code="ca_objects_date">
-          <bundle>ca_objects.date</bundle>
-        </placement>
-        <placement code="ca_objects_type_id">
+        <placement code="liste_generale_2">
           <bundle>ca_objects.type_id</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Type ou niveau</setting>
+          </settings>
         </placement>
-        <placement code="ca_entities">
+        <placement code="liste_generale_3">
+          <bundle>ca_objects.preferred_labels</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Intitulé</setting>
+          </settings>
+        </placement>
+        <placement code="liste_generale_4">
+          <bundle>ca_objects.parent.preferred_labels.name</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Rattachement</setting>
+            <setting name="format"><![CDATA[<unit relativeTo="ca_objects.parent">^ca_objects.hierarchy.preferred_labels.name%delimiter=_➔_</unit>]]></setting>
+          </settings>
+        </placement>
+        <placement code="liste_generale_5">
           <bundle>ca_entities</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Personnes et organismes</setting>
+          </settings>
         </placement>
       </bundlePlacements>
     </display>
@@ -62692,6 +62705,109 @@
           <bundle>ca_storage_locations</bundle>
           <settings>
             <setting name="label" locale="fr_FR">Emplacement</setting>
+          </settings>
+        </placement>
+      </bundlePlacements>
+    </display>
+    <display code="arch_liste" type="ca_objects" system="1" typeRestrictions="fonds,subfonds,series,subseries,file,item" includeSubtypes="0">
+      <labels>
+        <label locale="fr_FR">
+          <name>Archives : cote, niveau, dates</name>
+        </label>
+      </labels>
+      <bundlePlacements>
+        <placement code="arch_liste_1">
+          <bundle>ca_objects.idno</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Cote</setting>
+          </settings>
+        </placement>
+        <placement code="arch_liste_2">
+          <bundle>ca_objects.type_id</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Niveau</setting>
+          </settings>
+        </placement>
+        <placement code="arch_liste_3">
+          <bundle>ca_objects.preferred_labels</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Intitulé</setting>
+          </settings>
+        </placement>
+        <placement code="arch_liste_4">
+          <bundle>ca_objects.unitdate</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Dates</setting>
+          </settings>
+        </placement>
+        <placement code="arch_liste_5">
+          <bundle>ca_objects.parent.preferred_labels.name</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Rattachement</setting>
+            <setting name="format"><![CDATA[<unit relativeTo="ca_objects.parent">^ca_objects.hierarchy.preferred_labels.name%delimiter=_➔_</unit>]]></setting>
+          </settings>
+        </placement>
+        <placement code="arch_liste_6">
+          <bundle>ca_objects.arch_comm_etat</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Communicabilité</setting>
+          </settings>
+        </placement>
+      </bundlePlacements>
+    </display>
+    <display code="pret_resume" type="ca_loans" system="1">
+      <labels>
+        <label locale="fr_FR">
+          <name>Prêt : résumé</name>
+        </label>
+      </labels>
+      <bundlePlacements>
+        <placement code="pret_resume_1">
+          <bundle>ca_loans.idno</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Numéro</setting>
+          </settings>
+        </placement>
+        <placement code="pret_resume_2">
+          <bundle>ca_loans.preferred_labels</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Intitulé</setting>
+          </settings>
+        </placement>
+        <placement code="pret_resume_3">
+          <bundle>ca_loans.type_id</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Type</setting>
+          </settings>
+        </placement>
+        <placement code="pret_resume_4">
+          <bundle>ca_loans.pret_statut</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Statut</setting>
+          </settings>
+        </placement>
+        <placement code="pret_resume_5">
+          <bundle>ca_loans.loan_out_date</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Départ</setting>
+          </settings>
+        </placement>
+        <placement code="pret_resume_6">
+          <bundle>ca_loans.loan_return_date</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Retour</setting>
+          </settings>
+        </placement>
+        <placement code="pret_resume_7">
+          <bundle>ca_entities</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Emprunteur ou prêteur</setting>
+          </settings>
+        </placement>
+        <placement code="pret_resume_8">
+          <bundle>ca_objects</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Objets</setting>
           </settings>
         </placement>
       </bundlePlacements>

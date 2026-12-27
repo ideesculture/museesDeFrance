@@ -27,12 +27,13 @@
 ?>
 
 <h1>Inventaire des biens affectés</h1>
+<p class="mdfRegistreNote" style="margin:6px 0 12px 0;color:#555;">Une notice n'entre au registre qu'après son versement, par le bouton « Inventaire » de la colonne de gauche de la notice. Les notices qui n'ont pas été versées n'y figurent pas.</p>
 <?php switch ($vn_obj_nb) { ?>
 <?php case "0": ?>
 <?php break; ?>
 <?php case "1": ?>
         <div class="searchNav">
-            Le registre comporte 1 objet, c'est un bon début.</div>
+            Le registre comporte 1 bien.</div>
 <?php break; ?>
         <?php default: ?>
 <div class="searchNav inventaireNav" id="searchNav" style="display:block;clear:both;position:relative !important;top:0 !important;">
