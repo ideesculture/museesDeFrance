@@ -1257,7 +1257,7 @@
         </label>
       </labels>
       <items>
-        <item idno="internal_only" enabled="1" default="0" value="0" rank="84">
+        <item idno="internal_only" enabled="1" default="1" value="0" rank="84">
           <labels>
             <label locale="fr_FR" preferred="1">
               <name_singular>non accessible au public</name_singular>
@@ -1295,7 +1295,7 @@
             </label>
           </labels>
         </item>
-        <item idno="public_access" enabled="1" default="1" value="1" rank="86">
+        <item idno="public_access" enabled="1" default="0" value="1" rank="86">
           <labels>
             <label locale="fr_FR" preferred="1">
               <name_singular>accessible au public</name_singular>
@@ -23274,15 +23274,6 @@
             <setting name="minimumAttributeBundlesToDisplay">1</setting>
           </settings>
         </restriction>
-        <restriction>
-          <table>ca_objects</table>
-          <type>livre_ancien</type>
-          <settings>
-            <setting name="minAttributesPerRow">0</setting>
-            <setting name="maxAttributesPerRow">99</setting>
-            <setting name="minimumAttributeBundlesToDisplay">1</setting>
-          </settings>
-        </restriction>
       </typeRestrictions>
     </metadataElement>
     <metadataElement code="editeur_isbd" datatype="Text">
@@ -24285,15 +24276,6 @@
         <restriction>
           <table>ca_objects</table>
           <type>video</type>
-          <settings>
-            <setting name="minAttributesPerRow">0</setting>
-            <setting name="maxAttributesPerRow">100</setting>
-            <setting name="minimumAttributeBundlesToDisplay">1</setting>
-          </settings>
-        </restriction>
-        <restriction>
-          <table>ca_objects</table>
-          <type>livre_ancien</type>
           <settings>
             <setting name="minAttributesPerRow">0</setting>
             <setting name="maxAttributesPerRow">100</setting>
@@ -41741,6 +41723,249 @@
         </restriction>
       </typeRestrictions>
     </metadataElement>
+    <metadataElement code="bib_impression" datatype="Container">
+      <labels>
+        <label locale="fr_FR">
+          <name>Impression</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="lineBreakAfterNumberOfElements">3</setting>
+      </settings>
+      <elements>
+        <metadataElement code="bib_imprimeur" datatype="Entities">
+          <labels>
+            <label locale="fr_FR">
+              <name>Imprimeur-libraire</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="requireValue">1</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="fieldWidth">40</setting>
+            <setting name="doesNotTakeLocale">1</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="restrictToTypes"/>
+            <setting name="includeSourceData">0</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_lieu_impression" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Lieu d'impression</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">40</setting>
+            <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_impression_note" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Note</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">45</setting>
+            <setting name="fieldHeight">2</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
+          </settings>
+        </metadataElement>
+      </elements>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">0</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_empreinte" datatype="Text">
+      <labels>
+        <label locale="fr_FR">
+          <name>Empreinte</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="fieldWidth">60</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_signatures" datatype="Text">
+      <labels>
+        <label locale="fr_FR">
+          <name>Signatures et collation</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="fieldWidth">60</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_cote_ancienne" datatype="Text">
+      <labels>
+        <label locale="fr_FR">
+          <name>Cote ancienne</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="fieldWidth">60</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>manuscrit</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_annotations_ms" datatype="Text">
+      <labels>
+        <label locale="fr_FR">
+          <name>Annotations manuscrites</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="fieldWidth">90</setting>
+        <setting name="fieldHeight">3</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>manuscrit</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="isbn_compact" datatype="Text">
+      <labels>
+        <label locale="fr_FR">
+          <name>ISBN sans tirets (rubrique technique, remplie par le plugin exemplaires)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="fieldWidth">60</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>book</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
   </elementSets>
   <userInterfaces>
     <userInterface code="loan_cataloguers_ui" type="ca_loans">
@@ -41788,6 +42013,9 @@
             </placement>
             <placement code="pret_statut">
               <bundle>ca_loans.pret_statut</bundle>
+              <settings>
+                <setting name="readonly">1</setting>
+              </settings>
             </placement>
             <placement code="proc_statut">
               <bundle>ca_loans.proc_statut</bundle>
@@ -54073,6 +54301,21 @@
             <placement code="bib_repertoires">
               <bundle>ca_objects.bib_repertoires</bundle>
             </placement>
+            <placement code="bib_cote_ancienne">
+              <bundle>ca_objects.bib_cote_ancienne</bundle>
+            </placement>
+            <placement code="bib_impression">
+              <bundle>ca_objects.bib_impression</bundle>
+            </placement>
+            <placement code="bib_empreinte">
+              <bundle>ca_objects.bib_empreinte</bundle>
+            </placement>
+            <placement code="bib_signatures">
+              <bundle>ca_objects.bib_signatures</bundle>
+            </placement>
+            <placement code="bib_annotations_ms">
+              <bundle>ca_objects.bib_annotations_ms</bundle>
+            </placement>
           </bundlePlacements>
         </screen>
       </screens>
@@ -54677,6 +54920,9 @@
             </placement>
             <placement code="pret_statut">
               <bundle>ca_loans.pret_statut</bundle>
+              <settings>
+                <setting name="readonly">1</setting>
+              </settings>
             </placement>
             <placement code="proc_statut">
               <bundle>ca_loans.proc_statut</bundle>
@@ -57941,6 +58187,12 @@
               <settings>
                 <setting name="label" locale="fr_FR">Emplacement</setting>
               </settings>
+            </placement>
+            <placement code="bib_cote_ancienne">
+              <bundle>ca_objects.bib_cote_ancienne</bundle>
+            </placement>
+            <placement code="bib_annotations_ms">
+              <bundle>ca_objects.bib_annotations_ms</bundle>
             </placement>
           </bundlePlacements>
         </screen>
@@ -61364,6 +61616,8 @@
         <action>can_create_contenants</action>
         <action>can_fill_contenants</action>
         <action>can_view_occupation</action>
+        <action>can_use_simple_z3950_plugin</action>
+        <action>can_use_simple_sudoc_plugin</action>
         <action>can_use_archives_plugin</action>
         <action>can_view_archeologie</action>
         <action>can_view_entrees</action>
@@ -61551,6 +61805,8 @@
         <action>can_create_contenants</action>
         <action>can_fill_contenants</action>
         <action>can_view_occupation</action>
+        <action>can_use_simple_z3950_plugin</action>
+        <action>can_use_simple_sudoc_plugin</action>
         <action>can_use_archives_plugin</action>
         <action>can_view_archeologie</action>
         <action>can_view_entrees</action>
@@ -61779,6 +62035,8 @@
         <action>can_search_ca_tours</action>
         <action>can_see_period_conflicts</action>
         <action>can_set_home_location_ca_objects</action>
+        <action>can_use_simple_z3950_plugin</action>
+        <action>can_use_simple_sudoc_plugin</action>
         <action>can_use_archives_plugin</action>
         <action>can_use_book_editor_plugin</action>
         <action>can_use_document_templates</action>
@@ -62816,6 +63074,9 @@
   <searchForms>
     <searchForm code="ca_objects_adv_search" type="ca_objects" system="1">
       <labels>
+        <label locale="fr_FR">
+          <name>Recherche étendue</name>
+        </label>
         <label locale="en_US">
           <name>Extended search</name>
         </label>
@@ -63065,6 +63326,102 @@
           <bundle>ca_objects.objectProductionDate</bundle>
           <settings>
             <setting name="width">100px</setting>
+          </settings>
+        </placement>
+      </bundlePlacements>
+    </searchForm>
+    <searchForm code="musee_recherche" type="ca_objects" system="1">
+      <labels>
+        <label locale="fr_FR">
+          <name>Objets de musée</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="form_width">3</setting>
+      </settings>
+      <bundlePlacements>
+        <placement code="musee_recherche_1">
+          <bundle>ca_objects.idno</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Numéro d'inventaire</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_2">
+          <bundle>ca_object_labels.name</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Titre</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_3">
+          <bundle>ca_objects.type_id</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Type</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_4">
+          <bundle>ca_objects.domaine</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Domaine</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_5">
+          <bundle>ca_objects.denomination_list</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Dénomination</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_6">
+          <bundle>ca_entity_labels.displayname</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Auteur, personne ou organisme</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_7">
+          <bundle>ca_objects.materiaux</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Matériaux</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_8">
+          <bundle>ca_objects.techniques</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Techniques</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_9">
+          <bundle>ca_objects.objectProductionDate</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Date de création</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_10">
+          <bundle>ca_objects.dateMillesime</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Millésime</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_11">
+          <bundle>ca_objects.AcquisitionMode</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Mode d'acquisition</setting>
+            <setting name="width">200px</setting>
+          </settings>
+        </placement>
+        <placement code="musee_recherche_12">
+          <bundle>ca_objects.date_inventaire</bundle>
+          <settings>
+            <setting name="label" locale="fr_FR">Date d'inscription au registre</setting>
+            <setting name="width">200px</setting>
           </settings>
         </placement>
       </bundlePlacements>

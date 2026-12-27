@@ -142,6 +142,7 @@ class InventaireBiensAffectesController extends ActionController {
         $this->view->setVar('name', $vs_name);
         $this->view->setVar('id', $vs_object_id);
         $this->view->setVar('object', $vo_bienaffecte);
+        $this->view->setVar('missing', $vo_bienaffecte->rubriquesManquantes($this->opo_config, $vt_object));
         $this->render('inventaireBiensAffectes/inventaire_biens_affectes_transfer_html.php');
     }
 
@@ -228,6 +229,18 @@ class InventaireBiensAffectesController extends ActionController {
 
         $vo_bienaffecte = new BienAffecte();
         $vo_bienaffecte->loadByCaID($vs_object_id);
+        // un bien dont une rubrique réglementaire manque n'est pas inscrit : retour à sa fiche de registre, avec la liste
+        $va_missing = $vo_bienaffecte->rubriquesManquantes($this->opo_config, $vt_object);
+        if (sizeof($va_missing)) {
+            $this->view->setVar('idno', $vs_idno);
+            $this->view->setVar('name', $vs_name);
+            $this->view->setVar('id', $vs_object_id);
+            $this->view->setVar('object', $vo_bienaffecte);
+            $this->view->setVar('missing', $va_missing);
+            $this->view->setVar('refused', true);
+            $this->render('inventaireBiensAffectes/inventaire_biens_affectes_transfer_html.php');
+            return;
+        }
         $vo_bienaffecte->validate();
 
         $this->view->setVar('idno', $vs_idno);
@@ -242,6 +255,9 @@ class InventaireBiensAffectesController extends ActionController {
         $vt_registre = new RegistreBiensAffectes();
         $va_objects  = $vt_registre->getObjects();
         foreach ($va_objects as $vt_inventaire_object) {
+            // les biens incomplets restent en attente d'inscription
+            $vn_ca_id = (int)$vt_inventaire_object->get('ca_id');
+            if (method_exists($vt_inventaire_object, 'rubriquesManquantes') && sizeof($vt_inventaire_object->rubriquesManquantes($this->opo_config, $vn_ca_id ? new ca_objects($vn_ca_id) : null))) { continue; }
             $vt_inventaire_object->validate();
         }
         exit();

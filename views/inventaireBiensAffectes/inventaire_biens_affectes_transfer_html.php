@@ -14,6 +14,18 @@
 <p>Cet objet est inscrit dans le registre d'inventaire, cette fiche n'est plus modifiable.</p>
 <?php else : ?>
 <p>Cet objet est en attente d'inscription dans le registre d'inventaire.</p>
+<?php
+    $va_missing = $this->getVar('missing');
+    if (is_array($va_missing) && sizeof($va_missing)) {
+?>
+<div class="notification-error-box" style="padding:10px 14px;margin:10px 0;">
+    <?php print $this->getVar('refused') ? "<b>Inscription refusée.</b> " : ""; ?>Ce bien ne peut pas encore être inscrit à l'inventaire : il manque <?php print (sizeof($va_missing) > 1) ? "des rubriques réglementaires" : "une rubrique réglementaire"; ?> (arrêté du 25 mai 2004, annexe 1) :
+    <b><?php print htmlspecialchars(join(', ', $va_missing), ENT_QUOTES, 'UTF-8'); ?></b>.
+    Complétez la notice, puis versez-la de nouveau au registre.
+</div>
+<?php
+    }
+?>
 <?php endif; ?>
 
 <table class="inventaire-object-display">
@@ -59,6 +71,6 @@
 <?php print caFormControlBox(
     caNavButton($this->request, __CA_NAV_ICON_SCROLL_LT__, "Retour", "", "*", "*", "Index"),
     null,
-    (!$vb_is_validated ? caNavButton($this->request, __CA_NAV_ICON_COMMIT__, "Inscrire à l'inventaire", "", "*", "*", 'Validate',array("object_id"=>$vn_id)) : null)
+    ((!$vb_is_validated && !(is_array($this->getVar('missing')) && sizeof($this->getVar('missing')))) ? caNavButton($this->request, __CA_NAV_ICON_COMMIT__, "Inscrire à l'inventaire", "", "*", "*", 'Validate',array("object_id"=>$vn_id)) : null)
 );
 ?>

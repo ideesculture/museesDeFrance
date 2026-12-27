@@ -88,8 +88,10 @@ class RecolementController extends ActionController
 	private function _createCache()
 	{
 		$o_search = new OccurrenceSearch();
-		//$qr_hits = $o_search->search("ca_occurrences.type_id:118");
-        $qr_hits = $o_search->search($this->opo_config->get("type_occurrence_campagne"));
+		// le type des campagnes est donné par son code ; son identifiant diffère d'une base à l'autre
+		$vs_type_campagne = trim((string)$this->opo_config->get("type_occurrence_campagne"));
+		if (!is_numeric($vs_type_campagne)) { $t_list = new ca_lists(); $vs_type_campagne = (string)(int)$t_list->getItemIDFromList('occurrence_types', $vs_type_campagne); }
+        $qr_hits = $o_search->search("ca_occurrences.type_id:".(int)$vs_type_campagne);
         //var_dump($qr_hits->numHits());die();
 		$global=[];
 		while ($qr_hits->nextHit()) {
@@ -98,7 +100,7 @@ class RecolementController extends ActionController
 			//print $idno."\n";
 			$campagne = new ca_occurrences();
 			$campagne->load(array('idno' => $idno));
-			if ($campagne->get("type_id") !== $this->opo_config->get("type_occurrence_campagne")) continue;
+			if ((string)$campagne->get("type_id") !== $vs_type_campagne) continue;
 			$recolement_decennal = $campagne->get("recolement_decennal", array("convertCodesToDisplayText" => true));
 
 			// freaky thing just to be sure we always have the recolement_decennal value, even inside infos of a recolement via $idno

@@ -45,6 +45,48 @@ class BienAffecte extends BaseObjectInventaire {
     //public $provenance;
     //public $validated;
 
+    /** Libellés des rubriques du registre, pour les messages */
+    const RUBRIQUES = [
+        'numinv_display' => "numéro d'inventaire", 'designation' => "désignation", 'mode_acquisition' => "mode d'acquisition",
+        'donateur' => "donateur, testateur ou vendeur", 'date_acquisition' => "date de l'acte d'acquisition et d'affectation",
+        'avis' => "avis des instances scientifiques", 'prix' => "prix d'achat", 'date_inscription' => "date d'inscription au registre",
+        'inscription' => "marques et inscriptions", 'materiaux' => "matières ou matériaux", 'techniques' => "techniques", 'mesures' => "mesures",
+        'etat' => "état du bien au moment de l'acquisition", 'auteur' => "auteur", 'epoque' => "date ou époque",
+        'utilisation' => "fonction d'usage", 'provenance' => "provenance géographique", 'observations' => "observations"
+    ];
+
+    /** Valeurs d'une clé de liste de la configuration ({a, b} ou [a, b]) */
+    private static function liste($o_config, $key) {
+        $v = $o_config->get($key);
+        if (!is_array($v)) { $v = $o_config->getList($key); }
+        if (!is_array($v)) { return []; }
+        // une liste entre accolades est lue comme un tableau associatif sans valeurs
+        $out = [];
+        foreach ($v as $k => $item) { $out[] = (is_string($item) && ($item !== '')) ? $item : (string)$k; }
+        return array_values(array_filter(array_map('trim', $out), 'strlen'));
+    }
+
+    /**
+     * Rubriques exigées pour l'inscription au registre et restées vides : [colonne => libellé].
+     * $o_config est la configuration du plugin ; $t_object, la notice, sert à reconnaître un inventaire rétrospectif.
+     */
+    function rubriquesManquantes($o_config, $t_object = null) {
+        $required = self::liste($o_config, 'RubriquesObligatoires');
+        $modes = self::liste($o_config, 'ModesAcquisitionRetrospectifs');
+        if ($t_object && sizeof($modes) && sizeof(array_intersect((array)$t_object->get('ca_objects.AcquisitionMode', ['returnAsArray' => true, 'convertCodesToIdno' => true]), $modes))) {
+            $required = self::liste($o_config, 'RubriquesObligatoiresRetrospectif');
+        }
+        $missing = [];
+        foreach ($required as $column) {
+            $value = isset($this->$column) ? (string)$this->$column : '';
+            // une rubrique qui ne porte que son intitulé (« mesures : ») est vide
+            $text = trim(html_entity_decode(strip_tags($value), ENT_QUOTES, 'UTF-8'));
+            // le versement écrit « non renseigné » dans une rubrique vide
+            if (($text === '') || (mb_strtolower($text) === 'non renseigné') || preg_match('/^[^:]{0,60}:\s*$/u', $text)) { $missing[$column] = self::RUBRIQUES[$column] ?? $column; }
+        }
+        return $missing;
+    }
+
     function __construct($num = null)
     {
         $this->tablename = "inventaire_inventaire";
