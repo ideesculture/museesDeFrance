@@ -2157,6 +2157,22 @@
             </label>
           </labels>
         </item>
+        <item idno="regle_conservation" enabled="1" default="0" value="regle_conservation" rank="149">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Règle de conservation</name_singular>
+              <name_plural>Règles de conservation</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="bordereau_elimination" enabled="1" default="0" value="bordereau_elimination" rank="150">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Bordereau d'élimination</name_singular>
+              <name_plural>Bordereaux d'élimination</name_plural>
+            </label>
+          </labels>
+        </item>
       </items>
     </list>
     <list code="occurrence_label_types" hierarchical="0" system="0" vocabulary="0">
@@ -6755,6 +6771,154 @@
             <label locale="fr_FR" preferred="1">
               <name_singular>Autre</name_singular>
               <name_plural>Autre</name_plural>
+            </label>
+          </labels>
+        </item>
+      </items>
+    </list>
+    <list code="arch_delais_comm" hierarchical="0" system="0" vocabulary="0" defaultSort="1">
+      <labels>
+        <label locale="fr_FR">
+          <name>Archives : délais de communicabilité</name>
+        </label>
+      </labels>
+      <items>
+        <item idno="immediat" enabled="1" default="0" value="immediat" rank="1">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Immédiatement communicable</name_singular>
+              <name_plural>Immédiatement communicable</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="ans_25" enabled="1" default="0" value="ans_25" rank="2">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>25 ans</name_singular>
+              <name_plural>25 ans</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="ans_50" enabled="1" default="0" value="ans_50" rank="3">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>50 ans</name_singular>
+              <name_plural>50 ans</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="ans_75" enabled="1" default="0" value="ans_75" rank="4">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>75 ans</name_singular>
+              <name_plural>75 ans</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="ans_100" enabled="1" default="0" value="ans_100" rank="5">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>100 ans</name_singular>
+              <name_plural>100 ans</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="ans_120" enabled="1" default="0" value="ans_120" rank="6">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>120 ans</name_singular>
+              <name_plural>120 ans</name_plural>
+            </label>
+          </labels>
+        </item>
+      </items>
+    </list>
+    <list code="arch_etats_comm" hierarchical="0" system="0" vocabulary="0" defaultSort="1">
+      <labels>
+        <label locale="fr_FR">
+          <name>Archives : état de communicabilité</name>
+        </label>
+      </labels>
+      <items>
+        <item idno="a_determiner" enabled="1" default="0" value="a_determiner" rank="1">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>À déterminer</name_singular>
+              <name_plural>À déterminer</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="non_communicable" enabled="1" default="0" value="non_communicable" rank="2">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Non communicable</name_singular>
+              <name_plural>Non communicable</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="communicable" enabled="1" default="0" value="communicable" rank="3">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Communicable</name_singular>
+              <name_plural>Communicable</name_plural>
+            </label>
+          </labels>
+        </item>
+      </items>
+    </list>
+    <list code="arch_sorts_finals" hierarchical="0" system="0" vocabulary="0" defaultSort="1">
+      <labels>
+        <label locale="fr_FR">
+          <name>Archives : sort final</name>
+        </label>
+      </labels>
+      <items>
+        <item idno="conservation" enabled="1" default="0" value="conservation" rank="1">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Conservation définitive</name_singular>
+              <name_plural>Conservation définitive</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="tri" enabled="1" default="0" value="tri" rank="2">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Tri</name_singular>
+              <name_plural>Tri</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="elimination" enabled="1" default="0" value="elimination" rank="3">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Élimination</name_singular>
+              <name_plural>Élimination</name_plural>
+            </label>
+          </labels>
+        </item>
+      </items>
+    </list>
+    <list code="arch_etats_elimination" hierarchical="0" system="0" vocabulary="0" defaultSort="1">
+      <labels>
+        <label locale="fr_FR">
+          <name>Archives : état d'élimination</name>
+        </label>
+      </labels>
+      <items>
+        <item idno="propose" enabled="1" default="0" value="propose" rank="1">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Proposé à l'élimination</name_singular>
+              <name_plural>Proposé à l'élimination</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="elimine" enabled="1" default="0" value="elimine" rank="2">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Éliminé</name_singular>
+              <name_plural>Éliminé</name_plural>
             </label>
           </labels>
         </item>
@@ -21043,6 +21207,681 @@
         </restriction>
       </typeRestrictions>
     </metadataElement>
+    <metadataElement code="arch_comm_delai" datatype="List" list="arch_delais_comm">
+      <labels>
+        <label locale="fr_FR">
+          <name>Délai de communicabilité</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="nullOptionText">Non défini</setting>
+        <setting name="render">select</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>fonds</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>subfonds</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>series</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>subseries</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>file</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>item</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="arch_comm_etat" datatype="List" list="arch_etats_comm">
+      <labels>
+        <label locale="fr_FR">
+          <name>Communicabilité (calculée)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="nullOptionText">Non défini</setting>
+        <setting name="render">select</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>fonds</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>subfonds</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>series</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>subseries</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>file</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>item</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="arch_comm_date" datatype="DateRange">
+      <labels>
+        <label locale="fr_FR">
+          <name>Date de communicabilité (calculée)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="fieldWidth">30</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>fonds</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>subfonds</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>series</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>subseries</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>file</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>item</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="arch_comm_date_corr" datatype="DateRange">
+      <labels>
+        <label locale="fr_FR">
+          <name>Date de communicabilité corrigée</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="fieldWidth">30</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>fonds</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>subfonds</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>series</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>subseries</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>file</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>item</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="arch_comm_motif" datatype="Text">
+      <labels>
+        <label locale="fr_FR">
+          <name>Motif de la correction</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="fieldWidth">90</setting>
+        <setting name="fieldHeight">2</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>fonds</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>subfonds</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>series</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>subseries</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>file</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>item</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="arch_comm_restriction" datatype="Text">
+      <labels>
+        <label locale="fr_FR">
+          <name>Restriction particulière (déposant, convention)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="fieldWidth">90</setting>
+        <setting name="fieldHeight">2</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>fonds</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>subfonds</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>series</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>subseries</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>file</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>item</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="arch_regle_duree" datatype="Integer">
+      <labels>
+        <label locale="fr_FR">
+          <name>Durée d'utilité administrative (années)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="fieldWidth">16</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_occurrences</table>
+          <type>regle_conservation</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="arch_regle_sort" datatype="List" list="arch_sorts_finals">
+      <labels>
+        <label locale="fr_FR">
+          <name>Sort final</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="nullOptionText">Non défini</setting>
+        <setting name="render">select</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_occurrences</table>
+          <type>regle_conservation</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="arch_regle_reference" datatype="Text">
+      <labels>
+        <label locale="fr_FR">
+          <name>Référence réglementaire</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="fieldWidth">90</setting>
+        <setting name="fieldHeight">2</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_occurrences</table>
+          <type>regle_conservation</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="arch_bord_date" datatype="DateRange">
+      <labels>
+        <label locale="fr_FR">
+          <name>Date du bordereau</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="fieldWidth">30</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_occurrences</table>
+          <type>bordereau_elimination</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="arch_bord_visa" datatype="Text">
+      <labels>
+        <label locale="fr_FR">
+          <name>Visa (autorité, date, référence)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="fieldWidth">90</setting>
+        <setting name="fieldHeight">2</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_occurrences</table>
+          <type>bordereau_elimination</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="arch_bord_date_elim" datatype="DateRange">
+      <labels>
+        <label locale="fr_FR">
+          <name>Date de l'élimination</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="fieldWidth">30</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_occurrences</table>
+          <type>bordereau_elimination</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="arch_elim_echeance" datatype="DateRange">
+      <labels>
+        <label locale="fr_FR">
+          <name>Échéance de la durée d'utilité administrative (calculée)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="fieldWidth">30</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>series</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>subseries</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>file</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>item</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="arch_elim_sort" datatype="List" list="arch_sorts_finals">
+      <labels>
+        <label locale="fr_FR">
+          <name>Sort final (d'après la règle)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="nullOptionText">Non défini</setting>
+        <setting name="render">select</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>series</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>subseries</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>file</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>item</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="arch_elim_etat" datatype="List" list="arch_etats_elimination">
+      <labels>
+        <label locale="fr_FR">
+          <name>Élimination</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="nullOptionText">Non défini</setting>
+        <setting name="render">select</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>series</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>subseries</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>file</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>item</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
   </elementSets>
   <userInterfaces>
     <userInterface code="loan_cataloguers_ui" type="ca_loans">
@@ -31615,6 +32454,21 @@
                 <setting name="sortDirection">ASC</setting>
               </settings>
             </placement>
+            <placement code="arch_comm_delai">
+              <bundle>ca_attribute_arch_comm_delai</bundle>
+            </placement>
+            <placement code="arch_comm_etat">
+              <bundle>ca_attribute_arch_comm_etat</bundle>
+              <settings>
+                <setting name="readonly">1</setting>
+              </settings>
+            </placement>
+            <placement code="arch_comm_date">
+              <bundle>ca_attribute_arch_comm_date</bundle>
+              <settings>
+                <setting name="readonly">1</setting>
+              </settings>
+            </placement>
             <placement code="ca_attribute_reproduction">
               <bundle>ca_attribute_reproduction</bundle>
               <settings>
@@ -31825,6 +32679,30 @@
                 <setting name="sort">1</setting>
                 <setting name="sortDirection">ASC</setting>
               </settings>
+            </placement>
+            <placement code="arch_comm_delai">
+              <bundle>ca_attribute_arch_comm_delai</bundle>
+            </placement>
+            <placement code="arch_comm_etat">
+              <bundle>ca_attribute_arch_comm_etat</bundle>
+              <settings>
+                <setting name="readonly">1</setting>
+              </settings>
+            </placement>
+            <placement code="arch_comm_date">
+              <bundle>ca_attribute_arch_comm_date</bundle>
+              <settings>
+                <setting name="readonly">1</setting>
+              </settings>
+            </placement>
+            <placement code="arch_comm_date_corr">
+              <bundle>ca_attribute_arch_comm_date_corr</bundle>
+            </placement>
+            <placement code="arch_comm_motif">
+              <bundle>ca_attribute_arch_comm_motif</bundle>
+            </placement>
+            <placement code="arch_comm_restriction">
+              <bundle>ca_attribute_arch_comm_restriction</bundle>
             </placement>
             <placement code="ca_attribute_physaccessrestric">
               <bundle>ca_attribute_physaccessrestrict</bundle>
@@ -32230,6 +33108,41 @@
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
+              </settings>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="eliminations" default="0" typeRestrictions="series,subseries,file,item" includeSubtypes="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Durée et sort final</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="ca_occurrences">
+              <bundle>ca_occurrences</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Type de document (règle de conservation)</setting>
+                <setting name="restrict_to_relationship_types">regle_conservation</setting>
+                <setting name="restrict_to_types">regle_conservation</setting>
+              </settings>
+            </placement>
+            <placement code="arch_elim_echeance">
+              <bundle>ca_attribute_arch_elim_echeance</bundle>
+              <settings>
+                <setting name="readonly">1</setting>
+              </settings>
+            </placement>
+            <placement code="arch_elim_sort">
+              <bundle>ca_attribute_arch_elim_sort</bundle>
+              <settings>
+                <setting name="readonly">1</setting>
+              </settings>
+            </placement>
+            <placement code="arch_elim_etat">
+              <bundle>ca_attribute_arch_elim_etat</bundle>
+              <settings>
+                <setting name="readonly">1</setting>
               </settings>
             </placement>
           </bundlePlacements>
@@ -33909,6 +34822,98 @@
         </screen>
       </screens>
     </userInterface>
+    <userInterface code="arch_regle_ui" type="ca_occurrences" typeRestrictions="regle_conservation" includeSubtypes="0">
+      <labels>
+        <label locale="fr_FR">
+          <name>Règles de conservation</name>
+        </label>
+      </labels>
+      <screens>
+        <screen idno="regle" default="1">
+          <labels>
+            <label locale="fr_FR">
+              <name>Règle de conservation</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="idno">
+              <bundle>idno</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Référence de la règle</setting>
+              </settings>
+            </placement>
+            <placement code="preferred_labels">
+              <bundle>preferred_labels</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Type de document</setting>
+              </settings>
+            </placement>
+            <placement code="arch_regle_duree">
+              <bundle>ca_attribute_arch_regle_duree</bundle>
+            </placement>
+            <placement code="arch_regle_sort">
+              <bundle>ca_attribute_arch_regle_sort</bundle>
+            </placement>
+            <placement code="arch_regle_reference">
+              <bundle>ca_attribute_arch_regle_reference</bundle>
+            </placement>
+            <placement code="ca_objects">
+              <bundle>ca_objects</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Unités auxquelles la règle s'applique</setting>
+                <setting name="restrict_to_relationship_types">regle_conservation</setting>
+              </settings>
+            </placement>
+          </bundlePlacements>
+        </screen>
+      </screens>
+    </userInterface>
+    <userInterface code="arch_bordereau_ui" type="ca_occurrences" typeRestrictions="bordereau_elimination" includeSubtypes="0">
+      <labels>
+        <label locale="fr_FR">
+          <name>Bordereaux d'élimination</name>
+        </label>
+      </labels>
+      <screens>
+        <screen idno="bordereau" default="1">
+          <labels>
+            <label locale="fr_FR">
+              <name>Bordereau d'élimination</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="idno">
+              <bundle>idno</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Numéro du bordereau</setting>
+              </settings>
+            </placement>
+            <placement code="preferred_labels">
+              <bundle>preferred_labels</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Intitulé</setting>
+              </settings>
+            </placement>
+            <placement code="arch_bord_date">
+              <bundle>ca_attribute_arch_bord_date</bundle>
+            </placement>
+            <placement code="ca_objects">
+              <bundle>ca_objects</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Unités proposées à l'élimination</setting>
+                <setting name="restrict_to_relationship_types">a_eliminer</setting>
+              </settings>
+            </placement>
+            <placement code="arch_bord_visa">
+              <bundle>ca_attribute_arch_bord_visa</bundle>
+            </placement>
+            <placement code="arch_bord_date_elim">
+              <bundle>ca_attribute_arch_bord_date_elim</bundle>
+            </placement>
+          </bundlePlacements>
+        </screen>
+      </screens>
+    </userInterface>
   </userInterfaces>
   <relationshipTypes>
     <relationshipTable name="ca_representation_annotations_x_entities">
@@ -35014,6 +36019,22 @@
             <label locale="fr_FR">
               <typename>a pour fiche de récolement</typename>
               <typename_reverse>est le récolement de</typename_reverse>
+            </label>
+          </labels>
+        </type>
+        <type code="regle_conservation" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <typename>a pour règle de conservation</typename>
+              <typename_reverse>s'applique à</typename_reverse>
+            </label>
+          </labels>
+        </type>
+        <type code="a_eliminer" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <typename>figure au bordereau</typename>
+              <typename_reverse>porte sur</typename_reverse>
             </label>
           </labels>
         </type>
