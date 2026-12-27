@@ -2710,71 +2710,71 @@
         </label>
       </labels>
       <items>
-        <item idno="front" enabled="1" default="1" access="0" value="front" rank="179">
+        <item idno="front" enabled="0" default="0" access="0" value="front" rank="15">
           <labels>
-            <label locale="fr_FR" preferred="1">
-              <name_singular>de face</name_singular>
-              <name_plural>de face</name_plural>
-            </label>
             <label locale="en_US" preferred="1">
               <name_singular>front</name_singular>
               <name_plural>front</name_plural>
             </label>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Vue de face</name_singular>
+              <name_plural>Vue de face</name_plural>
+            </label>
           </labels>
         </item>
-        <item idno="back" enabled="1" default="0" access="0" value="back" rank="180">
+        <item idno="back" enabled="0" default="0" access="0" value="back" rank="16">
           <labels>
             <label locale="en_US" preferred="1">
               <name_singular>back</name_singular>
               <name_plural>back</name_plural>
             </label>
             <label locale="fr_FR" preferred="1">
-              <name_singular>de derrière</name_singular>
-              <name_plural>de derrière</name_plural>
+              <name_singular>Vue de dos</name_singular>
+              <name_plural>Vue de dos</name_plural>
             </label>
           </labels>
         </item>
-        <item idno="rapport" enabled="1" default="0" access="1" value="rapport" rank="1">
+        <item idno="rapport" enabled="1" default="0" access="1" value="rapport" rank="7">
           <labels>
             <label locale="fr_FR" preferred="1">
-              <name_singular>Rapport</name_singular>
-              <name_plural>Rapport</name_plural>
+              <name_singular>Document : rapport</name_singular>
+              <name_plural>Document : rapport</name_plural>
             </label>
           </labels>
         </item>
-        <item idno="devis" enabled="1" default="0" access="1" value="devis" rank="2">
+        <item idno="devis" enabled="1" default="0" access="1" value="devis" rank="10">
           <labels>
             <label locale="fr_FR" preferred="1">
-              <name_singular>Devis</name_singular>
-              <name_plural>Devis</name_plural>
+              <name_singular>Document : devis</name_singular>
+              <name_plural>Document : devis</name_plural>
             </label>
           </labels>
         </item>
-        <item idno="convention_signee" enabled="1" default="0" access="1" value="convention_signee" rank="3">
+        <item idno="convention_signee" enabled="1" default="0" access="1" value="convention_signee" rank="12">
           <labels>
             <label locale="fr_FR" preferred="1">
-              <name_singular>Convention signée</name_singular>
-              <name_plural>Convention signée</name_plural>
+              <name_singular>Document : convention signée</name_singular>
+              <name_plural>Document : convention signée</name_plural>
             </label>
           </labels>
         </item>
-        <item idno="courrier" enabled="1" default="0" access="1" value="courrier" rank="4">
+        <item idno="courrier" enabled="1" default="0" access="1" value="courrier" rank="9">
           <labels>
             <label locale="fr_FR" preferred="1">
-              <name_singular>Courrier</name_singular>
-              <name_plural>Courrier</name_plural>
+              <name_singular>Document : courrier</name_singular>
+              <name_plural>Document : courrier</name_plural>
             </label>
           </labels>
         </item>
-        <item idno="certificat" enabled="1" default="0" access="1" value="certificat" rank="5">
+        <item idno="certificat" enabled="1" default="0" access="1" value="certificat" rank="8">
           <labels>
             <label locale="fr_FR" preferred="1">
-              <name_singular>Certificat</name_singular>
-              <name_plural>Certificat</name_plural>
+              <name_singular>Document : certificat</name_singular>
+              <name_plural>Document : certificat</name_plural>
             </label>
           </labels>
         </item>
-        <item idno="photo_avant" enabled="1" default="0" access="1" value="photo_avant" rank="6">
+        <item idno="photo_avant" enabled="1" default="0" access="1" value="photo_avant" rank="3">
           <labels>
             <label locale="fr_FR" preferred="1">
               <name_singular>Photo avant</name_singular>
@@ -2782,7 +2782,7 @@
             </label>
           </labels>
         </item>
-        <item idno="photo_pendant" enabled="1" default="0" access="1" value="photo_pendant" rank="7">
+        <item idno="photo_pendant" enabled="1" default="0" access="1" value="photo_pendant" rank="4">
           <labels>
             <label locale="fr_FR" preferred="1">
               <name_singular>Photo pendant</name_singular>
@@ -2790,7 +2790,7 @@
             </label>
           </labels>
         </item>
-        <item idno="photo_apres" enabled="1" default="0" access="1" value="photo_apres" rank="8">
+        <item idno="photo_apres" enabled="1" default="0" access="1" value="photo_apres" rank="5">
           <labels>
             <label locale="fr_FR" preferred="1">
               <name_singular>Photo après</name_singular>
@@ -2798,7 +2798,7 @@
             </label>
           </labels>
         </item>
-        <item idno="photo_annotee" enabled="1" default="0" access="1" value="photo_annotee" rank="9">
+        <item idno="photo_annotee" enabled="1" default="0" access="1" value="photo_annotee" rank="6">
           <labels>
             <label locale="fr_FR" preferred="1">
               <name_singular>Photo annotée</name_singular>
@@ -2806,27 +2806,43 @@
             </label>
           </labels>
         </item>
-        <item idno="cession_droits" enabled="1" default="1" access="1" value="cession_droits" rank="1">
+        <item idno="cession_droits" enabled="1" default="0" access="1" value="cession_droits" rank="13">
           <labels>
             <label locale="fr_FR" preferred="1">
-              <name_singular>Cession de droits</name_singular>
-              <name_plural>Cession de droits</name_plural>
+              <name_singular>Document : acte de cession de droits</name_singular>
+              <name_plural>Document : acte de cession de droits</name_plural>
             </label>
           </labels>
         </item>
-        <item idno="contrat_prestation" enabled="1" default="0" access="1" value="contrat_prestation" rank="2">
+        <item idno="contrat_prestation" enabled="1" default="0" access="1" value="contrat_prestation" rank="11">
           <labels>
             <label locale="fr_FR" preferred="1">
-              <name_singular>Contrat de prestation</name_singular>
-              <name_plural>Contrat de prestation</name_plural>
+              <name_singular>Document : contrat de prestation</name_singular>
+              <name_plural>Document : contrat de prestation</name_plural>
             </label>
           </labels>
         </item>
-        <item idno="facility_report" enabled="1" default="0" access="1" value="facility_report" rank="3">
+        <item idno="facility_report" enabled="1" default="0" access="1" value="facility_report" rank="14">
           <labels>
             <label locale="fr_FR" preferred="1">
-              <name_singular>Facility report</name_singular>
-              <name_plural>Facility report</name_plural>
+              <name_singular>Document : facility report</name_singular>
+              <name_plural>Document : facility report</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="photo_documentaire" enabled="1" default="1" access="1" value="photo_documentaire" rank="1">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Photo documentaire</name_singular>
+              <name_plural>Photo documentaire</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="photo_editoriale" enabled="1" default="0" access="1" value="photo_editoriale" rank="2">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Photo éditoriale</name_singular>
+              <name_plural>Photo éditoriale</name_plural>
             </label>
           </labels>
         </item>
