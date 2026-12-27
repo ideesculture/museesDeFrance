@@ -150,32 +150,29 @@ class museesDeFrancePlugin extends BaseApplicationPlugin
 				)
 			);
 
-            $va_menu_items['smf2'] = array(
-                'displayName' => _t("Registre des biens affectés"),
-                "default" => array(
-                    'module' => 'museesDeFrance',
-                    'controller' => 'InventaireBiensAffectes',
-                    'action' => 'Index'
-                )
-            );
-
-            $va_menu_items['smf3'] = array(
-                'displayName' => _t("Registre des biens déposés"),
-                "default" => array(
-                    'module' => 'museesDeFrance',
-                    'controller' => 'InventaireBiensDeposes',
-                    'action' => 'Index'
-                )
-            );
-
-            $va_menu_items['smf4'] = array(
-                'displayName' => _t("Export Joconde"),
-                "default" => array(
-                    'module' => 'museesDeFrance',
-                    'controller' => 'Joconde',
-                    'action' => 'Index'
-                )
-            );
+			// The registers and the Joconde export belong to French "musées de France" only: one entry with a
+			// sub-menu. The follow-up of the inventory check ("récolement") stays on its own, other institutions use it.
+			$va_menu_items['idc_musees_de_france'] = array(
+				'displayName' => _t("Musées de France"),
+				"default" => array('module' => 'museesDeFrance', 'controller' => 'InventaireBiensAffectes', 'action' => 'Index'),
+				'submenu' => array('navigation' => array(
+					'smf2' => array(
+						'displayName' => _t("Registre des biens affectés"),
+						"default" => array('module' => 'museesDeFrance', 'controller' => 'InventaireBiensAffectes', 'action' => 'Index'),
+						'is_enabled' => 1
+					),
+					'smf3' => array(
+						'displayName' => _t("Registre des biens déposés"),
+						"default" => array('module' => 'museesDeFrance', 'controller' => 'InventaireBiensDeposes', 'action' => 'Index'),
+						'is_enabled' => 1
+					),
+					'smf4' => array(
+						'displayName' => _t("Export Joconde"),
+						"default" => array('module' => 'museesDeFrance', 'controller' => 'Joconde', 'action' => 'Index'),
+						'is_enabled' => 1
+					)
+				))
+			);
 
 			if (!isset($pa_menu_bar['idc_tools'])) { $pa_menu_bar['idc_tools'] = array('displayName' => _t("Outils")); }
 			$pa_menu_bar['idc_tools']['navigation'] = $va_menu_items;
