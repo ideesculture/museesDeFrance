@@ -2848,7 +2848,7 @@
           <name>Tour types</name>
         </label>
         <label locale="fr_FR">
-          <name>Tour types</name>
+          <name>Types de parcours</name>
         </label>
       </labels>
       <items>
@@ -2860,8 +2860,8 @@
               <description/>
             </label>
             <label locale="fr_FR" preferred="1">
-              <name_singular>full tour</name_singular>
-              <name_plural>full tours</name_plural>
+              <name_singular>parcours complet</name_singular>
+              <name_plural>parcours complets</name_plural>
               <description/>
             </label>
             <label locale="en_CA" preferred="1">
@@ -2889,8 +2889,8 @@
               <description/>
             </label>
             <label locale="fr_FR" preferred="1">
-              <name_singular>short tour</name_singular>
-              <name_plural>short tours</name_plural>
+              <name_singular>parcours court</name_singular>
+              <name_plural>parcours courts</name_plural>
               <description/>
             </label>
             <label locale="en_CA" preferred="1">
@@ -2918,7 +2918,7 @@
           <name>Tour stop types</name>
         </label>
         <label locale="fr_FR">
-          <name>Tour stop types</name>
+          <name>Types de points de parcours</name>
         </label>
       </labels>
       <items>
@@ -2935,8 +2935,8 @@
               <description/>
             </label>
             <label locale="fr_FR" preferred="1">
-              <name_singular>primary stop</name_singular>
-              <name_plural>primary stops</name_plural>
+              <name_singular>point principal</name_singular>
+              <name_plural>points principaux</name_plural>
               <description/>
             </label>
             <label locale="en_CA" preferred="1">
@@ -2954,8 +2954,8 @@
               <description/>
             </label>
             <label locale="fr_FR" preferred="1">
-              <name_singular>optional stop</name_singular>
-              <name_plural>optional stops</name_plural>
+              <name_singular>point facultatif</name_singular>
+              <name_plural>points facultatifs</name_plural>
               <description/>
             </label>
             <label locale="en_CA" preferred="1">
@@ -56006,8 +56006,8 @@
               <typename_reverse>publisher</typename_reverse>
             </label>
             <label locale="fr_FR">
-              <typename>Editeur</typename>
-              <typename_reverse>Editeur</typename_reverse>
+              <typename>Éditeur</typename>
+              <typename_reverse>Éditeur</typename_reverse>
             </label>
           </labels>
         </type>
@@ -58548,7 +58548,6 @@
       <name>Essai</name>
       <description>Usage complet du produit pendant l'essai ; aucune administration</description>
       <actions>
-        <action>can_administrate_sets</action>
         <action>can_quicksearch</action>
         <action>can_batch_import_media</action>
         <action>can_batch_import_metadata</action>
@@ -58569,8 +58568,6 @@
         <action>can_delete_own_sets</action>
         <action>can_view_sets</action>
         <action>can_duplicate_ca_sets</action>
-        <action>can_manage_user_comments</action>
-        <action>can_manage_user_tags</action>
         <action>can_create_ca_objects</action>
         <action>can_edit_ca_objects</action>
         <action>can_delete_ca_objects</action>
@@ -58582,7 +58579,6 @@
         <action>can_export_ca_objects</action>
         <action>can_change_type_ca_objects</action>
         <action>can_batch_edit_ca_objects</action>
-        <action>can_batch_delete_ca_objects</action>
         <action>can_create_ca_object_representations</action>
         <action>can_edit_ca_object_representations</action>
         <action>can_delete_ca_object_representations</action>
@@ -58592,7 +58588,6 @@
         <action>can_export_ca_object_representations</action>
         <action>can_change_type_ca_object_representations</action>
         <action>can_batch_edit_ca_object_representations</action>
-        <action>can_batch_delete_ca_object_representations</action>
         <action>can_create_ca_representation_annotations</action>
         <action>can_edit_ca_representation_annotations</action>
         <action>can_delete_ca_representation_annotations</action>
@@ -58609,7 +58604,6 @@
         <action>can_quickadd_ca_object_lots</action>
         <action>can_change_type_ca_object_lots</action>
         <action>can_batch_edit_ca_object_lots</action>
-        <action>can_batch_delete_ca_object_lots</action>
         <action>can_create_ca_entities</action>
         <action>can_edit_ca_entities</action>
         <action>can_delete_ca_entities</action>
@@ -58620,7 +58614,6 @@
         <action>can_quickadd_ca_entities</action>
         <action>can_change_type_ca_entities</action>
         <action>can_batch_edit_ca_entities</action>
-        <action>can_batch_delete_ca_entities</action>
         <action>can_create_ca_places</action>
         <action>can_edit_ca_places</action>
         <action>can_delete_ca_places</action>
@@ -58631,7 +58624,6 @@
         <action>can_quickadd_ca_places</action>
         <action>can_change_type_ca_places</action>
         <action>can_batch_edit_ca_places</action>
-        <action>can_batch_delete_ca_places</action>
         <action>can_create_ca_occurrences</action>
         <action>can_edit_ca_occurrences</action>
         <action>can_delete_ca_occurrences</action>
@@ -58642,7 +58634,6 @@
         <action>can_quickadd_ca_occurrences</action>
         <action>can_change_type_ca_occurrences</action>
         <action>can_batch_edit_ca_occurrences</action>
-        <action>can_batch_delete_ca_occurrences</action>
         <action>can_create_ca_collections</action>
         <action>can_edit_ca_collections</action>
         <action>can_delete_ca_collections</action>
@@ -58653,7 +58644,6 @@
         <action>can_quickadd_ca_collections</action>
         <action>can_change_type_ca_collections</action>
         <action>can_batch_edit_ca_collections</action>
-        <action>can_batch_delete_ca_collections</action>
         <action>can_create_ca_storage_locations</action>
         <action>can_edit_ca_storage_locations</action>
         <action>can_delete_ca_storage_locations</action>
@@ -58664,7 +58654,6 @@
         <action>can_quickadd_ca_storage_locations</action>
         <action>can_change_type_ca_storage_locations</action>
         <action>can_batch_edit_ca_storage_locations</action>
-        <action>can_batch_delete_ca_storage_locations</action>
         <action>can_create_ca_loans</action>
         <action>can_edit_ca_loans</action>
         <action>can_delete_ca_loans</action>
@@ -58675,18 +58664,13 @@
         <action>can_quickadd_ca_loans</action>
         <action>can_change_type_ca_loans</action>
         <action>can_batch_edit_ca_loans</action>
-        <action>can_batch_delete_ca_loans</action>
-        <action>can_create_ca_lists</action>
         <action>can_edit_ca_lists</action>
         <action>can_edit_system_lists</action>
-        <action>can_delete_ca_lists</action>
-        <action>can_delete_system_lists</action>
         <action>can_duplicate_ca_lists</action>
         <action>can_duplicate_ca_list_items</action>
         <action>can_export_ca_list_items</action>
         <action>can_change_type_ca_list_items</action>
         <action>can_batch_edit_ca_list_items</action>
-        <action>can_batch_delete_ca_list_items</action>
         <action>can_use_json_find_service</action>
         <action>can_use_json_item_service</action>
         <action>can_use_json_model_service</action>
@@ -58695,7 +58679,6 @@
         <action>can_use_iteminfo_service</action>
         <action>can_use_search_service</action>
         <action>can_use_usercontent_service</action>
-        <action>can_use_accesscontrol_service</action>
         <action>can_download_media</action>
         <action>can_share_via_email</action>
         <action>can_share_via_facebook</action>
@@ -58705,7 +58688,6 @@
         <action>can_use_statistics_viewer_plugin</action>
         <action>can_use_adv_search_form_widget</action>
         <action>can_use_counts_widget</action>
-        <action>can_use_last_logins_widget</action>
         <action>can_edit_message</action>
         <action>can_use_recent_changes_widget</action>
         <action>can_use_recent_comment_widget</action>
@@ -58727,6 +58709,26 @@
         <action>can_use_records_by_status_widget_ca_object_representations</action>
         <action>can_use_records_by_status_widget_ca_object_lots</action>
         <action>can_use_track_processing_widget</action>
+        <action>can_import_worldcat</action>
+        <action>can_use_about_drawing_search_service</action>
+        <action>can_view_state_machines</action>
+        <action>can_decide_state_machines</action>
+        <action>can_use_document_templates</action>
+        <action>can_use_tracking_views</action>
+        <action>can_dispatch_sets</action>
+        <action>can_use_record_chains</action>
+        <action>can_use_book_editor_plugin</action>
+        <action>can_see_period_conflicts</action>
+        <action>can_check_returns</action>
+        <action>can_use_notifications_widget</action>
+        <action>can_create_contenants</action>
+        <action>can_fill_contenants</action>
+        <action>can_view_occupation</action>
+        <action>can_use_archives_plugin</action>
+        <action>can_view_archeologie</action>
+        <action>can_view_entrees</action>
+        <action>can_use_exploration</action>
+        <action>can_use_exemplaires_tools</action>
       </actions>
       <typeLevelAccessControl>
         <permission table="ca_occurrences" type="incident" access="none"/>
@@ -58736,7 +58738,6 @@
       <name>Essai — plafond atteint</name>
       <description>Comme Essai, sans la création de fiches</description>
       <actions>
-        <action>can_administrate_sets</action>
         <action>can_quicksearch</action>
         <action>can_batch_import_media</action>
         <action>can_batch_export_metadata</action>
@@ -58756,8 +58757,6 @@
         <action>can_delete_own_sets</action>
         <action>can_view_sets</action>
         <action>can_duplicate_ca_sets</action>
-        <action>can_manage_user_comments</action>
-        <action>can_manage_user_tags</action>
         <action>can_edit_ca_objects</action>
         <action>can_delete_ca_objects</action>
         <action>can_search_ca_objects</action>
@@ -58766,7 +58765,6 @@
         <action>can_export_ca_objects</action>
         <action>can_change_type_ca_objects</action>
         <action>can_batch_edit_ca_objects</action>
-        <action>can_batch_delete_ca_objects</action>
         <action>can_create_ca_object_representations</action>
         <action>can_edit_ca_object_representations</action>
         <action>can_delete_ca_object_representations</action>
@@ -58776,7 +58774,6 @@
         <action>can_export_ca_object_representations</action>
         <action>can_change_type_ca_object_representations</action>
         <action>can_batch_edit_ca_object_representations</action>
-        <action>can_batch_delete_ca_object_representations</action>
         <action>can_create_ca_representation_annotations</action>
         <action>can_edit_ca_representation_annotations</action>
         <action>can_delete_ca_representation_annotations</action>
@@ -58793,7 +58790,6 @@
         <action>can_quickadd_ca_object_lots</action>
         <action>can_change_type_ca_object_lots</action>
         <action>can_batch_edit_ca_object_lots</action>
-        <action>can_batch_delete_ca_object_lots</action>
         <action>can_create_ca_entities</action>
         <action>can_edit_ca_entities</action>
         <action>can_delete_ca_entities</action>
@@ -58804,7 +58800,6 @@
         <action>can_quickadd_ca_entities</action>
         <action>can_change_type_ca_entities</action>
         <action>can_batch_edit_ca_entities</action>
-        <action>can_batch_delete_ca_entities</action>
         <action>can_create_ca_places</action>
         <action>can_edit_ca_places</action>
         <action>can_delete_ca_places</action>
@@ -58815,7 +58810,6 @@
         <action>can_quickadd_ca_places</action>
         <action>can_change_type_ca_places</action>
         <action>can_batch_edit_ca_places</action>
-        <action>can_batch_delete_ca_places</action>
         <action>can_create_ca_occurrences</action>
         <action>can_edit_ca_occurrences</action>
         <action>can_delete_ca_occurrences</action>
@@ -58826,7 +58820,6 @@
         <action>can_quickadd_ca_occurrences</action>
         <action>can_change_type_ca_occurrences</action>
         <action>can_batch_edit_ca_occurrences</action>
-        <action>can_batch_delete_ca_occurrences</action>
         <action>can_create_ca_collections</action>
         <action>can_edit_ca_collections</action>
         <action>can_delete_ca_collections</action>
@@ -58837,7 +58830,6 @@
         <action>can_quickadd_ca_collections</action>
         <action>can_change_type_ca_collections</action>
         <action>can_batch_edit_ca_collections</action>
-        <action>can_batch_delete_ca_collections</action>
         <action>can_create_ca_storage_locations</action>
         <action>can_edit_ca_storage_locations</action>
         <action>can_delete_ca_storage_locations</action>
@@ -58848,7 +58840,6 @@
         <action>can_quickadd_ca_storage_locations</action>
         <action>can_change_type_ca_storage_locations</action>
         <action>can_batch_edit_ca_storage_locations</action>
-        <action>can_batch_delete_ca_storage_locations</action>
         <action>can_create_ca_loans</action>
         <action>can_edit_ca_loans</action>
         <action>can_delete_ca_loans</action>
@@ -58859,18 +58850,13 @@
         <action>can_quickadd_ca_loans</action>
         <action>can_change_type_ca_loans</action>
         <action>can_batch_edit_ca_loans</action>
-        <action>can_batch_delete_ca_loans</action>
-        <action>can_create_ca_lists</action>
         <action>can_edit_ca_lists</action>
         <action>can_edit_system_lists</action>
-        <action>can_delete_ca_lists</action>
-        <action>can_delete_system_lists</action>
         <action>can_duplicate_ca_lists</action>
         <action>can_duplicate_ca_list_items</action>
         <action>can_export_ca_list_items</action>
         <action>can_change_type_ca_list_items</action>
         <action>can_batch_edit_ca_list_items</action>
-        <action>can_batch_delete_ca_list_items</action>
         <action>can_use_json_find_service</action>
         <action>can_use_json_item_service</action>
         <action>can_use_json_model_service</action>
@@ -58879,7 +58865,6 @@
         <action>can_use_iteminfo_service</action>
         <action>can_use_search_service</action>
         <action>can_use_usercontent_service</action>
-        <action>can_use_accesscontrol_service</action>
         <action>can_download_media</action>
         <action>can_share_via_email</action>
         <action>can_share_via_facebook</action>
@@ -58889,7 +58874,6 @@
         <action>can_use_statistics_viewer_plugin</action>
         <action>can_use_adv_search_form_widget</action>
         <action>can_use_counts_widget</action>
-        <action>can_use_last_logins_widget</action>
         <action>can_edit_message</action>
         <action>can_use_recent_changes_widget</action>
         <action>can_use_recent_comment_widget</action>
@@ -58911,6 +58895,25 @@
         <action>can_use_records_by_status_widget_ca_object_representations</action>
         <action>can_use_records_by_status_widget_ca_object_lots</action>
         <action>can_use_track_processing_widget</action>
+        <action>can_use_about_drawing_search_service</action>
+        <action>can_view_state_machines</action>
+        <action>can_decide_state_machines</action>
+        <action>can_use_document_templates</action>
+        <action>can_use_tracking_views</action>
+        <action>can_dispatch_sets</action>
+        <action>can_use_record_chains</action>
+        <action>can_use_book_editor_plugin</action>
+        <action>can_see_period_conflicts</action>
+        <action>can_check_returns</action>
+        <action>can_use_notifications_widget</action>
+        <action>can_create_contenants</action>
+        <action>can_fill_contenants</action>
+        <action>can_view_occupation</action>
+        <action>can_use_archives_plugin</action>
+        <action>can_view_archeologie</action>
+        <action>can_view_entrees</action>
+        <action>can_use_exploration</action>
+        <action>can_use_exemplaires_tools</action>
       </actions>
       <typeLevelAccessControl>
         <permission table="ca_occurrences" type="incident" access="none"/>
@@ -58920,12 +58923,6 @@
       <name>Cataloguers</name>
       <description>Confers actions needed by those editing catalogue entries</description>
       <actions>
-        <action>can_view_logs</action>
-        <action>can_manage_system_search_forms</action>
-        <action>can_manage_system_bundle_displays</action>
-        <action>can_administrate_sets</action>
-        <action>can_use_plugin_tools</action>
-        <action>can_manage_clients</action>
         <action>can_do_library_checkin</action>
         <action>can_do_library_checkout</action>
         <action>can_quicksearch</action>
@@ -58949,8 +58946,6 @@
         <action>can_delete_own_sets</action>
         <action>can_view_sets</action>
         <action>can_duplicate_ca_sets</action>
-        <action>can_manage_user_comments</action>
-        <action>can_manage_user_tags</action>
         <action>can_create_ca_objects</action>
         <action>can_edit_ca_objects</action>
         <action>can_delete_ca_objects</action>
@@ -58971,7 +58966,6 @@
         <action>can_change_type_ca_object_representations</action>
         <action>can_change_acl_ca_object_representations</action>
         <action>can_batch_edit_ca_object_representations</action>
-        <action>can_batch_delete_ca_object_representations</action>
         <action>can_view_change_log_ca_object_representations</action>
         <action>can_create_ca_representation_annotations</action>
         <action>can_edit_ca_representation_annotations</action>
@@ -58992,7 +58986,6 @@
         <action>can_change_type_ca_object_lots</action>
         <action>can_change_acl_ca_object_lots</action>
         <action>can_batch_edit_ca_object_lots</action>
-        <action>can_batch_delete_ca_object_lots</action>
         <action>can_view_change_log_ca_object_lots</action>
         <action>can_create_ca_entities</action>
         <action>can_edit_ca_entities</action>
@@ -59005,7 +58998,6 @@
         <action>can_change_type_ca_entities</action>
         <action>can_change_acl_ca_entities</action>
         <action>can_batch_edit_ca_entities</action>
-        <action>can_batch_delete_ca_entities</action>
         <action>can_view_change_log_ca_entities</action>
         <action>can_create_ca_places</action>
         <action>can_edit_ca_places</action>
@@ -59018,7 +59010,6 @@
         <action>can_change_type_ca_places</action>
         <action>can_change_acl_ca_places</action>
         <action>can_batch_edit_ca_places</action>
-        <action>can_batch_delete_ca_places</action>
         <action>can_view_change_log_ca_places</action>
         <action>can_create_ca_occurrences</action>
         <action>can_edit_ca_occurrences</action>
@@ -59031,7 +59022,6 @@
         <action>can_change_type_ca_occurrences</action>
         <action>can_change_acl_ca_occurrences</action>
         <action>can_batch_edit_ca_occurrences</action>
-        <action>can_batch_delete_ca_occurrences</action>
         <action>can_view_change_log_ca_occurrences</action>
         <action>can_create_ca_collections</action>
         <action>can_edit_ca_collections</action>
@@ -59044,7 +59034,6 @@
         <action>can_change_type_ca_collections</action>
         <action>can_change_acl_ca_collections</action>
         <action>can_batch_edit_ca_collections</action>
-        <action>can_batch_delete_ca_collections</action>
         <action>can_view_change_log_ca_collections</action>
         <action>can_create_ca_storage_locations</action>
         <action>can_edit_ca_storage_locations</action>
@@ -59057,7 +59046,6 @@
         <action>can_change_type_ca_storage_locations</action>
         <action>can_change_acl_ca_storage_locations</action>
         <action>can_batch_edit_ca_storage_locations</action>
-        <action>can_batch_delete_ca_storage_locations</action>
         <action>can_view_change_log_ca_storage_locations</action>
         <action>can_create_ca_loans</action>
         <action>can_edit_ca_loans</action>
@@ -59070,22 +59058,15 @@
         <action>can_change_type_ca_loans</action>
         <action>can_change_acl_ca_loans</action>
         <action>can_batch_edit_ca_loans</action>
-        <action>can_batch_delete_ca_loans</action>
         <action>can_view_change_log_ca_loans</action>
-        <action>can_create_ca_lists</action>
         <action>can_edit_ca_lists</action>
         <action>can_edit_system_lists</action>
-        <action>can_delete_ca_lists</action>
-        <action>can_delete_system_lists</action>
         <action>can_duplicate_ca_lists</action>
         <action>can_duplicate_ca_list_items</action>
         <action>can_export_ca_lists</action>
         <action>can_export_ca_list_items</action>
         <action>can_change_type_ca_list_items</action>
-        <action>can_change_acl_ca_lists</action>
-        <action>can_change_acl_ca_list_items</action>
         <action>can_batch_edit_ca_list_items</action>
-        <action>can_batch_delete_ca_list_items</action>
         <action>can_use_json_find_service</action>
         <action>can_use_json_item_service</action>
         <action>can_use_json_model_service</action>
@@ -59094,7 +59075,6 @@
         <action>can_use_iteminfo_service</action>
         <action>can_use_search_service</action>
         <action>can_use_usercontent_service</action>
-        <action>can_use_accesscontrol_service</action>
         <action>can_download_media</action>
         <action>can_share_via_email</action>
         <action>can_share_via_facebook</action>
@@ -59108,7 +59088,6 @@
         <action>can_use_statistics_viewer_plugin</action>
         <action>can_use_adv_search_form_widget</action>
         <action>can_use_counts_widget</action>
-        <action>can_use_last_logins_widget</action>
         <action>can_edit_message</action>
         <action>can_use_recent_changes_widget</action>
         <action>can_use_recent_comment_widget</action>
