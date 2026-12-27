@@ -759,6 +759,22 @@
             </label>
           </labels>
         </item>
+        <item idno="livre_ancien" enabled="1" default="0" access="1" value="livre_ancien" rank="64">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Livre ancien ou précieux</name_singular>
+              <name_plural>Livre ancien ou précieux</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="manuscrit" enabled="1" default="0" access="1" value="manuscrit" rank="65">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Manuscrit</name_singular>
+              <name_plural>Manuscrit</name_plural>
+            </label>
+          </labels>
+        </item>
       </items>
     </list>
     <list code="object_sources" hierarchical="1" system="0" vocabulary="0">
@@ -11455,6 +11471,242 @@
         </label>
       </labels>
     </list>
+    <list code="bib_reliure_materiaux" hierarchical="0" system="0" vocabulary="0" defaultSort="1">
+      <labels>
+        <label locale="fr_FR">
+          <name>Reliure : matériaux</name>
+        </label>
+      </labels>
+      <items>
+        <item idno="veau" enabled="1" default="0" access="1" value="veau" rank="1">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Veau</name_singular>
+              <name_plural>Veau</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="maroquin" enabled="1" default="0" access="1" value="maroquin" rank="2">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Maroquin</name_singular>
+              <name_plural>Maroquin</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="basane" enabled="1" default="0" access="1" value="basane" rank="3">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Basane</name_singular>
+              <name_plural>Basane</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="chagrin" enabled="1" default="0" access="1" value="chagrin" rank="4">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Chagrin</name_singular>
+              <name_plural>Chagrin</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="velin" enabled="1" default="0" access="1" value="velin" rank="5">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Vélin</name_singular>
+              <name_plural>Vélin</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="parchemin" enabled="1" default="0" access="1" value="parchemin" rank="6">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Parchemin</name_singular>
+              <name_plural>Parchemin</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="toile" enabled="1" default="0" access="1" value="toile" rank="7">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Toile</name_singular>
+              <name_plural>Toile</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="papier" enabled="1" default="0" access="1" value="papier" rank="8">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Papier</name_singular>
+              <name_plural>Papier</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="cartonnage" enabled="1" default="0" access="1" value="cartonnage" rank="9">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Cartonnage</name_singular>
+              <name_plural>Cartonnage</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="autre" enabled="1" default="0" access="1" value="autre" rank="10">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Autre</name_singular>
+              <name_plural>Autre</name_plural>
+            </label>
+          </labels>
+        </item>
+      </items>
+    </list>
+    <list code="bib_types_marque" hierarchical="0" system="0" vocabulary="0" defaultSort="1">
+      <labels>
+        <label locale="fr_FR">
+          <name>Provenance : types de marque</name>
+        </label>
+      </labels>
+      <items>
+        <item idno="ex_libris" enabled="1" default="0" access="1" value="ex_libris" rank="1">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Ex-libris</name_singular>
+              <name_plural>Ex-libris</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="ex_dono" enabled="1" default="0" access="1" value="ex_dono" rank="2">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Ex-dono</name_singular>
+              <name_plural>Ex-dono</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="cachet" enabled="1" default="0" access="1" value="cachet" rank="3">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Cachet</name_singular>
+              <name_plural>Cachet</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="armoiries" enabled="1" default="0" access="1" value="armoiries" rank="4">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Armoiries</name_singular>
+              <name_plural>Armoiries</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="annotation" enabled="1" default="0" access="1" value="annotation" rank="5">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Annotation manuscrite</name_singular>
+              <name_plural>Annotation manuscrite</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="etiquette" enabled="1" default="0" access="1" value="etiquette" rank="6">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Étiquette</name_singular>
+              <name_plural>Étiquette</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="autre" enabled="1" default="0" access="1" value="autre" rank="7">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Autre</name_singular>
+              <name_plural>Autre</name_plural>
+            </label>
+          </labels>
+        </item>
+      </items>
+    </list>
+    <list code="bib_repertoires_liste" hierarchical="0" system="0" vocabulary="0" defaultSort="1">
+      <labels>
+        <label locale="fr_FR">
+          <name>Répertoires bibliographiques</name>
+        </label>
+      </labels>
+      <items>
+        <item idno="istc" enabled="1" default="0" access="1" value="istc" rank="1">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>ISTC</name_singular>
+              <name_plural>ISTC</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="gw" enabled="1" default="0" access="1" value="gw" rank="2">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>GW</name_singular>
+              <name_plural>GW</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="ustc" enabled="1" default="0" access="1" value="ustc" rank="3">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>USTC</name_singular>
+              <name_plural>USTC</name_plural>
+            </label>
+          </labels>
+        </item>
+      </items>
+    </list>
+    <list code="bib_supports" hierarchical="0" system="0" vocabulary="0" defaultSort="1">
+      <labels>
+        <label locale="fr_FR">
+          <name>Manuscrit : supports</name>
+        </label>
+      </labels>
+      <items>
+        <item idno="parchemin" enabled="1" default="0" access="1" value="parchemin" rank="1">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Parchemin</name_singular>
+              <name_plural>Parchemin</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="papier" enabled="1" default="0" access="1" value="papier" rank="2">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Papier</name_singular>
+              <name_plural>Papier</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="papyrus" enabled="1" default="0" access="1" value="papyrus" rank="3">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Papyrus</name_singular>
+              <name_plural>Papyrus</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="mixte" enabled="1" default="0" access="1" value="mixte" rank="4">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Mixte</name_singular>
+              <name_plural>Mixte</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="autre" enabled="1" default="0" access="1" value="autre" rank="5">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Autre</name_singular>
+              <name_plural>Autre</name_plural>
+            </label>
+          </labels>
+        </item>
+      </items>
+    </list>
   </lists>
   <elementSets>
     <metadataElement code="set_description" datatype="Text">
@@ -15085,6 +15337,7 @@
       </labels>
       <settings>
         <setting name="doesNotTakeLocale">1</setting>
+        <setting name="lineBreakAfterNumberOfElements">3</setting>
       </settings>
       <elements>
         <metadataElement code="circumference" datatype="Length">
@@ -15106,6 +15359,14 @@
             <setting name="canBeUsedInSort">1</setting>
             <setting name="canBeUsedInSearchForm">1</setting>
             <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="dimensions_depth" datatype="Length">
@@ -15122,6 +15383,19 @@
           <settings>
             <setting name="fieldWidth">10</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="doesNotTakeLocale">1</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="requireValue">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="dimensions_height" datatype="Length">
@@ -15138,6 +15412,19 @@
           <settings>
             <setting name="fieldWidth">10</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="doesNotTakeLocale">1</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="requireValue">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="dimensions_poids" datatype="Weight">
@@ -15154,6 +15441,14 @@
             <setting name="canBeUsedInSort">1</setting>
             <setting name="canBeUsedInSearchForm">1</setting>
             <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="dimensions_type" datatype="Container">
@@ -15170,6 +15465,15 @@
             <setting name="canBeUsedInSearchForm">1</setting>
             <setting name="canBeUsedInDisplay">1</setting>
             <setting name="lineBreakAfterNumberOfElements">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="readonlyTemplate"/>
+            <setting name="includeSourceData">0</setting>
           </settings>
           <elements>
             <metadataElement code="type_dimensions" datatype="Text">
@@ -15191,6 +15495,21 @@
                 <setting name="canBeUsedInSearchForm">1</setting>
                 <setting name="canBeUsedInDisplay">1</setting>
                 <setting name="displayDelimiter">,</setting>
+                <setting name="regex"/>
+                <setting name="singleValuePerLocale">0</setting>
+                <setting name="allowDuplicateValues">0</setting>
+                <setting name="raiseErrorOnDuplicateValue">0</setting>
+                <setting name="default_text"/>
+                <setting name="canMakePDF">0</setting>
+                <setting name="canMakePDFForValue">0</setting>
+                <setting name="displayTemplate"/>
+                <setting name="isDependentValue">0</setting>
+                <setting name="dependentValueTemplate"/>
+                <setting name="mustBeUnique">0</setting>
+                <setting name="referenceMediaIn"/>
+                <setting name="expandSearchUsingList"/>
+                <setting name="moveArticles">1</setting>
+                <setting name="includeSourceData">0</setting>
               </settings>
             </metadataElement>
           </elements>
@@ -15209,6 +15528,19 @@
           <settings>
             <setting name="fieldWidth">10</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="doesNotTakeLocale">1</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="requireValue">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
       </elements>
@@ -22795,6 +23127,15 @@
             <setting name="minimumAttributeBundlesToDisplay">1</setting>
           </settings>
         </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
       </typeRestrictions>
     </metadataElement>
     <metadataElement code="book_importance" datatype="Text">
@@ -22820,6 +23161,15 @@
         <restriction>
           <table>ca_objects</table>
           <type>dossier_doc</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
           <settings>
             <setting name="minAttributesPerRow">0</setting>
             <setting name="maxAttributesPerRow">1</setting>
@@ -22882,6 +23232,15 @@
             <setting name="minimumAttributeBundlesToDisplay">1</setting>
           </settings>
         </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">99</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
       </typeRestrictions>
     </metadataElement>
     <metadataElement code="editeur_isbd" datatype="Text">
@@ -22898,6 +23257,15 @@
         <restriction>
           <table>ca_objects</table>
           <type>book</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">0</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
           <settings>
             <setting name="minAttributesPerRow">0</setting>
             <setting name="maxAttributesPerRow">1</setting>
@@ -23692,9 +24060,8 @@
         </label>
       </labels>
       <settings>
-        <setting name="doesNotTakeLocale">1</setting>
         <setting name="fieldWidth">60</setting>
-        <setting name="fieldHeight">1</setting>
+        <setting name="doesNotTakeLocale">1</setting>
       </settings>
       <typeRestrictions>
         <restriction>
@@ -23718,6 +24085,15 @@
         <restriction>
           <table>ca_objects</table>
           <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
           <settings>
             <setting name="minAttributesPerRow">0</setting>
             <setting name="maxAttributesPerRow">1</setting>
@@ -23745,6 +24121,31 @@
           <settings>
             <setting name="fieldWidth">30</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_isbn_prix" datatype="Text">
@@ -23756,6 +24157,31 @@
           <settings>
             <setting name="fieldWidth">20</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_isbn_errone" datatype="Text">
@@ -23767,6 +24193,31 @@
           <settings>
             <setting name="fieldWidth">20</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
       </elements>
@@ -23792,6 +24243,15 @@
         <restriction>
           <table>ca_objects</table>
           <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
           <settings>
             <setting name="minAttributesPerRow">0</setting>
             <setting name="maxAttributesPerRow">100</setting>
@@ -23819,6 +24279,31 @@
           <settings>
             <setting name="fieldWidth">8</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_num_bibnat_numero" datatype="Text">
@@ -23830,6 +24315,31 @@
           <settings>
             <setting name="fieldWidth">25</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
       </elements>
@@ -23855,6 +24365,15 @@
         <restriction>
           <table>ca_objects</table>
           <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
           <settings>
             <setting name="minAttributesPerRow">0</setting>
             <setting name="maxAttributesPerRow">100</setting>
@@ -23882,6 +24401,31 @@
           <settings>
             <setting name="fieldWidth">8</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_depot_legal_numero" datatype="Text">
@@ -23893,6 +24437,31 @@
           <settings>
             <setting name="fieldWidth">25</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
       </elements>
@@ -23924,6 +24493,15 @@
             <setting name="minimumAttributeBundlesToDisplay">1</setting>
           </settings>
         </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
       </typeRestrictions>
     </metadataElement>
     <metadataElement code="bib_ean" datatype="Text">
@@ -23933,9 +24511,8 @@
         </label>
       </labels>
       <settings>
-        <setting name="doesNotTakeLocale">1</setting>
         <setting name="fieldWidth">30</setting>
-        <setting name="fieldHeight">1</setting>
+        <setting name="doesNotTakeLocale">1</setting>
       </settings>
       <typeRestrictions>
         <restriction>
@@ -23959,6 +24536,15 @@
         <restriction>
           <table>ca_objects</table>
           <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
           <settings>
             <setting name="minAttributesPerRow">0</setting>
             <setting name="maxAttributesPerRow">100</setting>
@@ -23987,6 +24573,31 @@
           <settings>
             <setting name="fieldWidth">60</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_titre_autre_auteur" datatype="Text">
@@ -23998,6 +24609,31 @@
           <settings>
             <setting name="fieldWidth">60</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_titre_parallele" datatype="Text">
@@ -24009,6 +24645,31 @@
           <settings>
             <setting name="fieldWidth">60</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_resp_premiere" datatype="Text">
@@ -24020,6 +24681,31 @@
           <settings>
             <setting name="fieldWidth">60</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_resp_suivante" datatype="Text">
@@ -24031,6 +24717,31 @@
           <settings>
             <setting name="fieldWidth">60</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_partie_numero" datatype="Text">
@@ -24042,6 +24753,31 @@
           <settings>
             <setting name="fieldWidth">15</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_partie_titre" datatype="Text">
@@ -24053,6 +24789,31 @@
           <settings>
             <setting name="fieldWidth">40</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
       </elements>
@@ -24078,6 +24839,15 @@
         <restriction>
           <table>ca_objects</table>
           <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
           <settings>
             <setting name="minAttributesPerRow">0</setting>
             <setting name="maxAttributesPerRow">1</setting>
@@ -24106,6 +24876,31 @@
           <settings>
             <setting name="fieldWidth">30</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_edition_autre" datatype="Text">
@@ -24117,6 +24912,31 @@
           <settings>
             <setting name="fieldWidth">25</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_edition_resp" datatype="Text">
@@ -24128,6 +24948,31 @@
           <settings>
             <setting name="fieldWidth">60</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
       </elements>
@@ -24153,6 +24998,15 @@
         <restriction>
           <table>ca_objects</table>
           <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
           <settings>
             <setting name="minAttributesPerRow">0</setting>
             <setting name="maxAttributesPerRow">100</setting>
@@ -24181,6 +25035,31 @@
           <settings>
             <setting name="fieldWidth">25</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_adresse_editeur" datatype="Text">
@@ -24192,6 +25071,31 @@
           <settings>
             <setting name="fieldWidth">30</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_adresse_date" datatype="Text">
@@ -24203,6 +25107,31 @@
           <settings>
             <setting name="fieldWidth">15</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_adresse_lieu_impr" datatype="Text">
@@ -24214,6 +25143,31 @@
           <settings>
             <setting name="fieldWidth">25</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_adresse_imprimeur" datatype="Text">
@@ -24225,6 +25179,31 @@
           <settings>
             <setting name="fieldWidth">30</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_adresse_date_impr" datatype="Text">
@@ -24236,6 +25215,31 @@
           <settings>
             <setting name="fieldWidth">15</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
       </elements>
@@ -24261,6 +25265,15 @@
         <restriction>
           <table>ca_objects</table>
           <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
           <settings>
             <setting name="minAttributesPerRow">0</setting>
             <setting name="maxAttributesPerRow">100</setting>
@@ -24288,6 +25301,31 @@
           <settings>
             <setting name="fieldWidth">40</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_collation_accompagnement" datatype="Text">
@@ -24299,6 +25337,31 @@
           <settings>
             <setting name="fieldWidth">40</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
       </elements>
@@ -24324,6 +25387,15 @@
         <restriction>
           <table>ca_objects</table>
           <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
           <settings>
             <setting name="minAttributesPerRow">0</setting>
             <setting name="maxAttributesPerRow">1</setting>
@@ -24352,6 +25424,31 @@
           <settings>
             <setting name="fieldWidth">50</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_collection_sous_coll" datatype="Text">
@@ -24363,6 +25460,31 @@
           <settings>
             <setting name="fieldWidth">50</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_collection_volume" datatype="Text">
@@ -24374,6 +25496,31 @@
           <settings>
             <setting name="fieldWidth">15</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_collection_issn" datatype="Text">
@@ -24385,6 +25532,31 @@
           <settings>
             <setting name="fieldWidth">15</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
       </elements>
@@ -24410,6 +25582,15 @@
         <restriction>
           <table>ca_objects</table>
           <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
           <settings>
             <setting name="minAttributesPerRow">0</setting>
             <setting name="maxAttributesPerRow">100</setting>
@@ -24436,6 +25617,35 @@
           </labels>
           <settings>
             <setting name="render">select</setting>
+            <setting name="listWidth">40</setting>
+            <setting name="listHeight">200px</setting>
+            <setting name="doesNotTakeLocale">1</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="requireValue">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="implicitNullOption">0</setting>
+            <setting name="nullOptionText">Not set</setting>
+            <setting name="useDefaultWhenNull">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="renderInSearchBuilder">1</setting>
+            <setting name="useSingular">0</setting>
+            <setting name="useTextEntryInSearchBuilderWhenListLongerThan">500</setting>
+            <setting name="auto_shrink">0</setting>
+            <setting name="maxColumns">3</setting>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="restrictToTypes"/>
+            <setting name="currentSelectionDisplayFormat"/>
+            <setting name="minimizeExistingValues">0</setting>
+            <setting name="deferHierarchyLoad">0</setting>
+            <setting name="separateDisabledValues">0</setting>
+            <setting name="hideDisabledValues">0</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_langue_originale" datatype="List" list="language_types">
@@ -24446,6 +25656,35 @@
           </labels>
           <settings>
             <setting name="render">select</setting>
+            <setting name="listWidth">40</setting>
+            <setting name="listHeight">200px</setting>
+            <setting name="doesNotTakeLocale">1</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="requireValue">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="implicitNullOption">0</setting>
+            <setting name="nullOptionText">Not set</setting>
+            <setting name="useDefaultWhenNull">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="renderInSearchBuilder">1</setting>
+            <setting name="useSingular">0</setting>
+            <setting name="useTextEntryInSearchBuilderWhenListLongerThan">500</setting>
+            <setting name="auto_shrink">0</setting>
+            <setting name="maxColumns">3</setting>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="restrictToTypes"/>
+            <setting name="currentSelectionDisplayFormat"/>
+            <setting name="minimizeExistingValues">0</setting>
+            <setting name="deferHierarchyLoad">0</setting>
+            <setting name="separateDisabledValues">0</setting>
+            <setting name="hideDisabledValues">0</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
       </elements>
@@ -24477,6 +25716,24 @@
             <setting name="minimumAttributeBundlesToDisplay">1</setting>
           </settings>
         </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>manuscrit</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
       </typeRestrictions>
     </metadataElement>
     <metadataElement code="bib_pays_publication" datatype="List" list="bib_pays">
@@ -24486,7 +25743,6 @@
         </label>
       </labels>
       <settings>
-        <setting name="doesNotTakeLocale">1</setting>
         <setting name="render">select</setting>
       </settings>
       <typeRestrictions>
@@ -24517,6 +25773,15 @@
             <setting name="minimumAttributeBundlesToDisplay">1</setting>
           </settings>
         </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
       </typeRestrictions>
     </metadataElement>
     <metadataElement code="bib_note" datatype="Container">
@@ -24538,6 +25803,35 @@
           </labels>
           <settings>
             <setting name="render">select</setting>
+            <setting name="listWidth">40</setting>
+            <setting name="listHeight">200px</setting>
+            <setting name="doesNotTakeLocale">1</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="requireValue">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="implicitNullOption">0</setting>
+            <setting name="nullOptionText">Not set</setting>
+            <setting name="useDefaultWhenNull">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="renderInSearchBuilder">1</setting>
+            <setting name="useSingular">0</setting>
+            <setting name="useTextEntryInSearchBuilderWhenListLongerThan">500</setting>
+            <setting name="auto_shrink">0</setting>
+            <setting name="maxColumns">3</setting>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="restrictToTypes"/>
+            <setting name="currentSelectionDisplayFormat"/>
+            <setting name="minimizeExistingValues">0</setting>
+            <setting name="deferHierarchyLoad">0</setting>
+            <setting name="separateDisabledValues">0</setting>
+            <setting name="hideDisabledValues">0</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_note_texte" datatype="Text">
@@ -24549,6 +25843,31 @@
           <settings>
             <setting name="fieldWidth">90</setting>
             <setting name="fieldHeight">3</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
       </elements>
@@ -24589,6 +25908,15 @@
             <setting name="minimumAttributeBundlesToDisplay">1</setting>
           </settings>
         </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
       </typeRestrictions>
     </metadataElement>
     <metadataElement code="bib_titre_original" datatype="Text">
@@ -24598,9 +25926,8 @@
         </label>
       </labels>
       <settings>
-        <setting name="doesNotTakeLocale">1</setting>
         <setting name="fieldWidth">90</setting>
-        <setting name="fieldHeight">1</setting>
+        <setting name="doesNotTakeLocale">1</setting>
       </settings>
       <typeRestrictions>
         <restriction>
@@ -24624,6 +25951,15 @@
         <restriction>
           <table>ca_objects</table>
           <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
           <settings>
             <setting name="minAttributesPerRow">0</setting>
             <setting name="maxAttributesPerRow">100</setting>
@@ -24650,6 +25986,35 @@
           </labels>
           <settings>
             <setting name="render">select</setting>
+            <setting name="listWidth">40</setting>
+            <setting name="listHeight">200px</setting>
+            <setting name="doesNotTakeLocale">1</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="requireValue">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="implicitNullOption">0</setting>
+            <setting name="nullOptionText">Not set</setting>
+            <setting name="useDefaultWhenNull">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="renderInSearchBuilder">1</setting>
+            <setting name="useSingular">0</setting>
+            <setting name="useTextEntryInSearchBuilderWhenListLongerThan">500</setting>
+            <setting name="auto_shrink">0</setting>
+            <setting name="maxColumns">3</setting>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="restrictToTypes"/>
+            <setting name="currentSelectionDisplayFormat"/>
+            <setting name="minimizeExistingValues">0</setting>
+            <setting name="deferHierarchyLoad">0</setting>
+            <setting name="separateDisabledValues">0</setting>
+            <setting name="hideDisabledValues">0</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_classification_indice" datatype="Text">
@@ -24661,6 +26026,31 @@
           <settings>
             <setting name="fieldWidth">25</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_classification_edition" datatype="Text">
@@ -24672,6 +26062,31 @@
           <settings>
             <setting name="fieldWidth">12</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
       </elements>
@@ -24697,6 +26112,15 @@
         <restriction>
           <table>ca_objects</table>
           <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
           <settings>
             <setting name="minAttributesPerRow">0</setting>
             <setting name="maxAttributesPerRow">100</setting>
@@ -24724,6 +26148,31 @@
           <settings>
             <setting name="fieldWidth">8</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_origine_agence" datatype="Text">
@@ -24735,6 +26184,31 @@
           <settings>
             <setting name="fieldWidth">25</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_origine_date" datatype="Text">
@@ -24746,6 +26220,31 @@
           <settings>
             <setting name="fieldWidth">12</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
         <metadataElement code="bib_origine_regles" datatype="Text">
@@ -24757,6 +26256,31 @@
           <settings>
             <setting name="fieldWidth">15</setting>
             <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
           </settings>
         </metadataElement>
       </elements>
@@ -24782,6 +26306,15 @@
         <restriction>
           <table>ca_objects</table>
           <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
           <settings>
             <setting name="minAttributesPerRow">0</setting>
             <setting name="maxAttributesPerRow">100</setting>
@@ -24891,13 +26424,29 @@
       </labels>
       <settings>
         <setting name="doesNotTakeLocale">1</setting>
-        <setting name="fieldWidth">40</setting>
-        <setting name="fieldHeight">1</setting>
       </settings>
       <typeRestrictions>
         <restriction>
           <table>ca_objects</table>
           <type>exemplaire</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>manuscrit</type>
           <settings>
             <setting name="minAttributesPerRow">0</setting>
             <setting name="maxAttributesPerRow">1</setting>
@@ -24951,6 +26500,24 @@
         <restriction>
           <table>ca_objects</table>
           <type>exemplaire</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>manuscrit</type>
           <settings>
             <setting name="minAttributesPerRow">0</setting>
             <setting name="maxAttributesPerRow">1</setting>
@@ -25033,9 +26600,9 @@
         </label>
       </labels>
       <settings>
-        <setting name="usewysiwygeditor">1</setting>
         <setting name="fieldWidth">90</setting>
         <setting name="fieldHeight">6</setting>
+        <setting name="usewysiwygeditor">1</setting>
       </settings>
       <typeRestrictions>
         <restriction>
@@ -25059,6 +26626,15 @@
         <restriction>
           <table>ca_objects</table>
           <type>video</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
           <settings>
             <setting name="minAttributesPerRow">0</setting>
             <setting name="maxAttributesPerRow">1</setting>
@@ -39391,6 +40967,697 @@
         </restriction>
       </typeRestrictions>
     </metadataElement>
+    <metadataElement code="bib_reliure" datatype="Container">
+      <labels>
+        <label locale="fr_FR">
+          <name>Reliure</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="lineBreakAfterNumberOfElements">3</setting>
+      </settings>
+      <elements>
+        <metadataElement code="bib_reliure_relieur" datatype="Entities">
+          <labels>
+            <label locale="fr_FR">
+              <name>Relieur</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="requireValue">1</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="fieldWidth">40</setting>
+            <setting name="doesNotTakeLocale">1</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="restrictToTypes"/>
+            <setting name="includeSourceData">0</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_reliure_date" datatype="DateRange">
+          <labels>
+            <label locale="fr_FR">
+              <name>Date</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">20</setting>
+            <setting name="dateFormat"/>
+            <setting name="dateRangeBoundaries"/>
+            <setting name="doesNotTakeLocale">1</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="useDatePicker">0</setting>
+            <setting name="datePickerDateFormat">yy-mm-dd</setting>
+            <setting name="mustNotBeBlank">0</setting>
+            <setting name="isLifespan">0</setting>
+            <setting name="default_text"/>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">,</setting>
+            <setting name="includeSourceData">0</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_reliure_materiau" datatype="List" list="bib_reliure_materiaux">
+          <labels>
+            <label locale="fr_FR">
+              <name>Matériau</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="render">select</setting>
+            <setting name="listWidth">40</setting>
+            <setting name="listHeight">200px</setting>
+            <setting name="doesNotTakeLocale">1</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="requireValue">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="implicitNullOption">0</setting>
+            <setting name="nullOptionText">Not set</setting>
+            <setting name="useDefaultWhenNull">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="renderInSearchBuilder">1</setting>
+            <setting name="useSingular">0</setting>
+            <setting name="useTextEntryInSearchBuilderWhenListLongerThan">500</setting>
+            <setting name="auto_shrink">0</setting>
+            <setting name="maxColumns">3</setting>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="restrictToTypes"/>
+            <setting name="currentSelectionDisplayFormat"/>
+            <setting name="minimizeExistingValues">0</setting>
+            <setting name="deferHierarchyLoad">0</setting>
+            <setting name="separateDisabledValues">0</setting>
+            <setting name="hideDisabledValues">0</setting>
+            <setting name="includeSourceData">0</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_reliure_decor" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Décor</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">45</setting>
+            <setting name="fieldHeight">2</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_reliure_note" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Note</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">45</setting>
+            <setting name="fieldHeight">2</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
+          </settings>
+        </metadataElement>
+      </elements>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">0</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>manuscrit</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">0</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_provenance" datatype="Container">
+      <labels>
+        <label locale="fr_FR">
+          <name>Provenance</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="lineBreakAfterNumberOfElements">3</setting>
+      </settings>
+      <elements>
+        <metadataElement code="bib_prov_possesseur" datatype="Entities">
+          <labels>
+            <label locale="fr_FR">
+              <name>Ancien possesseur</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="requireValue">1</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="fieldWidth">40</setting>
+            <setting name="doesNotTakeLocale">1</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="restrictToTypes"/>
+            <setting name="includeSourceData">0</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_prov_dates" datatype="DateRange">
+          <labels>
+            <label locale="fr_FR">
+              <name>Dates de possession</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">20</setting>
+            <setting name="dateFormat"/>
+            <setting name="dateRangeBoundaries"/>
+            <setting name="doesNotTakeLocale">1</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="useDatePicker">0</setting>
+            <setting name="datePickerDateFormat">yy-mm-dd</setting>
+            <setting name="mustNotBeBlank">0</setting>
+            <setting name="isLifespan">0</setting>
+            <setting name="default_text"/>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">,</setting>
+            <setting name="includeSourceData">0</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_prov_marque" datatype="List" list="bib_types_marque">
+          <labels>
+            <label locale="fr_FR">
+              <name>Type de marque</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="render">select</setting>
+            <setting name="listWidth">40</setting>
+            <setting name="listHeight">200px</setting>
+            <setting name="doesNotTakeLocale">1</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="requireValue">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="implicitNullOption">0</setting>
+            <setting name="nullOptionText">Not set</setting>
+            <setting name="useDefaultWhenNull">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="renderInSearchBuilder">1</setting>
+            <setting name="useSingular">0</setting>
+            <setting name="useTextEntryInSearchBuilderWhenListLongerThan">500</setting>
+            <setting name="auto_shrink">0</setting>
+            <setting name="maxColumns">3</setting>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="restrictToTypes"/>
+            <setting name="currentSelectionDisplayFormat"/>
+            <setting name="minimizeExistingValues">0</setting>
+            <setting name="deferHierarchyLoad">0</setting>
+            <setting name="separateDisabledValues">0</setting>
+            <setting name="hideDisabledValues">0</setting>
+            <setting name="includeSourceData">0</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_prov_note" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Note</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">70</setting>
+            <setting name="fieldHeight">2</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
+          </settings>
+        </metadataElement>
+      </elements>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">0</setting>
+          </settings>
+        </restriction>
+        <restriction>
+          <table>ca_objects</table>
+          <type>manuscrit</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">0</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="bib_repertoires" datatype="Container">
+      <labels>
+        <label locale="fr_FR">
+          <name>Répertoires</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="lineBreakAfterNumberOfElements">3</setting>
+      </settings>
+      <elements>
+        <metadataElement code="bib_rep_nom" datatype="List" list="bib_repertoires_liste">
+          <labels>
+            <label locale="fr_FR">
+              <name>Répertoire</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="render">select</setting>
+            <setting name="listWidth">40</setting>
+            <setting name="listHeight">200px</setting>
+            <setting name="doesNotTakeLocale">1</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="requireValue">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="implicitNullOption">0</setting>
+            <setting name="nullOptionText">Not set</setting>
+            <setting name="useDefaultWhenNull">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="renderInSearchBuilder">1</setting>
+            <setting name="useSingular">0</setting>
+            <setting name="useTextEntryInSearchBuilderWhenListLongerThan">500</setting>
+            <setting name="auto_shrink">0</setting>
+            <setting name="maxColumns">3</setting>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="restrictToTypes"/>
+            <setting name="currentSelectionDisplayFormat"/>
+            <setting name="minimizeExistingValues">0</setting>
+            <setting name="deferHierarchyLoad">0</setting>
+            <setting name="separateDisabledValues">0</setting>
+            <setting name="hideDisabledValues">0</setting>
+            <setting name="includeSourceData">0</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_rep_numero" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Numéro</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">20</setting>
+            <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="bib_rep_lien" datatype="Url">
+          <labels>
+            <label locale="fr_FR">
+              <name>Lien</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">65535</setting>
+            <setting name="regex"/>
+            <setting name="fieldWidth">40</setting>
+            <setting name="fieldHeight">1</setting>
+            <setting name="doesNotTakeLocale">1</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="requireValue">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="includeSourceData">0</setting>
+          </settings>
+        </metadataElement>
+      </elements>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>livre_ancien</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">0</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="ms_date" datatype="DateRange">
+      <labels>
+        <label locale="fr_FR">
+          <name>Date du manuscrit</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="fieldWidth">30</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>manuscrit</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="ms_lieu_copie" datatype="Text">
+      <labels>
+        <label locale="fr_FR">
+          <name>Lieu de copie</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="fieldWidth">60</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>manuscrit</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="ms_support" datatype="List" list="bib_supports">
+      <labels>
+        <label locale="fr_FR">
+          <name>Support</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="render">select</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>manuscrit</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="ms_ecriture" datatype="Text">
+      <labels>
+        <label locale="fr_FR">
+          <name>Écriture</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="fieldWidth">60</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>manuscrit</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="ms_contenu" datatype="Container">
+      <labels>
+        <label locale="fr_FR">
+          <name>Contenu</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="lineBreakAfterNumberOfElements">3</setting>
+      </settings>
+      <elements>
+        <metadataElement code="ms_contenu_feuillets" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Feuillets</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">14</setting>
+            <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="ms_contenu_auteur" datatype="Entities">
+          <labels>
+            <label locale="fr_FR">
+              <name>Auteur</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="requireValue">1</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="fieldWidth">40</setting>
+            <setting name="doesNotTakeLocale">1</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="restrictToTypes"/>
+            <setting name="includeSourceData">0</setting>
+          </settings>
+        </metadataElement>
+        <metadataElement code="ms_contenu_titre" datatype="Text">
+          <labels>
+            <label locale="fr_FR">
+              <name>Titre</name>
+            </label>
+          </labels>
+          <settings>
+            <setting name="fieldWidth">50</setting>
+            <setting name="fieldHeight">1</setting>
+            <setting name="minChars">0</setting>
+            <setting name="maxChars">16777216</setting>
+            <setting name="regex"/>
+            <setting name="usewysiwygeditor">0</setting>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="canBeUsedInSort">1</setting>
+            <setting name="suggestExistingValues">0</setting>
+            <setting name="suggestExistingValueSort">value</setting>
+            <setting name="default_text"/>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="isDependentValue">0</setting>
+            <setting name="dependentValueTemplate"/>
+            <setting name="mustBeUnique">0</setting>
+            <setting name="referenceMediaIn"/>
+            <setting name="expandSearchUsingList"/>
+            <setting name="moveArticles">1</setting>
+            <setting name="includeSourceData">0</setting>
+          </settings>
+        </metadataElement>
+      </elements>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_objects</table>
+          <type>manuscrit</type>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">100</setting>
+            <setting name="minimumAttributeBundlesToDisplay">0</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
   </elementSets>
   <userInterfaces>
     <userInterface code="loan_cataloguers_ui" type="ca_loans">
@@ -51074,14 +53341,14 @@
         </screen>
       </screens>
     </userInterface>
-    <userInterface code="book_object_editor" type="ca_objects" typeRestrictions="book,audio,video,dossier_doc" includeSubtypes="0">
+    <userInterface code="book_object_editor" type="ca_objects" typeRestrictions="book,audio,video,dossier_doc,livre_ancien" includeSubtypes="0">
       <labels>
         <label locale="fr_FR">
           <name>Livres – simplifié</name>
         </label>
       </labels>
       <screens>
-        <screen idno="screen_36_0" default="0" typeRestrictions="audio,book,video" includeSubtypes="0">
+        <screen idno="screen_36_0" default="0" typeRestrictions="audio,book,video,livre_ancien" includeSubtypes="0">
           <labels>
             <label locale="fr_FR">
               <name>Identification</name>
@@ -51228,6 +53495,27 @@
             </placement>
           </bundlePlacements>
         </screen>
+        <screen idno="precieux" default="0" typeRestrictions="livre_ancien" includeSubtypes="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Exemplaire précieux</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="bib_cote">
+              <bundle>ca_objects.bib_cote</bundle>
+            </placement>
+            <placement code="ca_storage_locations">
+              <bundle>ca_storage_locations</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Emplacement</setting>
+              </settings>
+            </placement>
+            <placement code="bib_etat_materiel">
+              <bundle>ca_objects.bib_etat_materiel</bundle>
+            </placement>
+          </bundlePlacements>
+        </screen>
         <screen idno="dossier_doc" default="0" typeRestrictions="dossier_doc" includeSubtypes="0">
           <labels>
             <label locale="fr_FR">
@@ -51287,7 +53575,7 @@
             </placement>
           </bundlePlacements>
         </screen>
-        <screen idno="screen_36_3" default="0" typeRestrictions="audio,book,video" includeSubtypes="0">
+        <screen idno="screen_36_3" default="0" typeRestrictions="audio,book,video,livre_ancien" includeSubtypes="0">
           <labels>
             <label locale="fr_FR">
               <name>Notes et liens</name>
@@ -51395,7 +53683,7 @@
         </screen>
       </screens>
     </userInterface>
-    <userInterface code="book_object_avance_editor" type="ca_objects" typeRestrictions="audio,book,video" includeSubtypes="0">
+    <userInterface code="book_object_avance_editor" type="ca_objects" typeRestrictions="audio,book,video,livre_ancien" includeSubtypes="0">
       <labels>
         <label locale="fr_FR">
           <name>Livres – avancé</name>
@@ -51662,6 +53950,39 @@
           <bundlePlacements>
             <placement code="ca_object_representations">
               <bundle>ca_object_representations</bundle>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="exemplaire_precieux" default="0" typeRestrictions="livre_ancien" includeSubtypes="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Exemplaire, reliure, provenance</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="bib_cote">
+              <bundle>ca_objects.bib_cote</bundle>
+            </placement>
+            <placement code="ca_storage_locations">
+              <bundle>ca_storage_locations</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Emplacement</setting>
+              </settings>
+            </placement>
+            <placement code="bib_etat_materiel">
+              <bundle>ca_objects.bib_etat_materiel</bundle>
+            </placement>
+            <placement code="dimensions">
+              <bundle>ca_objects.dimensions</bundle>
+            </placement>
+            <placement code="bib_reliure">
+              <bundle>ca_objects.bib_reliure</bundle>
+            </placement>
+            <placement code="bib_provenance">
+              <bundle>ca_objects.bib_provenance</bundle>
+            </placement>
+            <placement code="bib_repertoires">
+              <bundle>ca_objects.bib_repertoires</bundle>
             </placement>
           </bundlePlacements>
         </screen>
@@ -55371,6 +57692,210 @@
         </screen>
       </screens>
     </userInterface>
+    <userInterface code="manuscrit_editor" type="ca_objects" typeRestrictions="manuscrit" includeSubtypes="0">
+      <labels>
+        <label locale="fr_FR">
+          <name>Manuscrit</name>
+        </label>
+      </labels>
+      <screens>
+        <screen idno="ms_identification" default="1">
+          <labels>
+            <label locale="fr_FR">
+              <name>Identification</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="idno">
+              <bundle>idno</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Numéro</setting>
+              </settings>
+            </placement>
+            <placement code="preferred_labels">
+              <bundle>preferred_labels</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Titre</setting>
+              </settings>
+            </placement>
+            <placement code="bib_cote">
+              <bundle>ca_objects.bib_cote</bundle>
+            </placement>
+            <placement code="ms_date">
+              <bundle>ca_objects.ms_date</bundle>
+            </placement>
+            <placement code="bib_langue">
+              <bundle>ca_objects.bib_langue</bundle>
+            </placement>
+            <placement code="ms_support">
+              <bundle>ca_objects.ms_support</bundle>
+            </placement>
+            <placement code="ca_storage_locations">
+              <bundle>ca_storage_locations</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Emplacement</setting>
+              </settings>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="ms_medias" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Médias</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="ca_object_representations">
+              <bundle>ca_object_representations</bundle>
+            </placement>
+          </bundlePlacements>
+        </screen>
+      </screens>
+    </userInterface>
+    <userInterface code="manuscrit_avance_editor" type="ca_objects" typeRestrictions="manuscrit" includeSubtypes="0">
+      <labels>
+        <label locale="fr_FR">
+          <name>Manuscrit (avancé)</name>
+        </label>
+      </labels>
+      <screens>
+        <screen idno="msa_identification" default="1">
+          <labels>
+            <label locale="fr_FR">
+              <name>Identification</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="idno">
+              <bundle>idno</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Numéro</setting>
+              </settings>
+            </placement>
+            <placement code="preferred_labels">
+              <bundle>preferred_labels</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Titre</setting>
+              </settings>
+            </placement>
+            <placement code="nonpreferred_labels">
+              <bundle>nonpreferred_labels</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Autres titres</setting>
+              </settings>
+            </placement>
+            <placement code="bib_cote">
+              <bundle>ca_objects.bib_cote</bundle>
+            </placement>
+            <placement code="ca_entities">
+              <bundle>ca_entities</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Responsabilités (auteur, copiste, enlumineur)</setting>
+              </settings>
+            </placement>
+            <placement code="ms_date">
+              <bundle>ca_objects.ms_date</bundle>
+            </placement>
+            <placement code="ms_lieu_copie">
+              <bundle>ca_objects.ms_lieu_copie</bundle>
+            </placement>
+            <placement code="bib_langue">
+              <bundle>ca_objects.bib_langue</bundle>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="msa_description" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Description</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="ms_support">
+              <bundle>ca_objects.ms_support</bundle>
+            </placement>
+            <placement code="ms_ecriture">
+              <bundle>ca_objects.ms_ecriture</bundle>
+            </placement>
+            <placement code="dimensions">
+              <bundle>ca_objects.dimensions</bundle>
+            </placement>
+            <placement code="description">
+              <bundle>ca_objects.description</bundle>
+            </placement>
+            <placement code="ms_contenu">
+              <bundle>ca_objects.ms_contenu</bundle>
+            </placement>
+            <placement code="note">
+              <bundle>ca_objects.note</bundle>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="msa_reliure_provenance" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Reliure, provenance, conservation</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="bib_reliure">
+              <bundle>ca_objects.bib_reliure</bundle>
+            </placement>
+            <placement code="bib_provenance">
+              <bundle>ca_objects.bib_provenance</bundle>
+            </placement>
+            <placement code="bib_etat_materiel">
+              <bundle>ca_objects.bib_etat_materiel</bundle>
+            </placement>
+            <placement code="ca_storage_locations">
+              <bundle>ca_storage_locations</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Emplacement</setting>
+              </settings>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="msa_relations" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Relations</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="ca_objects">
+              <bundle>ca_objects</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Fiches liées</setting>
+              </settings>
+            </placement>
+            <placement code="ca_occurrences">
+              <bundle>ca_occurrences</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Événements</setting>
+              </settings>
+            </placement>
+            <placement code="ca_places">
+              <bundle>ca_places</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Lieux</setting>
+              </settings>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="msa_medias" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Médias</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="ca_object_representations">
+              <bundle>ca_object_representations</bundle>
+            </placement>
+          </bundlePlacements>
+        </screen>
+      </screens>
+    </userInterface>
   </userInterfaces>
   <relationshipTypes>
     <relationshipTable name="ca_representation_annotations_x_entities">
@@ -56316,6 +58841,14 @@
             <label locale="fr_FR">
               <typename>a pour garant</typename>
               <typename_reverse>est garant pour</typename_reverse>
+            </label>
+          </labels>
+        </type>
+        <type code="ancien_proprietaire" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <typename>a pour ancien propriétaire</typename>
+              <typename_reverse>est l'ancien propriétaire de</typename_reverse>
             </label>
           </labels>
         </type>
@@ -58547,6 +61080,8 @@
         <action>can_view_entrees</action>
         <action>can_view_occupation</action>
         <action>can_view_state_machines</action>
+        <action>can_view_consultations</action>
+        <action>can_manage_consultations</action>
       </actions>
       <typeLevelAccessControl>
         <permission table="ca_occurrences" type="incident" access="edit"/>
@@ -58745,6 +61280,8 @@
         <action>can_view_entrees</action>
         <action>can_use_exploration</action>
         <action>can_use_exemplaires_tools</action>
+        <action>can_view_consultations</action>
+        <action>can_manage_consultations</action>
       </actions>
       <typeLevelAccessControl>
         <permission table="ca_occurrences" type="incident" access="none"/>
@@ -58930,6 +61467,8 @@
         <action>can_view_entrees</action>
         <action>can_use_exploration</action>
         <action>can_use_exemplaires_tools</action>
+        <action>can_view_consultations</action>
+        <action>can_manage_consultations</action>
       </actions>
       <typeLevelAccessControl>
         <permission table="ca_occurrences" type="incident" access="none"/>
@@ -59165,6 +61704,8 @@
         <action>can_view_entrees</action>
         <action>can_view_occupation</action>
         <action>can_view_state_machines</action>
+        <action>can_view_consultations</action>
+        <action>can_manage_consultations</action>
       </actions>
       <typeLevelAccessControl>
         <permission table="ca_occurrences" type="incident" access="none"/>
