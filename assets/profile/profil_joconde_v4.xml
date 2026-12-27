@@ -11470,6 +11470,48 @@
           <name>Catégories de biens archéologiques (dépôt agréé, Wallonie)</name>
         </label>
       </labels>
+      <items>
+        <item idno="c1" enabled="1" default="0" access="1" value="c1" rank="1">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>C.1 Métaux</name_singular>
+              <name_plural>C.1 Métaux</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="c2" enabled="1" default="0" access="1" value="c2" rank="2">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>C.2 Matières organiques (bois, cuir, textile, vannerie, papier, ambre, os et ivoire travaillés, verre)</name_singular>
+              <name_plural>C.2 Matières organiques (bois, cuir, textile, vannerie, papier, ambre, os et ivoire travaillés, verre)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="c3" enabled="1" default="0" access="1" value="c3" rank="3">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>C.3 Enduits peints, pierre ou terre cuite polychromes, terre crue</name_singular>
+              <name_plural>C.3 Enduits peints, pierre ou terre cuite polychromes, terre crue</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="c4" enabled="1" default="0" access="1" value="c4" rank="4">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>C.4 Lapidaire et lithique (hors pierres sensibles de type « pierre de sable »)</name_singular>
+              <name_plural>C.4 Lapidaire et lithique (hors pierres sensibles de type « pierre de sable »)</name_plural>
+            </label>
+          </labels>
+        </item>
+        <item idno="c5" enabled="1" default="0" access="1" value="c5" rank="5">
+          <labels>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>C.5 Autres biens archéologiques</name_singular>
+              <name_plural>C.5 Autres biens archéologiques</name_plural>
+            </label>
+          </labels>
+        </item>
+      </items>
     </list>
     <list code="bib_reliure_materiaux" hierarchical="0" system="0" vocabulary="0" defaultSort="1">
       <labels>
@@ -41658,6 +41700,47 @@
         </restriction>
       </typeRestrictions>
     </metadataElement>
+    <metadataElement code="entree_convention" datatype="Text">
+      <labels>
+        <label locale="fr_FR">
+          <name>Convention (référence et date)</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="fieldWidth">60</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_object_lots</table>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
+    <metadataElement code="entree_restrictions" datatype="Text">
+      <labels>
+        <label locale="fr_FR">
+          <name>Restrictions fixées par le déposant</name>
+        </label>
+      </labels>
+      <settings>
+        <setting name="fieldWidth">60</setting>
+        <setting name="fieldHeight">3</setting>
+      </settings>
+      <typeRestrictions>
+        <restriction>
+          <table>ca_object_lots</table>
+          <settings>
+            <setting name="minAttributesPerRow">0</setting>
+            <setting name="maxAttributesPerRow">1</setting>
+            <setting name="minimumAttributeBundlesToDisplay">1</setting>
+          </settings>
+        </restriction>
+      </typeRestrictions>
+    </metadataElement>
   </elementSets>
   <userInterfaces>
     <userInterface code="loan_cataloguers_ui" type="ca_loans">
@@ -49029,6 +49112,12 @@
           <bundlePlacements>
             <placement code="entree_nb_contenants">
               <bundle>ca_object_lots.entree_nb_contenants</bundle>
+            </placement>
+            <placement code="entree_convention">
+              <bundle>ca_object_lots.entree_convention</bundle>
+            </placement>
+            <placement code="entree_restrictions">
+              <bundle>ca_object_lots.entree_restrictions</bundle>
             </placement>
             <placement code="ca_object_representations">
               <bundle>ca_object_representations</bundle>
