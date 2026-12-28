@@ -61616,6 +61616,7 @@
         <action>can_create_contenants</action>
         <action>can_fill_contenants</action>
         <action>can_view_occupation</action>
+        <action>can_manage_readers</action>
         <action>can_use_simple_z3950_plugin</action>
         <action>can_use_simple_sudoc_plugin</action>
         <action>can_use_archives_plugin</action>
@@ -61805,6 +61806,7 @@
         <action>can_create_contenants</action>
         <action>can_fill_contenants</action>
         <action>can_view_occupation</action>
+        <action>can_manage_readers</action>
         <action>can_use_simple_z3950_plugin</action>
         <action>can_use_simple_sudoc_plugin</action>
         <action>can_use_archives_plugin</action>
@@ -62035,6 +62037,7 @@
         <action>can_search_ca_tours</action>
         <action>can_see_period_conflicts</action>
         <action>can_set_home_location_ca_objects</action>
+        <action>can_manage_readers</action>
         <action>can_use_simple_z3950_plugin</action>
         <action>can_use_simple_sudoc_plugin</action>
         <action>can_use_archives_plugin</action>
