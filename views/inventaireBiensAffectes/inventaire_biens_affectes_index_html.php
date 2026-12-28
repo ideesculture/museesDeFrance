@@ -39,9 +39,9 @@
 <div class="searchNav inventaireNav" id="searchNav" style="display:block;clear:both;position:relative !important;top:0 !important;">
         <form>
     <div id="pager" class="pager nav">
-            <a href="#" class="prev button"/>&lsaquo; Previous</a>
+            <a href="#" class="prev button"/>&lsaquo; Précédent</a>
             <input type="text" class="pagedisplay"/>
-            <a href="#" class="next button"/>Next &rsaquo;</a>
+            <a href="#" class="next button"/>Suivant &rsaquo;</a>
     </div>
     <span class="parpage" style="float:left;">
         <select class="pagesize">
