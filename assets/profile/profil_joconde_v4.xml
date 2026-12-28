@@ -52550,6 +52550,7 @@
             <placement code="ca_entities">
               <bundle>ca_entities</bundle>
               <settings>
+                <setting name="restrict_to_relationship_types">creation_producer</setting>
                 <setting name="dontShowRelationshipTypes">0</setting>
                 <setting name="dont_include_subtypes_in_type_restriction">0</setting>
                 <setting name="list_format">bubbles</setting>
@@ -62788,7 +62789,7 @@
           <bundle>ca_objects.parent.preferred_labels.name</bundle>
           <settings>
             <setting name="label" locale="fr_FR">Rattachement</setting>
-            <setting name="format"><![CDATA[<unit relativeTo="ca_objects.parent">^ca_objects.hierarchy.preferred_labels.name%delimiter=_➔_</unit>]]></setting>
+            <setting name="format"><![CDATA[<unit relativeTo="ca_objects.parent"><unit relativeTo="ca_objects.hierarchy" delimiter=" ➔ ">^ca_objects.preferred_labels.name</unit></unit>]]></setting>
           </settings>
         </placement>
         <placement code="liste_generale_5">
@@ -63005,7 +63006,7 @@
           <bundle>ca_objects.parent.preferred_labels.name</bundle>
           <settings>
             <setting name="label" locale="fr_FR">Rattachement</setting>
-            <setting name="format"><![CDATA[<unit relativeTo="ca_objects.parent">^ca_objects.hierarchy.preferred_labels.name%delimiter=_➔_</unit>]]></setting>
+            <setting name="format"><![CDATA[<unit relativeTo="ca_objects.parent"><unit relativeTo="ca_objects.hierarchy" delimiter=" ➔ ">^ca_objects.preferred_labels.name</unit></unit>]]></setting>
           </settings>
         </placement>
         <placement code="arch_liste_6">
