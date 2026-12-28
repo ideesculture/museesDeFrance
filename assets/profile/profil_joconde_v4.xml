@@ -12534,7 +12534,7 @@
           <description>Record the source from which the unit of description was acquired and the date and/or method of acquisition if any or all of this information is not confidential. If the source  is unknown, record that information. Optionally, add accession numbers or codes.</description>
         </label>
         <label locale="fr_FR">
-          <name>Source immédiate d'acquisition ou de transfert</name>
+          <name>Modalités d'entrée</name>
           <description>Enregistrer la source auprès de laquelle l'unité de description a été acquise et la date et/ou le mode d'acquisition si toutes ou au moins une de ces informations n'est pas confidentielle. Si la source est inconnue, enregistrer cette information. De manière optionnelle, ajouter les références de l'acquisition.</description>
         </label>
       </labels>
@@ -12548,7 +12548,21 @@
               <name>Aqcuisition date(s)</name>
             </label>
           </labels>
-          <settings/>
+          <settings>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="lineBreakAfterNumberOfElements">0</setting>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="readonlyTemplate"/>
+            <setting name="includeSourceData">0</setting>
+          </settings>
           <elements>
             <metadataElement code="acqinfoDate" datatype="DateRange">
               <labels>
@@ -12558,6 +12572,27 @@
               </labels>
               <settings>
                 <setting name="fieldWidth">80</setting>
+                <setting name="dateFormat"/>
+                <setting name="dateRangeBoundaries"/>
+                <setting name="doesNotTakeLocale">1</setting>
+                <setting name="singleValuePerLocale">0</setting>
+                <setting name="allowDuplicateValues">0</setting>
+                <setting name="raiseErrorOnDuplicateValue">0</setting>
+                <setting name="canBeUsedInSort">1</setting>
+                <setting name="useDatePicker">0</setting>
+                <setting name="datePickerDateFormat">yy-mm-dd</setting>
+                <setting name="mustNotBeBlank">0</setting>
+                <setting name="isLifespan">0</setting>
+                <setting name="default_text"/>
+                <setting name="suggestExistingValues">0</setting>
+                <setting name="suggestExistingValueSort">value</setting>
+                <setting name="canBeUsedInSearchForm">1</setting>
+                <setting name="canBeUsedInDisplay">1</setting>
+                <setting name="canMakePDF">0</setting>
+                <setting name="canMakePDFForValue">0</setting>
+                <setting name="displayTemplate"/>
+                <setting name="displayDelimiter">,</setting>
+                <setting name="includeSourceData">0</setting>
               </settings>
             </metadataElement>
           </elements>
@@ -12568,7 +12603,21 @@
               <name>Aqcuisition details</name>
             </label>
           </labels>
-          <settings/>
+          <settings>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="lineBreakAfterNumberOfElements">0</setting>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="readonlyTemplate"/>
+            <setting name="includeSourceData">0</setting>
+          </settings>
           <elements>
             <metadataElement code="acqinfoDetail" datatype="Text">
               <labels>
@@ -12581,6 +12630,29 @@
                 <setting name="fieldHeight">3</setting>
                 <setting name="minChars">0</setting>
                 <setting name="maxChars">255</setting>
+                <setting name="regex"/>
+                <setting name="usewysiwygeditor">0</setting>
+                <setting name="doesNotTakeLocale">0</setting>
+                <setting name="singleValuePerLocale">0</setting>
+                <setting name="allowDuplicateValues">0</setting>
+                <setting name="raiseErrorOnDuplicateValue">0</setting>
+                <setting name="canBeUsedInSort">1</setting>
+                <setting name="suggestExistingValues">0</setting>
+                <setting name="suggestExistingValueSort">value</setting>
+                <setting name="default_text"/>
+                <setting name="canBeUsedInSearchForm">1</setting>
+                <setting name="canBeUsedInDisplay">1</setting>
+                <setting name="canMakePDF">0</setting>
+                <setting name="canMakePDFForValue">0</setting>
+                <setting name="displayTemplate"/>
+                <setting name="displayDelimiter">; </setting>
+                <setting name="isDependentValue">0</setting>
+                <setting name="dependentValueTemplate"/>
+                <setting name="mustBeUnique">0</setting>
+                <setting name="referenceMediaIn"/>
+                <setting name="expandSearchUsingList"/>
+                <setting name="moveArticles">1</setting>
+                <setting name="includeSourceData">0</setting>
               </settings>
             </metadataElement>
           </elements>
@@ -12843,7 +12915,7 @@
           <description>Record concisely any significant information on the origin, progress, development and work of the organization (or organizations) or on the life and work of the individual (or individuals) responsible for the creation of the unit of description.  If additional information is available in a published source, cite the source.</description>
         </label>
         <label locale="fr_FR">
-          <name>Elément d'histoire biographique ou administrative</name>
+          <name>Histoire administrative ou notice biographique</name>
         </label>
       </labels>
       <settings>
@@ -12940,7 +13012,7 @@
             record its location, together with any significant control numbers.</description>
         </label>
         <label locale="fr_FR">
-          <name>Existence et lieu de copies</name>
+          <name>Existence et lieu de conservation de copies</name>
           <description>Si des copies de l'unité de description sont disponibles (soit dans l'institution soit ailleurs), enregistrer leurs emplacements, ainsi que toute référence ou numéro d'identification utile.</description>
         </label>
       </labels>
@@ -13045,7 +13117,7 @@
           <description>Record appraisal, destruction and scheduling actions taken on or planned for the unit of description, especially if they may affect the interpretation of the material.</description>
         </label>
         <label locale="fr_FR">
-          <name>Evaluation, destruction et planification</name>
+          <name>Évaluation, tris et éliminations, sort final</name>
         </label>
       </labels>
       <settings>
@@ -13086,7 +13158,7 @@
           <description>Record notes on sources consulted in preparing the description and who prepared it.</description>
         </label>
         <label locale="fr_FR">
-          <name>Note de l'archiviste</name>
+          <name>Notes de l'archiviste</name>
         </label>
       </labels>
       <settings>
@@ -13127,7 +13199,7 @@
           <description>Specify the internal structure, order and/or the system of classification of the unit of  description. Note how these have been treated by the archivist. For electronic records, record or reference information on system design.</description>
         </label>
         <label locale="fr_FR">
-          <name>Système d'arrangement</name>
+          <name>Mode de classement</name>
         </label>
       </labels>
       <settings>
@@ -13487,7 +13559,7 @@
             or transcriptions.</description>
         </label>
         <label locale="fr_FR">
-          <name>Bibliographie ou note de publication</name>
+          <name>Bibliographie</name>
           <description>Enregistrer une citation et/ou l'information d'une publication à propos ou basée sur l'utilisation, l'étude ou l'analyse de l'unité de description. Inclure les références à publier dans des facsimilés ou des transcriptions.</description>
         </label>
       </labels>
@@ -14466,7 +14538,7 @@
             information.</description>
         </label>
         <label locale="fr_FR">
-          <name>Histoire de l'archive</name>
+          <name>Historique de la conservation</name>
           <description>Enregistre les transferts successifs de propriété, la responsabilité et/ou la conservation de l'unité de description et indique des actions, comme l'histoire de sa collecte, la production des instruments de recherche, la réutilisation des documents à d'autres fins ou les migrations de logiciels, qui ont contribué à sa structure actuelle et l'arrangement. Donner les dates de ces actions, dans la mesure où elles peuvent être établies. Si l'histoire des archives est inconnue, enregistrer cette information.</description>
         </label>
       </labels>
@@ -16232,7 +16304,7 @@
           <description>Record the extent of the unit of description by giving the number of physical or logical  units in arabic numerals and the unit of measurement.  Give the specific medium (media) of  the unit of description.</description>
         </label>
         <label locale="fr_FR">
-          <name>Quantité et type d'unité</name>
+          <name>Importance matérielle et support</name>
           <description>Enregistrer la quantité de l'unité de description en donnant le nombre d'unités physiques ou logiques en nombre et l'unité de mesure correspondante. Donner le média spécifique de l'unité de description.</description>
         </label>
       </labels>
@@ -17240,7 +17312,7 @@
             Note any distinctive alphabets, scripts, symbol systems or abbreviations employed.</description>
         </label>
         <label locale="fr_FR">
-          <name>Langage et écriture</name>
+          <name>Langue et écriture des documents</name>
           <description>Enregistrer ici la ou les langues et/ou écritures du matériau comprenant l'unité de description. Relevez tout alphabet distincts, écriture, système symbolique et abbréviations employé.</description>
         </label>
       </labels>
@@ -17254,7 +17326,21 @@
               <name>Material</name>
             </label>
           </labels>
-          <settings/>
+          <settings>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="lineBreakAfterNumberOfElements">0</setting>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="readonlyTemplate"/>
+            <setting name="includeSourceData">0</setting>
+          </settings>
           <elements>
             <metadataElement code="material" datatype="Text">
               <labels>
@@ -17267,6 +17353,29 @@
                 <setting name="fieldHeight">1</setting>
                 <setting name="minChars">0</setting>
                 <setting name="maxChars">255</setting>
+                <setting name="regex"/>
+                <setting name="usewysiwygeditor">0</setting>
+                <setting name="doesNotTakeLocale">0</setting>
+                <setting name="singleValuePerLocale">0</setting>
+                <setting name="allowDuplicateValues">0</setting>
+                <setting name="raiseErrorOnDuplicateValue">0</setting>
+                <setting name="canBeUsedInSort">1</setting>
+                <setting name="suggestExistingValues">0</setting>
+                <setting name="suggestExistingValueSort">value</setting>
+                <setting name="default_text"/>
+                <setting name="canBeUsedInSearchForm">1</setting>
+                <setting name="canBeUsedInDisplay">1</setting>
+                <setting name="canMakePDF">0</setting>
+                <setting name="canMakePDFForValue">0</setting>
+                <setting name="displayTemplate"/>
+                <setting name="displayDelimiter">; </setting>
+                <setting name="isDependentValue">0</setting>
+                <setting name="dependentValueTemplate"/>
+                <setting name="mustBeUnique">0</setting>
+                <setting name="referenceMediaIn"/>
+                <setting name="expandSearchUsingList"/>
+                <setting name="moveArticles">1</setting>
+                <setting name="includeSourceData">0</setting>
               </settings>
             </metadataElement>
           </elements>
@@ -17277,7 +17386,21 @@
               <name>Language</name>
             </label>
           </labels>
-          <settings/>
+          <settings>
+            <setting name="doesNotTakeLocale">0</setting>
+            <setting name="singleValuePerLocale">0</setting>
+            <setting name="allowDuplicateValues">0</setting>
+            <setting name="raiseErrorOnDuplicateValue">0</setting>
+            <setting name="lineBreakAfterNumberOfElements">0</setting>
+            <setting name="canBeUsedInSearchForm">1</setting>
+            <setting name="canBeUsedInDisplay">1</setting>
+            <setting name="canMakePDF">0</setting>
+            <setting name="canMakePDFForValue">0</setting>
+            <setting name="displayTemplate"/>
+            <setting name="displayDelimiter">; </setting>
+            <setting name="readonlyTemplate"/>
+            <setting name="includeSourceData">0</setting>
+          </settings>
           <elements>
             <metadataElement code="language" datatype="List" list="language_types">
               <labels>
@@ -17285,7 +17408,37 @@
                   <name>Language</name>
                 </label>
               </labels>
-              <settings/>
+              <settings>
+                <setting name="listWidth">40</setting>
+                <setting name="listHeight">200px</setting>
+                <setting name="doesNotTakeLocale">1</setting>
+                <setting name="singleValuePerLocale">0</setting>
+                <setting name="requireValue">0</setting>
+                <setting name="allowDuplicateValues">0</setting>
+                <setting name="raiseErrorOnDuplicateValue">0</setting>
+                <setting name="implicitNullOption">0</setting>
+                <setting name="nullOptionText">Not set</setting>
+                <setting name="useDefaultWhenNull">0</setting>
+                <setting name="canBeUsedInSort">1</setting>
+                <setting name="renderInSearchBuilder">1</setting>
+                <setting name="useSingular">0</setting>
+                <setting name="useTextEntryInSearchBuilderWhenListLongerThan">500</setting>
+                <setting name="auto_shrink">0</setting>
+                <setting name="maxColumns">3</setting>
+                <setting name="canBeUsedInSearchForm">1</setting>
+                <setting name="canBeUsedInDisplay">1</setting>
+                <setting name="canMakePDF">0</setting>
+                <setting name="canMakePDFForValue">0</setting>
+                <setting name="displayTemplate"/>
+                <setting name="displayDelimiter">; </setting>
+                <setting name="restrictToTypes"/>
+                <setting name="currentSelectionDisplayFormat"/>
+                <setting name="minimizeExistingValues">0</setting>
+                <setting name="deferHierarchyLoad">0</setting>
+                <setting name="separateDisabledValues">0</setting>
+                <setting name="hideDisabledValues">0</setting>
+                <setting name="includeSourceData">0</setting>
+              </settings>
             </metadataElement>
           </elements>
         </metadataElement>
@@ -18349,7 +18502,7 @@
           <description>If the original of the unit of description is available (either in the institution or elsewhere) record its location, together with any significant control numbers. If the originals no longer exist, or their location is unknown, give that information.</description>
         </label>
         <label locale="fr_FR">
-          <name>Existence et emplacement des originaux</name>
+          <name>Existence et lieu de conservation des originaux</name>
         </label>
       </labels>
       <settings>
@@ -18412,7 +18565,7 @@
  If appropriate, include information on where to obtain a copy.</description>
         </label>
         <label locale="fr_FR">
-          <name>Aides à la recherche</name>
+          <name>Instruments de recherche</name>
         </label>
       </labels>
       <settings>
@@ -18783,7 +18936,7 @@
             the unit of description.</description>
         </label>
         <label locale="fr_FR">
-          <name>Accès physique</name>
+          <name>Caractéristiques matérielles</name>
         </label>
       </labels>
       <settings>
@@ -19446,7 +19599,7 @@
           <description>Record the date(s) the entry was prepared and/or revised.</description>
         </label>
         <label locale="fr_FR">
-          <name>Date(s) de descriptions</name>
+          <name>Date(s) de la description</name>
           <description>Enregistrer la ou les dates ou la saisie a été préparée ou révisée.</description>
         </label>
       </labels>
@@ -22064,7 +22217,7 @@
             the finding aids element of description (3.4.5) to make the reference to it.</description>
         </label>
         <label locale="fr_FR">
-          <name>Unités de description liées</name>
+          <name>Sources complémentaires</name>
           <description>Enregistrer l'information à propos des unités de description du même dépôt ou extérieures qui leur seraient liées par leur provenance ou toute autre association. Utilisez la terminologie appropriée et expliquer la nature de leur relation. Si l'unité de description relative est une aide à la recherche, utiliser l'élément de description Aides à la recherche (3.4.5) pour y faire référence.</description>
         </label>
       </labels>
@@ -22293,7 +22446,7 @@
             appropriate to the level of description.</description>
         </label>
         <label locale="fr_FR">
-          <name>Périmètre et contenu de l'unité de description</name>
+          <name>Présentation du contenu</name>
         </label>
       </labels>
       <settings>
@@ -22512,7 +22665,7 @@
             the unit of description.</description>
         </label>
         <label locale="fr_FR">
-          <name>Accès technique</name>
+          <name>Contraintes techniques</name>
         </label>
       </labels>
       <settings>
@@ -26809,6 +26962,7 @@
       </labels>
       <settings>
         <setting name="fieldWidth">30</setting>
+        <setting name="dateFormat">delimited</setting>
       </settings>
       <typeRestrictions>
         <restriction>
@@ -26875,6 +27029,7 @@
       </labels>
       <settings>
         <setting name="fieldWidth">30</setting>
+        <setting name="dateFormat">delimited</setting>
       </settings>
       <typeRestrictions>
         <restriction>
@@ -27204,6 +27359,7 @@
       </labels>
       <settings>
         <setting name="fieldWidth">30</setting>
+        <setting name="dateFormat">delimited</setting>
       </settings>
       <typeRestrictions>
         <restriction>
@@ -52694,19 +52850,21 @@
                 <setting name="open_hierarchy">1</setting>
                 <setting name="auto_shrink">0</setting>
                 <setting name="restrict_to_access_point">basic</setting>
+                <setting name="label" locale="fr_FR">Niveau de description et rattachement</setting>
               </settings>
             </placement>
             <placement code="idno">
               <bundle>idno</bundle>
               <settings>
                 <setting name="usewysiwygeditor">0</setting>
+                <setting name="label" locale="fr_FR">Cote</setting>
               </settings>
             </placement>
             <placement code="preferred_labels">
               <bundle>preferred_labels</bundle>
               <settings>
                 <setting name="usewysiwygeditor">0</setting>
-                <setting name="label" locale="en_US">Title</setting>
+                <setting name="label" locale="fr_FR">Intitulé / analyse</setting>
                 <setting name="add_label" locale="en_US">Add title</setting>
               </settings>
             </placement>
@@ -52746,7 +52904,7 @@
               <name>Context and Structure</name>
             </label>
             <label locale="fr_FR">
-              <name>Contexte et structure</name>
+              <name>Contexte, contenu et structure</name>
             </label>
           </labels>
           <bundlePlacements>
@@ -52770,6 +52928,7 @@
                 <setting name="showBatchEditorButton">0</setting>
                 <setting name="showSetRepresentationButton">0</setting>
                 <setting name="prepopulateQuickaddFields">0</setting>
+                <setting name="label" locale="fr_FR">Producteur</setting>
               </settings>
             </placement>
             <placement code="ca_attribute_adminbiohist">
@@ -52836,7 +52995,7 @@
               <name>Access and Use</name>
             </label>
             <label locale="fr_FR">
-              <name>Accès et utilisation</name>
+              <name>Conditions d'accès et d'utilisation</name>
             </label>
           </labels>
           <bundlePlacements>
@@ -52920,7 +53079,7 @@
               <name>Allied Materials</name>
             </label>
             <label locale="fr_FR">
-              <name>Eléments liés</name>
+              <name>Sources complémentaires</name>
             </label>
           </labels>
           <bundlePlacements>
@@ -52969,6 +53128,7 @@
                 <setting name="showSetRepresentationButton">0</setting>
                 <setting name="showReturnToHomeLocations">0</setting>
                 <setting name="prepopulateQuickaddFields">0</setting>
+                <setting name="label" locale="fr_FR">Unités de description liées</setting>
               </settings>
             </placement>
             <placement code="ca_collections">
@@ -52994,6 +53154,7 @@
                 <setting name="useHierarchicalBrowser">0</setting>
                 <setting name="hierarchicalBrowserHeight">200px</setting>
                 <setting name="prepopulateQuickaddFields">0</setting>
+                <setting name="label" locale="fr_FR">Collections liées</setting>
               </settings>
             </placement>
             <placement code="ca_attribute_bibliography">
@@ -53032,7 +53193,7 @@
               <name>Description Control</name>
             </label>
             <label locale="fr_FR">
-              <name>Contrôle</name>
+              <name>Contrôle de la description</name>
             </label>
           </labels>
           <bundlePlacements>
@@ -53089,18 +53250,8 @@
                 <setting name="useHierarchicalBrowser">1</setting>
                 <setting name="hierarchicalBrowserHeight">200px</setting>
                 <setting name="restrictToTermsRelatedToCollection">0</setting>
-                <setting name="label" locale="en_US">CA Custom Subject Authority</setting>
+                <setting name="label" locale="fr_FR">Mots matière</setting>
                 <setting name="prepopulateQuickaddFields">0</setting>
-              </settings>
-            </placement>
-            <placement code="ca_attribute_lcsh_terms">
-              <bundle>ca_objects.lcsh_terms</bundle>
-              <settings>
-                <setting name="sort">1</setting>
-                <setting name="sortDirection">ASC</setting>
-                <setting name="dontShowDeleteButton">0</setting>
-                <setting name="label" locale="en_US">Library of Congress Subject Headings</setting>
-                <setting name="add_label" locale="en_US">Add new subject heading</setting>
               </settings>
             </placement>
             <placement code="ca_collections">
@@ -53126,6 +53277,7 @@
                 <setting name="useHierarchicalBrowser">0</setting>
                 <setting name="hierarchicalBrowserHeight">200px</setting>
                 <setting name="prepopulateQuickaddFields">0</setting>
+                <setting name="label" locale="fr_FR">Collections</setting>
               </settings>
             </placement>
             <placement code="ca_objects">
@@ -53149,6 +53301,7 @@
                 <setting name="showSetRepresentationButton">0</setting>
                 <setting name="showReturnToHomeLocations">0</setting>
                 <setting name="prepopulateQuickaddFields">0</setting>
+                <setting name="label" locale="fr_FR">Autres unités ou objets</setting>
               </settings>
             </placement>
             <placement code="ca_entities">
@@ -53171,6 +53324,7 @@
                 <setting name="showBatchEditorButton">0</setting>
                 <setting name="showSetRepresentationButton">0</setting>
                 <setting name="prepopulateQuickaddFields">0</setting>
+                <setting name="label" locale="fr_FR">Personnes, familles et collectivités</setting>
               </settings>
             </placement>
             <placement code="ca_events">
@@ -53192,7 +53346,7 @@
                 <setting name="numPerPage">100</setting>
                 <setting name="showBatchEditorButton">0</setting>
                 <setting name="showSetRepresentationButton">0</setting>
-                <setting name="label" locale="en_US">Related events</setting>
+                <setting name="label" locale="fr_FR">Évènements</setting>
                 <setting name="prepopulateQuickaddFields">0</setting>
               </settings>
             </placement>
@@ -53218,6 +53372,7 @@
                 <setting name="useHierarchicalBrowser">1</setting>
                 <setting name="hierarchicalBrowserHeight">200px</setting>
                 <setting name="prepopulateQuickaddFields">0</setting>
+                <setting name="label" locale="fr_FR">Lieux</setting>
               </settings>
             </placement>
           </bundlePlacements>
@@ -53228,7 +53383,7 @@
               <name>Media</name>
             </label>
             <label locale="fr_FR">
-              <name>Média</name>
+              <name>Médias</name>
             </label>
           </labels>
           <bundlePlacements>
@@ -53271,7 +53426,7 @@
               <name>Record admin</name>
             </label>
             <label locale="fr_FR">
-              <name>Administration de l'enregistrement</name>
+              <name>Gestion de la notice</name>
             </label>
           </labels>
           <bundlePlacements>
@@ -53659,7 +53814,7 @@
         </screen>
       </screens>
     </userInterface>
-    <userInterface code="book_object_editor" type="ca_objects" typeRestrictions="book,audio,video,dossier_doc,livre_ancien" includeSubtypes="0">
+    <userInterface code="book_object_editor" type="ca_objects" typeRestrictions="book,dossier_doc,livre_ancien" includeSubtypes="0">
       <labels>
         <label locale="fr_FR">
           <name>Livres – simplifié</name>
@@ -58225,6 +58380,105 @@
           </bundlePlacements>
         </screen>
         <screen idno="msa_medias" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Médias</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="ca_object_representations">
+              <bundle>ca_object_representations</bundle>
+            </placement>
+          </bundlePlacements>
+        </screen>
+      </screens>
+    </userInterface>
+    <userInterface code="audiovisuel_editor" type="ca_objects" typeRestrictions="audio,video" includeSubtypes="0">
+      <labels>
+        <label locale="fr_FR">
+          <name>Audio et vidéo – simplifié</name>
+        </label>
+      </labels>
+      <screens>
+        <screen idno="av_identification" default="1">
+          <labels>
+            <label locale="fr_FR">
+              <name>Identification</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="idno">
+              <bundle>idno</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Numéro</setting>
+              </settings>
+            </placement>
+            <placement code="preferred_labels">
+              <bundle>preferred_labels</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Titre</setting>
+              </settings>
+            </placement>
+            <placement code="nonpreferred_labels">
+              <bundle>nonpreferred_labels</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Autres titres</setting>
+              </settings>
+            </placement>
+            <placement code="ca_entities">
+              <bundle>ca_entities</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Auteurs, interprètes, réalisateurs, éditeurs</setting>
+              </settings>
+            </placement>
+            <placement code="objectProductionDate">
+              <bundle>ca_objects.objectProductionDate</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Année de publication</setting>
+              </settings>
+            </placement>
+            <placement code="bib_collation">
+              <bundle>ca_objects.bib_collation</bundle>
+              <settings>
+                <setting name="label" locale="fr_FR">Support, durée, format</setting>
+              </settings>
+            </placement>
+            <placement code="bib_langue">
+              <bundle>ca_objects.bib_langue</bundle>
+            </placement>
+            <placement code="bib_ean">
+              <bundle>ca_objects.bib_ean</bundle>
+            </placement>
+            <placement code="bib_collection">
+              <bundle>ca_objects.bib_collection</bundle>
+            </placement>
+            <placement code="bib_note">
+              <bundle>ca_objects.bib_note</bundle>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="av_notes" default="0">
+          <labels>
+            <label locale="fr_FR">
+              <name>Notes et liens</name>
+            </label>
+          </labels>
+          <bundlePlacements>
+            <placement code="note">
+              <bundle>ca_objects.note</bundle>
+            </placement>
+            <placement code="internal_notes">
+              <bundle>ca_objects.internal_notes</bundle>
+            </placement>
+            <placement code="description">
+              <bundle>ca_objects.description</bundle>
+            </placement>
+            <placement code="external_link">
+              <bundle>ca_objects.external_link</bundle>
+            </placement>
+          </bundlePlacements>
+        </screen>
+        <screen idno="av_medias" default="0">
           <labels>
             <label locale="fr_FR">
               <name>Médias</name>
@@ -63023,6 +63277,9 @@
           <name>Prêt : résumé</name>
         </label>
       </labels>
+      <settings>
+        <setting name="show_empty_values"><![CDATA[0]]></setting>
+      </settings>
       <bundlePlacements>
         <placement code="pret_resume_1">
           <bundle>ca_loans.idno</bundle>
