@@ -131,7 +131,7 @@ if (!isset($campagnes_par_rd) || !$campagnes_par_rd) {
                         <?php
                         foreach ($rd["recolements"] as $campagne) :
                         ?>
-                        ['<?php print htmlentities($campagne["name"]); ?>', <?php print (int) $campagne["recolements_done"]; ?>, <?php print $campagne["recolements_total"] - $campagne["recolements_done"]; ?>, '<?php print $campagne["idno"]; ?>'],
+                        [<?php print json_encode(html_entity_decode((string)$campagne["name"], ENT_QUOTES, 'UTF-8'), JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP); ?>, <?php print (int) $campagne["recolements_done"]; ?>, <?php print $campagne["recolements_total"] - $campagne["recolements_done"]; ?>, '<?php print $campagne["idno"]; ?>'],
                         <?php
                         endforeach;
                         ?>
