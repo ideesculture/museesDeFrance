@@ -107,6 +107,9 @@
         <label locale="en_US">
           <name>List item sources</name>
         </label>
+        <label locale="fr_FR">
+          <name>Sources des éléments de liste</name>
+        </label>
         <label locale="en_CA">
           <name>List item sources</name>
         </label>
@@ -682,8 +685,8 @@
         <item idno="video" enabled="1" default="0" access="0" value="video" rank="54">
           <labels>
             <label locale="fr_FR" preferred="1">
-              <name_singular>Video</name_singular>
-              <name_plural>Video</name_plural>
+              <name_singular>Vidéo</name_singular>
+              <name_plural>Vidéos</name_plural>
             </label>
           </labels>
         </item>
@@ -905,6 +908,9 @@
         <label locale="en_US">
           <name>Object deaccession types</name>
         </label>
+        <label locale="fr_FR">
+          <name>Types de sortie d'inventaire</name>
+        </label>
       </labels>
       <items>
         <item idno="disposed" enabled="1" default="1" value="disposed" rank="64">
@@ -912,6 +918,11 @@
             <label locale="en_US" preferred="1">
               <name_singular>disposed</name_singular>
               <name_plural>disposed</name_plural>
+              <description/>
+            </label>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>sorti des collections</name_singular>
+              <name_plural>sortis des collections</name_plural>
               <description/>
             </label>
           </labels>
@@ -1316,6 +1327,9 @@
         <label locale="en_US">
           <name>Object circulation statuses</name>
         </label>
+        <label locale="fr_FR">
+          <name>Statuts de circulation des objets</name>
+        </label>
       </labels>
       <items>
         <item idno="available" enabled="1" default="1" value="available" rank="88">
@@ -1323,6 +1337,11 @@
             <label locale="en_US" preferred="1">
               <name_singular>Available</name_singular>
               <name_plural>Available</name_plural>
+              <description/>
+            </label>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Disponible</name_singular>
+              <name_plural>Disponibles</name_plural>
               <description/>
             </label>
           </labels>
@@ -1334,6 +1353,11 @@
               <name_plural>In-library use only</name_plural>
               <description/>
             </label>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Consultation sur place uniquement</name_singular>
+              <name_plural>Consultation sur place uniquement</name_plural>
+              <description/>
+            </label>
           </labels>
         </item>
         <item idno="unavailable" enabled="1" default="0" value="unavailable" rank="90">
@@ -1341,6 +1365,11 @@
             <label locale="en_US" preferred="1">
               <name_singular>Unavailable</name_singular>
               <name_plural>Unavailable</name_plural>
+              <description/>
+            </label>
+            <label locale="fr_FR" preferred="1">
+              <name_singular>Indisponible</name_singular>
+              <name_plural>Indisponibles</name_plural>
               <description/>
             </label>
           </labels>
@@ -1379,6 +1408,9 @@
       <labels>
         <label locale="en_US">
           <name>Object lot sources</name>
+        </label>
+        <label locale="fr_FR">
+          <name>Sources des lots</name>
         </label>
         <label locale="en_CA">
           <name>Object lot sources</name>
@@ -1582,6 +1614,9 @@
         <label locale="en_US">
           <name>Loan sources</name>
         </label>
+        <label locale="fr_FR">
+          <name>Sources des prêts</name>
+        </label>
         <label locale="en_CA">
           <name>Loan sources</name>
         </label>
@@ -1640,6 +1675,9 @@
       <labels>
         <label locale="en_US">
           <name>Movement sources</name>
+        </label>
+        <label locale="fr_FR">
+          <name>Sources des mouvements</name>
         </label>
         <label locale="en_CA">
           <name>Movement sources</name>
@@ -1946,8 +1984,8 @@
               <description/>
             </label>
             <label locale="fr_FR" preferred="1">
-              <name_singular>socken</name_singular>
-              <name_plural>socknar</name_plural>
+              <name_singular>paroisse</name_singular>
+              <name_plural>paroisses</name_plural>
               <description/>
             </label>
             <label locale="en_CA" preferred="1">
@@ -2651,6 +2689,9 @@
         <label locale="en_US">
           <name>Storage location sources</name>
         </label>
+        <label locale="fr_FR">
+          <name>Sources des emplacements</name>
+        </label>
         <label locale="en_CA">
           <name>Storage location sources</name>
         </label>
@@ -2869,6 +2910,9 @@
         <label locale="en_US">
           <name>Object representation sources</name>
         </label>
+        <label locale="fr_FR">
+          <name>Sources des représentations</name>
+        </label>
         <label locale="en_CA">
           <name>Object representation sources</name>
         </label>
@@ -2938,6 +2982,9 @@
       <labels>
         <label locale="en_US">
           <name>Tour sources</name>
+        </label>
+        <label locale="fr_FR">
+          <name>Sources des parcours</name>
         </label>
         <label locale="en_CA">
           <name>Tour sources</name>
@@ -3248,6 +3295,9 @@
       <labels>
         <label locale="en_US">
           <name>Dublin Core Date Types</name>
+        </label>
+        <label locale="fr_FR">
+          <name>Types de date Dublin Core</name>
         </label>
       </labels>
       <items>
@@ -5009,6 +5059,9 @@
       <labels>
         <label locale="en_US">
           <name>Place hierarchies</name>
+        </label>
+        <label locale="fr_FR">
+          <name>Hiérarchies de lieux</name>
         </label>
       </labels>
       <items>
@@ -12547,6 +12600,9 @@
             <label locale="en_US">
               <name>Aqcuisition date(s)</name>
             </label>
+            <label locale="fr_FR">
+              <name>Date(s) d'acquisition</name>
+            </label>
           </labels>
           <settings>
             <setting name="doesNotTakeLocale">0</setting>
@@ -12568,6 +12624,9 @@
               <labels>
                 <label locale="en_US">
                   <name>Aqcuisition date(s)</name>
+                </label>
+                <label locale="fr_FR">
+                  <name>Date(s) d'acquisition</name>
                 </label>
               </labels>
               <settings>
@@ -12602,6 +12661,9 @@
             <label locale="en_US">
               <name>Aqcuisition details</name>
             </label>
+            <label locale="fr_FR">
+              <name>Précisions sur l'acquisition</name>
+            </label>
           </labels>
           <settings>
             <setting name="doesNotTakeLocale">0</setting>
@@ -12623,6 +12685,9 @@
               <labels>
                 <label locale="en_US">
                   <name>Aqcuisition details</name>
+                </label>
+                <label locale="fr_FR">
+                  <name>Précisions sur l'acquisition</name>
                 </label>
               </labels>
               <settings>
@@ -16654,6 +16719,9 @@
             <label locale="en_US">
               <name>Geographic Area</name>
             </label>
+            <label locale="fr_FR">
+              <name>Aire géographique</name>
+            </label>
           </labels>
           <settings/>
           <elements>
@@ -16661,6 +16729,9 @@
               <labels>
                 <label locale="en_US">
                   <name>Geographic Area</name>
+                </label>
+                <label locale="fr_FR">
+                  <name>Aire géographique</name>
                 </label>
               </labels>
               <settings>
@@ -16675,6 +16746,9 @@
             <label locale="en_US">
               <name>Geographic Area Description</name>
             </label>
+            <label locale="fr_FR">
+              <name>Description de l'aire géographique</name>
+            </label>
           </labels>
           <settings/>
           <elements>
@@ -16682,6 +16756,9 @@
               <labels>
                 <label locale="en_US">
                   <name>Geographic Area Description</name>
+                </label>
+                <label locale="fr_FR">
+                  <name>Description de l'aire géographique</name>
                 </label>
               </labels>
               <settings>
@@ -17325,6 +17402,9 @@
             <label locale="en_US">
               <name>Material</name>
             </label>
+            <label locale="fr_FR">
+              <name>Matériau</name>
+            </label>
           </labels>
           <settings>
             <setting name="doesNotTakeLocale">0</setting>
@@ -17346,6 +17426,9 @@
               <labels>
                 <label locale="en_US">
                   <name>Material</name>
+                </label>
+                <label locale="fr_FR">
+                  <name>Matériau</name>
                 </label>
               </labels>
               <settings>
@@ -17385,6 +17468,9 @@
             <label locale="en_US">
               <name>Language</name>
             </label>
+            <label locale="fr_FR">
+              <name>Langue</name>
+            </label>
           </labels>
           <settings>
             <setting name="doesNotTakeLocale">0</setting>
@@ -17406,6 +17492,9 @@
               <labels>
                 <label locale="en_US">
                   <name>Language</name>
+                </label>
+                <label locale="fr_FR">
+                  <name>Langue</name>
                 </label>
               </labels>
               <settings>
@@ -22290,6 +22379,9 @@
             <label locale="en_US">
               <name>Repository name</name>
             </label>
+            <label locale="fr_FR">
+              <name>Nom de l'établissement de conservation</name>
+            </label>
           </labels>
           <settings/>
           <elements>
@@ -22297,6 +22389,9 @@
               <labels>
                 <label locale="en_US">
                   <name>Repository name</name>
+                </label>
+                <label locale="fr_FR">
+                  <name>Nom de l'établissement de conservation</name>
                 </label>
               </labels>
               <settings>
@@ -22313,6 +22408,9 @@
             <label locale="en_US">
               <name>Repository location</name>
             </label>
+            <label locale="fr_FR">
+              <name>Localisation de l'établissement de conservation</name>
+            </label>
           </labels>
           <settings/>
           <elements>
@@ -22320,6 +22418,9 @@
               <labels>
                 <label locale="en_US">
                   <name>Repository location</name>
+                </label>
+                <label locale="fr_FR">
+                  <name>Localisation de l'établissement de conservation</name>
                 </label>
               </labels>
               <settings>
@@ -42875,6 +42976,7 @@
               <settings>
                 <setting name="usewysiwygeditor">0</setting>
                 <setting name="label" locale="en_US">Title</setting>
+                <setting name="label" locale="fr_FR">Titre</setting>
               </settings>
             </placement>
             <placement code="set_code">
@@ -43211,12 +43313,18 @@
         <label locale="en_US">
           <name>Metadata alert rule editor</name>
         </label>
+        <label locale="fr_FR">
+          <name>Éditeur des règles d'alerte</name>
+        </label>
       </labels>
       <screens>
         <screen idno="basic" default="1">
           <labels>
             <label locale="en_US">
               <name>Basic info</name>
+            </label>
+            <label locale="fr_FR">
+              <name>Informations générales</name>
             </label>
           </labels>
           <bundlePlacements>
@@ -43225,6 +43333,7 @@
               <settings>
                 <setting name="label" locale="en_US">Metadata alert rule name</setting>
                 <setting name="add_label" locale="en_US">Add name</setting>
+                <setting name="add_label" locale="fr_FR">Ajouter un nom</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
@@ -43660,12 +43769,18 @@
         <label locale="en_US">
           <name>Site page editor</name>
         </label>
+        <label locale="fr_FR">
+          <name>Éditeur des pages du site</name>
+        </label>
       </labels>
       <screens>
         <screen idno="basic" default="1">
           <labels>
             <label locale="en_US">
               <name>Basic info</name>
+            </label>
+            <label locale="fr_FR">
+              <name>Informations générales</name>
             </label>
           </labels>
           <bundlePlacements>
@@ -46328,6 +46443,7 @@
                 <setting name="useHierarchicalBrowser">1</setting>
                 <setting name="hierarchicalBrowserHeight">200px</setting>
                 <setting name="add_label" locale="en_US">Add term</setting>
+                <setting name="add_label" locale="fr_FR">Ajouter un terme</setting>
                 <setting name="prepopulateQuickaddFields">0</setting>
               </settings>
             </placement>
@@ -48740,6 +48856,7 @@
                 <setting name="sortDirection">ASC</setting>
                 <setting name="dontShowDeleteButton">0</setting>
                 <setting name="add_label" locale="en_US">Add external link</setting>
+                <setting name="add_label" locale="fr_FR">Ajouter un lien externe</setting>
               </settings>
             </placement>
           </bundlePlacements>
@@ -49403,6 +49520,7 @@
                 <setting name="showBatchEditorButton">0</setting>
                 <setting name="showSetRepresentationButton">0</setting>
                 <setting name="label" locale="en_US">Related procedures</setting>
+                <setting name="label" locale="fr_FR">Fiches de gestion liées</setting>
                 <setting name="prepopulateQuickaddFields">0</setting>
               </settings>
             </placement>
@@ -49483,6 +49601,7 @@
               <settings>
                 <setting name="usewysiwygeditor">0</setting>
                 <setting name="label" locale="en_US">Alternate titles</setting>
+                <setting name="label" locale="fr_FR">Autres titres</setting>
               </settings>
             </placement>
           </bundlePlacements>
@@ -50239,6 +50358,7 @@
                 <setting name="showBatchEditorButton">0</setting>
                 <setting name="showSetRepresentationButton">0</setting>
                 <setting name="label" locale="en_US">Related procedures</setting>
+                <setting name="label" locale="fr_FR">Fiches de gestion liées</setting>
                 <setting name="prepopulateQuickaddFields">0</setting>
               </settings>
             </placement>
@@ -50330,6 +50450,7 @@
                 <setting name="sortDirection">ASC</setting>
                 <setting name="dontShowDeleteButton">0</setting>
                 <setting name="add_label" locale="en_US">Add external link</setting>
+                <setting name="add_label" locale="fr_FR">Ajouter un lien externe</setting>
               </settings>
             </placement>
           </bundlePlacements>
@@ -50650,6 +50771,7 @@
               <settings>
                 <setting name="usewysiwygeditor">0</setting>
                 <setting name="label" locale="en_US">Name</setting>
+                <setting name="label" locale="fr_FR">Nom</setting>
               </settings>
             </placement>
             <placement code="idno">
@@ -50905,6 +51027,7 @@
                 <setting name="showBatchEditorButton">0</setting>
                 <setting name="showSetRepresentationButton">0</setting>
                 <setting name="label" locale="en_US">Related procedures</setting>
+                <setting name="label" locale="fr_FR">Fiches de gestion liées</setting>
                 <setting name="prepopulateQuickaddFields">0</setting>
               </settings>
             </placement>
@@ -50996,6 +51119,7 @@
                 <setting name="sortDirection">ASC</setting>
                 <setting name="dontShowDeleteButton">0</setting>
                 <setting name="add_label" locale="en_US">Add external link</setting>
+                <setting name="add_label" locale="fr_FR">Ajouter un lien externe</setting>
               </settings>
             </placement>
           </bundlePlacements>
@@ -51027,6 +51151,7 @@
               <settings>
                 <setting name="usewysiwygeditor">0</setting>
                 <setting name="label" locale="en_US">Titles</setting>
+                <setting name="label" locale="fr_FR">Titres</setting>
               </settings>
             </placement>
             <placement code="ca_representation_annotation_p">
@@ -51184,6 +51309,7 @@
                 <setting name="showBatchEditorButton">0</setting>
                 <setting name="showSetRepresentationButton">0</setting>
                 <setting name="label" locale="en_US">Related procedures</setting>
+                <setting name="label" locale="fr_FR">Fiches de gestion liées</setting>
                 <setting name="prepopulateQuickaddFields">0</setting>
               </settings>
             </placement>
@@ -51204,6 +51330,7 @@
               <settings>
                 <setting name="usewysiwygeditor">0</setting>
                 <setting name="label" locale="en_US">Alternate titles</setting>
+                <setting name="label" locale="fr_FR">Autres titres</setting>
               </settings>
             </placement>
           </bundlePlacements>
@@ -51405,6 +51532,7 @@
                 <setting name="showBatchEditorButton">0</setting>
                 <setting name="showSetRepresentationButton">0</setting>
                 <setting name="label" locale="en_US">Related procedures</setting>
+                <setting name="label" locale="fr_FR">Fiches de gestion liées</setting>
                 <setting name="prepopulateQuickaddFields">0</setting>
               </settings>
             </placement>
@@ -51425,6 +51553,7 @@
               <settings>
                 <setting name="usewysiwygeditor">0</setting>
                 <setting name="label" locale="en_US">Alternate captions</setting>
+                <setting name="label" locale="fr_FR">Autres légendes</setting>
               </settings>
             </placement>
           </bundlePlacements>
@@ -51485,6 +51614,7 @@
                 <setting name="label" locale="fr_FR">Nom</setting>
                 <setting name="label" locale="en_US">Title</setting>
                 <setting name="add_label" locale="en_US">Add title</setting>
+                <setting name="add_label" locale="fr_FR">Ajouter un titre</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
@@ -51865,7 +51995,9 @@
               <bundle>ca_attribute_lcsh_terms</bundle>
               <settings>
                 <setting name="label" locale="en_US">Library of Congress Subject Headings</setting>
+                <setting name="label" locale="fr_FR">Vedettes-matière (Bibliothèque du Congrès)</setting>
                 <setting name="add_label" locale="en_US">Add new subject heading</setting>
+                <setting name="add_label" locale="fr_FR">Ajouter une vedette-matière</setting>
                 <setting name="readonly"/>
                 <setting name="expand_collapse_value">bubbles</setting>
                 <setting name="expand_collapse_no_value">bubbles</setting>
@@ -52126,6 +52258,7 @@
                 <setting name="label" locale="en_US">Alternate names</setting>
                 <setting name="label" locale="fr_FR">Autres noms</setting>
                 <setting name="add_label" locale="en_US">Add name</setting>
+                <setting name="add_label" locale="fr_FR">Ajouter un nom</setting>
               </settings>
             </placement>
             <placement code="precision_entite">
@@ -52637,6 +52770,7 @@
                 <setting name="sortDirection">ASC</setting>
                 <setting name="dontShowDeleteButton">0</setting>
                 <setting name="add_label" locale="en_US">Add external link</setting>
+                <setting name="add_label" locale="fr_FR">Ajouter un lien externe</setting>
               </settings>
             </placement>
           </bundlePlacements>
@@ -52674,6 +52808,7 @@
                 <setting name="label" locale="en_US">Title</setting>
                 <setting name="label" locale="fr_FR">Intitulé</setting>
                 <setting name="add_label" locale="en_US">Add title</setting>
+                <setting name="add_label" locale="fr_FR">Ajouter un intitulé</setting>
               </settings>
             </placement>
             <placement code="hierarchy_location">
@@ -52866,6 +53001,7 @@
                 <setting name="usewysiwygeditor">0</setting>
                 <setting name="label" locale="fr_FR">Intitulé / analyse</setting>
                 <setting name="add_label" locale="en_US">Add title</setting>
+                <setting name="add_label" locale="fr_FR">Ajouter un intitulé</setting>
               </settings>
             </placement>
             <placement code="ca_attribute_unitdate">
@@ -53523,6 +53659,7 @@
               <settings>
                 <setting name="usewysiwygeditor">0</setting>
                 <setting name="label" locale="en_US">Name</setting>
+                <setting name="label" locale="fr_FR">Nom</setting>
               </settings>
             </placement>
             <placement code="idno">
@@ -53637,6 +53774,7 @@
               <settings>
                 <setting name="usewysiwygeditor">0</setting>
                 <setting name="label" locale="en_US">Alternate names</setting>
+                <setting name="label" locale="fr_FR">Autres noms</setting>
               </settings>
             </placement>
           </bundlePlacements>
@@ -58630,6 +58768,10 @@
               <typename>is related to</typename>
               <typename_reverse>is related to</typename_reverse>
             </label>
+            <label locale="fr_FR">
+              <typename>est lié à</typename>
+              <typename_reverse>est lié à</typename_reverse>
+            </label>
           </labels>
         </type>
       </types>
@@ -58657,6 +58799,10 @@
             <label locale="en_US">
               <typename>is related to</typename>
               <typename_reverse>is related to</typename_reverse>
+            </label>
+            <label locale="fr_FR">
+              <typename>est lié à</typename>
+              <typename_reverse>est lié à</typename_reverse>
             </label>
           </labels>
         </type>
@@ -58693,6 +58839,10 @@
             <label locale="en_US">
               <typename>attended</typename>
               <typename_reverse>was attended by</typename_reverse>
+            </label>
+            <label locale="fr_FR">
+              <typename>a assisté à</typename>
+              <typename_reverse>a reçu la participation de</typename_reverse>
             </label>
           </labels>
         </type>
@@ -58954,6 +59104,10 @@
               <typename>is related to</typename>
               <typename_reverse>is related to</typename_reverse>
             </label>
+            <label locale="fr_FR">
+              <typename>est lié à</typename>
+              <typename_reverse>est lié à</typename_reverse>
+            </label>
           </labels>
         </type>
       </types>
@@ -59154,6 +59308,10 @@
               <typename>contributor</typename>
               <typename_reverse>contributor</typename_reverse>
             </label>
+            <label locale="fr_FR">
+              <typename>contributeur</typename>
+              <typename_reverse>contributeur de</typename_reverse>
+            </label>
           </labels>
         </type>
         <type code="rightsHolder" default="0">
@@ -59161,6 +59319,10 @@
             <label locale="en_US">
               <typename>rights holder</typename>
               <typename_reverse>rights holder</typename_reverse>
+            </label>
+            <label locale="fr_FR">
+              <typename>titulaire des droits</typename>
+              <typename_reverse>titulaire des droits de</typename_reverse>
             </label>
           </labels>
         </type>
@@ -59458,6 +59620,10 @@
               <typename>has format</typename>
               <typename_reverse>if format of</typename_reverse>
             </label>
+            <label locale="fr_FR">
+              <typename>a pour format</typename>
+              <typename_reverse>est un format de</typename_reverse>
+            </label>
           </labels>
         </type>
         <type code="hasPart" default="0">
@@ -59465,6 +59631,10 @@
             <label locale="en_US">
               <typename>has part</typename>
               <typename_reverse>is part of</typename_reverse>
+            </label>
+            <label locale="fr_FR">
+              <typename>a pour partie</typename>
+              <typename_reverse>est une partie de</typename_reverse>
             </label>
           </labels>
         </type>
@@ -59474,6 +59644,10 @@
               <typename>has version</typename>
               <typename_reverse>is version of</typename_reverse>
             </label>
+            <label locale="fr_FR">
+              <typename>a pour version</typename>
+              <typename_reverse>est une version de</typename_reverse>
+            </label>
           </labels>
         </type>
         <type code="isFormatOf" default="0">
@@ -59481,6 +59655,10 @@
             <label locale="en_US">
               <typename>is format of</typename>
               <typename_reverse>has format</typename_reverse>
+            </label>
+            <label locale="fr_FR">
+              <typename>est un format de</typename>
+              <typename_reverse>a pour format</typename_reverse>
             </label>
           </labels>
         </type>
@@ -59490,6 +59668,10 @@
               <typename>is part of</typename>
               <typename_reverse>has part</typename_reverse>
             </label>
+            <label locale="fr_FR">
+              <typename>est une partie de</typename>
+              <typename_reverse>a pour partie</typename_reverse>
+            </label>
           </labels>
         </type>
         <type code="isReferencedBy" default="0">
@@ -59497,6 +59679,10 @@
             <label locale="en_US">
               <typename>is referenced by</typename>
               <typename_reverse>references</typename_reverse>
+            </label>
+            <label locale="fr_FR">
+              <typename>est cité par</typename>
+              <typename_reverse>cite</typename_reverse>
             </label>
           </labels>
         </type>
@@ -59506,6 +59692,10 @@
               <typename>is replaced by</typename>
               <typename_reverse>replaces</typename_reverse>
             </label>
+            <label locale="fr_FR">
+              <typename>est remplacé par</typename>
+              <typename_reverse>remplace</typename_reverse>
+            </label>
           </labels>
         </type>
         <type code="isRequiredBy" default="0">
@@ -59513,6 +59703,10 @@
             <label locale="en_US">
               <typename>is required by</typename>
               <typename_reverse>requires</typename_reverse>
+            </label>
+            <label locale="fr_FR">
+              <typename>est requis par</typename>
+              <typename_reverse>requiert</typename_reverse>
             </label>
           </labels>
         </type>
@@ -59522,6 +59716,10 @@
               <typename>is version of</typename>
               <typename_reverse>has version</typename_reverse>
             </label>
+            <label locale="fr_FR">
+              <typename>est une version de</typename>
+              <typename_reverse>a pour version</typename_reverse>
+            </label>
           </labels>
         </type>
         <type code="references" default="0">
@@ -59529,6 +59727,10 @@
             <label locale="en_US">
               <typename>references</typename>
               <typename_reverse>references</typename_reverse>
+            </label>
+            <label locale="fr_FR">
+              <typename>cite</typename>
+              <typename_reverse>est cité par</typename_reverse>
             </label>
           </labels>
         </type>
@@ -59538,6 +59740,10 @@
               <typename>relation</typename>
               <typename_reverse>relation</typename_reverse>
             </label>
+            <label locale="fr_FR">
+              <typename>est en relation avec</typename>
+              <typename_reverse>est en relation avec</typename_reverse>
+            </label>
           </labels>
         </type>
         <type code="replaces" default="0">
@@ -59545,6 +59751,10 @@
             <label locale="en_US">
               <typename>replaces</typename>
               <typename_reverse>replaces</typename_reverse>
+            </label>
+            <label locale="fr_FR">
+              <typename>remplace</typename>
+              <typename_reverse>est remplacé par</typename_reverse>
             </label>
           </labels>
         </type>
@@ -59554,6 +59764,10 @@
               <typename>requires</typename>
               <typename_reverse>requires</typename_reverse>
             </label>
+            <label locale="fr_FR">
+              <typename>requiert</typename>
+              <typename_reverse>est requis par</typename_reverse>
+            </label>
           </labels>
         </type>
         <type code="source" default="0">
@@ -59561,6 +59775,10 @@
             <label locale="en_US">
               <typename>source</typename>
               <typename_reverse>source</typename_reverse>
+            </label>
+            <label locale="fr_FR">
+              <typename>a pour source</typename>
+              <typename_reverse>est la source de</typename_reverse>
             </label>
           </labels>
         </type>
@@ -59630,6 +59848,10 @@
               <typename>has format</typename>
               <typename_reverse>if format of</typename_reverse>
             </label>
+            <label locale="fr_FR">
+              <typename>a pour format</typename>
+              <typename_reverse>est un format de</typename_reverse>
+            </label>
           </labels>
         </type>
         <type code="hasPart" default="0" typeRestrictionRight="event" includeSubtypesRight="0">
@@ -59637,6 +59859,10 @@
             <label locale="en_US">
               <typename>has part</typename>
               <typename_reverse>is part of</typename_reverse>
+            </label>
+            <label locale="fr_FR">
+              <typename>a pour partie</typename>
+              <typename_reverse>est une partie de</typename_reverse>
             </label>
           </labels>
         </type>
@@ -59646,6 +59872,10 @@
               <typename>has version</typename>
               <typename_reverse>is version of</typename_reverse>
             </label>
+            <label locale="fr_FR">
+              <typename>a pour version</typename>
+              <typename_reverse>est une version de</typename_reverse>
+            </label>
           </labels>
         </type>
         <type code="isFormatOf" default="0" typeRestrictionRight="event" includeSubtypesRight="0">
@@ -59653,6 +59883,10 @@
             <label locale="en_US">
               <typename>is format of</typename>
               <typename_reverse>has format</typename_reverse>
+            </label>
+            <label locale="fr_FR">
+              <typename>est un format de</typename>
+              <typename_reverse>a pour format</typename_reverse>
             </label>
           </labels>
         </type>
@@ -59662,6 +59896,10 @@
               <typename>is part of</typename>
               <typename_reverse>contains</typename_reverse>
             </label>
+            <label locale="fr_FR">
+              <typename>est une partie de</typename>
+              <typename_reverse>a pour partie</typename_reverse>
+            </label>
           </labels>
         </type>
         <type code="isReferencedBy" default="0" typeRestrictionRight="event" includeSubtypesRight="0">
@@ -59669,6 +59907,10 @@
             <label locale="en_US">
               <typename>is referenced by</typename>
               <typename_reverse>references</typename_reverse>
+            </label>
+            <label locale="fr_FR">
+              <typename>est cité par</typename>
+              <typename_reverse>cite</typename_reverse>
             </label>
           </labels>
         </type>
@@ -59678,6 +59920,10 @@
               <typename>is replaced by</typename>
               <typename_reverse>replaces</typename_reverse>
             </label>
+            <label locale="fr_FR">
+              <typename>est remplacé par</typename>
+              <typename_reverse>remplace</typename_reverse>
+            </label>
           </labels>
         </type>
         <type code="isRequiredBy" default="0" typeRestrictionRight="event" includeSubtypesRight="0">
@@ -59685,6 +59931,10 @@
             <label locale="en_US">
               <typename>is required by</typename>
               <typename_reverse>requires</typename_reverse>
+            </label>
+            <label locale="fr_FR">
+              <typename>est requis par</typename>
+              <typename_reverse>requiert</typename_reverse>
             </label>
           </labels>
         </type>
@@ -59694,6 +59944,10 @@
               <typename>is version of</typename>
               <typename_reverse>has version</typename_reverse>
             </label>
+            <label locale="fr_FR">
+              <typename>est une version de</typename>
+              <typename_reverse>a pour version</typename_reverse>
+            </label>
           </labels>
         </type>
         <type code="references" default="0" typeRestrictionRight="event" includeSubtypesRight="0">
@@ -59701,6 +59955,10 @@
             <label locale="en_US">
               <typename>references</typename>
               <typename_reverse>references</typename_reverse>
+            </label>
+            <label locale="fr_FR">
+              <typename>cite</typename>
+              <typename_reverse>est cité par</typename_reverse>
             </label>
           </labels>
         </type>
@@ -59710,6 +59968,10 @@
               <typename>relation</typename>
               <typename_reverse>relation</typename_reverse>
             </label>
+            <label locale="fr_FR">
+              <typename>est en relation avec</typename>
+              <typename_reverse>est en relation avec</typename_reverse>
+            </label>
           </labels>
         </type>
         <type code="replaces" default="0" typeRestrictionRight="event" includeSubtypesRight="0">
@@ -59717,6 +59979,10 @@
             <label locale="en_US">
               <typename>replaces</typename>
               <typename_reverse>replaces</typename_reverse>
+            </label>
+            <label locale="fr_FR">
+              <typename>remplace</typename>
+              <typename_reverse>est remplacé par</typename_reverse>
             </label>
           </labels>
         </type>
@@ -59726,6 +59992,10 @@
               <typename>requires</typename>
               <typename_reverse>requires</typename_reverse>
             </label>
+            <label locale="fr_FR">
+              <typename>requiert</typename>
+              <typename_reverse>est requis par</typename_reverse>
+            </label>
           </labels>
         </type>
         <type code="source" default="0" typeRestrictionRight="event" includeSubtypesRight="0">
@@ -59733,6 +60003,10 @@
             <label locale="en_US">
               <typename>source</typename>
               <typename_reverse>source</typename_reverse>
+            </label>
+            <label locale="fr_FR">
+              <typename>a pour source</typename>
+              <typename_reverse>est la source de</typename_reverse>
             </label>
           </labels>
         </type>
@@ -60125,6 +60399,10 @@
             <label locale="en_US">
               <typename>is described by</typename>
               <typename_reverse>describes</typename_reverse>
+            </label>
+            <label locale="fr_FR">
+              <typename>est décrit par</typename>
+              <typename_reverse>décrit</typename_reverse>
             </label>
           </labels>
         </type>
@@ -63353,6 +63631,7 @@
           <bundle>ca_object_labels.name</bundle>
           <settings>
             <setting name="label" locale="en_US">Title</setting>
+            <setting name="label" locale="fr_FR">Titre</setting>
           </settings>
         </placement>
         <placement code="p2">
@@ -63376,6 +63655,9 @@
       <labels>
         <label locale="en_US">
           <name>Extended search</name>
+        </label>
+        <label locale="fr_FR">
+          <name>Recherche étendue</name>
         </label>
         <label locale="en_CA">
           <name>Extended search</name>
@@ -63413,6 +63695,9 @@
         <label locale="en_US">
           <name>Extended search</name>
         </label>
+        <label locale="fr_FR">
+          <name>Recherche étendue</name>
+        </label>
         <label locale="en_CA">
           <name>Extended search</name>
         </label>
@@ -63443,6 +63728,9 @@
         <label locale="en_US">
           <name>Extended search</name>
         </label>
+        <label locale="fr_FR">
+          <name>Recherche étendue</name>
+        </label>
         <label locale="en_CA">
           <name>Extended search</name>
         </label>
@@ -63455,6 +63743,7 @@
           <bundle>ca_occurrence_labels.name</bundle>
           <settings>
             <setting name="label" locale="en_US">Title</setting>
+            <setting name="label" locale="fr_FR">Titre</setting>
           </settings>
         </placement>
         <placement code="p20">
@@ -63472,6 +63761,9 @@
       <labels>
         <label locale="en_US">
           <name>Extended search</name>
+        </label>
+        <label locale="fr_FR">
+          <name>Recherche étendue</name>
         </label>
         <label locale="en_CA">
           <name>Extended search</name>
@@ -63503,6 +63795,9 @@
         <label locale="en_US">
           <name>Extended search</name>
         </label>
+        <label locale="fr_FR">
+          <name>Recherche étendue</name>
+        </label>
         <label locale="en_CA">
           <name>Extended search</name>
         </label>
@@ -63527,6 +63822,9 @@
         <label locale="en_US">
           <name>Extended search</name>
         </label>
+        <label locale="fr_FR">
+          <name>Recherche étendue</name>
+        </label>
         <label locale="en_CA">
           <name>Extended search</name>
         </label>
@@ -63550,6 +63848,9 @@
       <labels>
         <label locale="en_US">
           <name>Extended search</name>
+        </label>
+        <label locale="fr_FR">
+          <name>Recherche étendue</name>
         </label>
         <label locale="en_CA">
           <name>Extended search</name>
