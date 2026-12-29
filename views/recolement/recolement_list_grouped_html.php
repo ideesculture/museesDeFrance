@@ -105,12 +105,13 @@ if (!isset($campagnes_par_rd) || !$campagnes_par_rd) {
 	<?php if ($campagnes_par_rd) {foreach ($campagnes_par_rd as $rd_name => $rd) { ?>
         <?php $i++; ?>
         <h1 id="museesDeFrance_rc<?php _p($i); ?>_h1"
-            style="display:block;width:730px;background-color:#e6e6e6;border-radius:6px;padding:8px;">
+            style="display:block;max-width:730px;background-color:#e6e6e6;border-radius:6px;padding:8px;">
             <span id="museesDeFrance_rc<?php _p($i); ?>_img"> <?php print $rd_name; ?></span>
         </h1>
         <script type="text/javascript">
             $("#museesDeFrance_rc<?php _p($i);?>_h1").click(function () {
-                $("#museesDeFrance_rc<?php _p($i);?>").slideToggle();
+                // a chart drawn while its block was folded takes its width once unfolded
+                $("#museesDeFrance_rc<?php _p($i);?>").slideToggle(function() { window.dispatchEvent(new Event('resize')); });
                 $("#museesDeFrance_rc<?php _p($i);?>_img").rotate({
                     duration: 1000,
                     angle: 0,
@@ -127,7 +128,7 @@ if (!isset($campagnes_par_rd) || !$campagnes_par_rd) {
                 google.charts.setOnLoadCallback(drawChart<?php _p($i);?>);
                 function drawChart<?php _p($i);?>() {
                     var data<?php _p($i);?> = google.visualization.arrayToDataTable([
-                        ['Récolés', 'Récolés', 'A récoler', {role: 'annotation'}],
+                        ['Campagne', 'Récolés', 'À récoler', {role: 'annotation'}],
                         <?php
                         foreach ($rd["recolements"] as $campagne) :
                         ?>
@@ -136,18 +137,28 @@ if (!isset($campagnes_par_rd) || !$campagnes_par_rd) {
                         endforeach;
                         ?>
                     ]);
+                    var element<?php _p($i);?> = document.getElementById('chart_div<?php _p($i);?>');
+                    // The axis goes up to the total of the largest campaign, in whole objects
+                    var total<?php _p($i);?> = <?php print max(1, ...array_map(fn($c) => (int) $c["recolements_total"], array_values($rd["recolements"]))); ?>;
+                    var step<?php _p($i);?> = Math.ceil(total<?php _p($i);?> / 5), ticks<?php _p($i);?> = [];
+                    for (var t = 0; t < total<?php _p($i);?>; t += step<?php _p($i);?>) {
+                        if (total<?php _p($i);?> - t >= step<?php _p($i);?> / 2) { ticks<?php _p($i);?>.push(t); }
+                    }
+                    ticks<?php _p($i);?>.push(total<?php _p($i);?>);
 
                     var options<?php _p($i);?> = {
-                        width: 744,
-                        height: 200,
-                        legend: {position: 'none', maxLines: 3},
+                        width: Math.min(744, element<?php _p($i);?>.clientWidth || 744),
+                        height: 220,
+                        legend: {position: 'top', maxLines: 3},
                         bar: {groupWidth: '75%'},
                         isStacked: true,
                         colors: ['#1ab4c8', '#d4d4d4'],
-                        chartArea: {left: '1%', top: 0, width: '98%', height: '90%'},
+                        chartArea: {left: '3%', top: 30, width: '94%', height: '75%'},
                         hAxis: {
+                            viewWindow: {min: 0, max: total<?php _p($i);?>},
+                            ticks: ticks<?php _p($i);?>,
                             textStyle: {
-                                color: "#cccccc"
+                                color: "#595959"
                             },
                             textPosition: 'out',
                             gridlines: {
@@ -164,13 +175,24 @@ if (!isset($campagnes_par_rd) || !$campagnes_par_rd) {
                         }
                     };
 
-                    var chart<?php _p($i);?> = new google.visualization.BarChart(document.getElementById('chart_div<?php _p($i);?>'));
+                    var chart<?php _p($i);?> = new google.visualization.BarChart(element<?php _p($i);?>);
                     chart<?php _p($i);?>.draw(data<?php _p($i);?>, options<?php _p($i);?>);
+                    // the tablet is turned: the chart takes the new width
+                    var timer<?php _p($i);?> = null, drawn<?php _p($i);?> = options<?php _p($i);?>.width;
+                    window.addEventListener('resize', function() {
+                        clearTimeout(timer<?php _p($i);?>);
+                        timer<?php _p($i);?> = setTimeout(function() {
+                            var width = Math.min(744, element<?php _p($i);?>.clientWidth);
+                            if (!width || (width === drawn<?php _p($i);?>)) { return; }
+                            options<?php _p($i);?>.width = drawn<?php _p($i);?> = width;
+                            chart<?php _p($i);?>.draw(data<?php _p($i);?>, options<?php _p($i);?>);
+                        }, 200);
+                    });
                 }
             </script>
             <h2>Suivi graphique</h2>
 
-            <div id="chart_div<?php _p($i); ?>" style="width: 744px; height: 220px;"></div>
+            <div id="chart_div<?php _p($i); ?>" style="max-width: 744px; height: 220px;"></div>
             <?php } else { ?>
             <h2>Suivi graphique</h2>
             <p><em>Aucune campagne de récolement pour l'instant : le graphique s'affichera dès la première campagne.</em></p>
