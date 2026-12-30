@@ -16207,6 +16207,7 @@
           </labels>
           <settings>
             <setting name="service">SMFThesaurus</setting>
+            <setting name="fieldWidth">40</setting>
             <setting name="thesaurus">th289</setting>
             <setting name="listWidth">28</setting>
             <setting name="doesNotTakeLocale">1</setting>
@@ -16233,6 +16234,7 @@
           </labels>
           <settings>
             <setting name="service">SMFThesaurus</setting>
+            <setting name="fieldWidth">40</setting>
             <setting name="thesaurus">th289</setting>
             <setting name="listWidth">28</setting>
             <setting name="doesNotTakeLocale">1</setting>
@@ -16259,6 +16261,7 @@
           </labels>
           <settings>
             <setting name="service">SMFThesaurus</setting>
+            <setting name="fieldWidth">40</setting>
             <setting name="thesaurus">th289</setting>
             <setting name="listWidth">28</setting>
             <setting name="doesNotTakeLocale">1</setting>
@@ -16285,6 +16288,7 @@
           </labels>
           <settings>
             <setting name="service">SMFThesaurus</setting>
+            <setting name="fieldWidth">40</setting>
             <setting name="thesaurus">th289</setting>
             <setting name="listWidth">28</setting>
             <setting name="doesNotTakeLocale">1</setting>
@@ -16311,6 +16315,7 @@
           </labels>
           <settings>
             <setting name="service">SMFThesaurus</setting>
+            <setting name="fieldWidth">40</setting>
             <setting name="thesaurus">th289</setting>
             <setting name="listWidth">28</setting>
             <setting name="doesNotTakeLocale">1</setting>
@@ -16596,6 +16601,7 @@
           </labels>
           <settings>
             <setting name="service">SMFThesaurus</setting>
+            <setting name="fieldWidth">40</setting>
             <setting name="thesaurus">th298</setting>
             <setting name="listWidth">28</setting>
             <setting name="listHeight">0</setting>
@@ -16623,6 +16629,7 @@
           </labels>
           <settings>
             <setting name="service">SMFThesaurus</setting>
+            <setting name="fieldWidth">40</setting>
             <setting name="thesaurus">th298</setting>
             <setting name="doesNotTakeLocale">0</setting>
             <setting name="canBeUsedInSort">1</setting>
@@ -16650,6 +16657,7 @@
           </labels>
           <settings>
             <setting name="service">SMFThesaurus</setting>
+            <setting name="fieldWidth">40</setting>
             <setting name="thesaurus">th298</setting>
             <setting name="listWidth">28</setting>
             <setting name="listHeight">0</setting>
@@ -23579,6 +23587,7 @@
           </labels>
           <settings>
             <setting name="service">SMFThesaurus</setting>
+            <setting name="fieldWidth">40</setting>
             <setting name="thesaurus">th295</setting>
             <setting name="listWidth">35</setting>
             <setting name="listHeight">0</setting>
@@ -23606,6 +23615,7 @@
           </labels>
           <settings>
             <setting name="service">SMFThesaurus</setting>
+            <setting name="fieldWidth">40</setting>
             <setting name="thesaurus">th295</setting>
             <setting name="listWidth">25</setting>
             <setting name="listHeight">0</setting>
@@ -23633,6 +23643,7 @@
           </labels>
           <settings>
             <setting name="service">SMFThesaurus</setting>
+            <setting name="fieldWidth">40</setting>
             <setting name="thesaurus">th295</setting>
             <setting name="listWidth">25</setting>
             <setting name="listHeight">0</setting>
@@ -23833,6 +23844,7 @@
           </labels>
           <settings>
             <setting name="service">SMFThesaurus</setting>
+            <setting name="fieldWidth">40</setting>
             <setting name="thesaurus">th304</setting>
             <setting name="listWidth">28</setting>
             <setting name="listHeight">0</setting>
@@ -23860,6 +23872,7 @@
           </labels>
           <settings>
             <setting name="service">SMFThesaurus</setting>
+            <setting name="fieldWidth">40</setting>
             <setting name="thesaurus">th304</setting>
             <setting name="listWidth">28</setting>
             <setting name="listHeight">0</setting>
@@ -23887,6 +23900,7 @@
           </labels>
           <settings>
             <setting name="service">SMFThesaurus</setting>
+            <setting name="fieldWidth">40</setting>
             <setting name="thesaurus">th304</setting>
             <setting name="listWidth">28</setting>
             <setting name="listHeight">0</setting>
