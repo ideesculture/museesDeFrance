@@ -54,6 +54,17 @@ Procédure de déploiement complète (pré-requis serveur, install d'une nouvell
 
 > Ce document est destiné à être repris dans une page du [wiki du dépôt](https://github.com/ideesculture/museesDeFrance/wiki).
 
+### Écrans réservés à un rôle et CollectiveAccess 2.0.12
+
+Le profil `profil_joconde_v4` réserve l'écran « Valeur et assurance » à certains rôles (balises `roleAccess` du profil).
+
+Dans CollectiveAccess **2.0.12 tel que publié**, l'installateur ne lit pas ces balises : le profil s'installe sans erreur, mais l'écran reste visible de tous les rôles, sans aucun message. Le défaut est corrigé dans le code de CollectiveAccess depuis le 26 novembre 2026 (commit `a5ef09dae` de `collectiveaccess/providence`, « Pull from correct XML tag », ticket 2047).
+
+- Installer le profil sur une version de CollectiveAccess qui contient ce correctif, ou appliquer ce commit (cinq lignes de `install/inc/Parsers/XMLProfileParser.php`) avant de lancer l'installation.
+- Après l'installation, se connecter avec un compte du rôle `cataloguer` et ouvrir une fiche objet : l'écran « Valeur et assurance » ne doit pas lui être proposé.
+
+Constat fait le 1er janvier 2027 sur une installation neuve de la 2.0.12 : aucune restriction créée sans le correctif, 28 lignes sur 4 écrans avec lui.
+
 ## Licence
 
 GPL v3 — compatible avec la licence amont de CollectiveAccess.
